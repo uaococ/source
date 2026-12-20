@@ -304,7 +304,7 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "3.8.15",
+          "version": "3.8.16",
           "date": "2026-12-18T16:08:57Z",
           "localizedDescription": "**Commit:** [5e25b29094b47cce3112de078d5cf63ac363bb8d](https://github.com/LiveContainer/LiveContainer/commit/5e25b29094b47cce3112de078d5cf63ac363bb8d)\n**Message:** show device model in sidestore info overlay, bump version\n\nThis is a nightly release [created automatically with GitHub Actions workflow](https://github.com/LiveContainer/LiveContainer/actions/runs/47486313520/attempts/1).",
           "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer.ipa",
@@ -312,12 +312,17 @@
           "minOSVersion": "15.0"
         }
       ],
-      "version": "3.8.15",
+      "version": "3.8.16",
       "versionDate": "2026-12-18T16:08:57Z",
       "versionDescription": "**Commit:** [5e25b29094b47cce3112de078d5cf63ac363bb8d](https://github.com/LiveContainer/LiveContainer/commit/5e25b29094b47cce3112de078d5cf63ac363bb8d)\n**Message:** show device model in sidestore info overlay, bump version\n\nThis is a nightly release [created automatically with GitHub Actions workflow](https://github.com/LiveContainer/LiveContainer/actions/runs/47486313520/attempts/1).",
       "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer.ipa",
       "size": 3073366,
-      "minOSVersion": "15.0"
+      "minOSVersion": "15.0",
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.security.application-groups"
+        ]
+      }
     },
     {
       "name": "PureLive",
@@ -407,7 +412,7 @@
           "downloadURL": "https://github.com/zhosix/sidekite/releases/download/v2.2.8/SideKite_2.2.8.ipa",
           "size": 61747465,
           "minOSVersion": "17.0",
-          "buildVersion": "20261121"
+          "buildVersion": "20261219"
         },
         {
           "version": "2.2.2",
