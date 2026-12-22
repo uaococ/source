@@ -173,18 +173,18 @@
     },
     {
       "name": "Facet",
-      "bundleIdentifier": "com.wq.hotd0g",
+      "bundleIdentifier": "com.mgsp.facet",
       "developerName": "huami1314",
       "localizedDescription": "钱包卡面与系统美化",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Facet/main/Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
       "category": "utilities",
       "versions": [
         {
-          "version": "0.2.6-20261221.4",
-          "date": "2026-12-21T04:33:10Z",
-          "downloadURL": "https://github.com/uaococ/Facet/releases/download/v0.2.6-20261221.4/Facet_0.2.6-20261221.4.ipa",
-          "size": 1702508,
-          "buildVersion": "202612214",
+          "version": "0.2.6-20261222.1",
+          "date": "2026-12-22T19:03:58Z",
+          "downloadURL": "https://github.com/uaococ/Facet/releases/download/v0.2.6-20261222.1/Facet_0.2.6-20261222.1.ipa",
+          "size": 1422141,
+          "buildVersion": "202612221",
           "minOSVersion": "26.0"
         }
       ],
@@ -193,11 +193,11 @@
           "com.apple.security.application-groups"
         ]
       },
-      "version": "0.2.6-20261221.4",
-      "buildVersion": "202612214",
-      "versionDate": "2026-12-21T04:33:10Z",
-      "downloadURL": "https://github.com/uaococ/Facet/releases/download/v0.2.6-20261221.4/Facet_0.2.6-20261221.4.ipa",
-      "size": 1702508,
+      "version": "0.2.6-20261222.1",
+      "buildVersion": "202612221",
+      "versionDate": "2026-12-22T19:03:58Z",
+      "downloadURL": "https://github.com/uaococ/Facet/releases/download/v0.2.6-20261222.1/Facet_0.2.6-20261222.1.ipa",
+      "size": 1422141,
       "minOSVersion": "26.0"
     },
     {
