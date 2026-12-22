@@ -1,8 +1,6 @@
 {
   "name": "uaococ",
   "identifier": "com.uaococ.app.source",
-  "subtitle": "全部应用直接从 GitHub 拉取，自行维护",
-  "description": "uaococ 自行维护的 SideStore 订阅源（AltStore 格式）：每个应用直接从其 GitHub 仓库的最新 release 拉取，有多个商店分包时取 SideStore 版，不再依赖其他订阅源。每天自动检查更新。",
   "iconURL": "https://raw.githubusercontent.com/uaococ/source/main/icon.jpg",
   "website": "https://github.com/uaococ/source",
   "apps": [
@@ -10,15 +8,12 @@
       "name": "Andarium",
       "bundleIdentifier": "com.imxieyi.andarium",
       "developerName": "imxieyi",
-      "subtitle": "Android on iPhone and iPad",
-      "localizedDescription": "Andarium runs the Android system on iPhone and iPad. It is built on the Kernarium runtime, which runs a real Linux kernel natively and emulates only the code of the apps, with graphics drawn through Metal.\n\nIt needs iOS 26 or later. With a free Apple ID, Android gets less memory. JIT is optional and experimental.",
       "iconURL": "https://raw.githubusercontent.com/imxieyi/Kernarium/main/sideload/andarium.png",
       "versions": [
         {
           "version": "1.3",
           "buildVersion": "19",
           "date": "2026-12-15T00:13:32Z",
-          "localizedDescription": "New: Android fills the whole screen by default, with a Screen area choice on Home. Music and podcasts keep playing after you leave Andarium, and Picture in Picture keeps Android in a small window. JIT turns on by itself when StikDebug attaches, with a Turn on JIT control on Home. Send feedback by email from the Info menu. Side keys that fade when idle, safe mode and a Magisk app reinstall with root on, ADB over network from a terminal app on the device, and a warning when the installation lacks the Increased Memory Limit capability.\n\nFixed: Android failing to start on some devices with iOS 26, some 32-bit apps closing as soon as they open, Android losing the location while the device stays still. Android also starts faster.",
           "downloadURL": "https://github.com/imxieyi/Kernarium/releases/download/andarium-1.3/Andarium-1.3-20.ipa",
           "size": 1274099672,
           "minOSVersion": "26.0"
@@ -27,7 +22,6 @@
           "version": "1.1",
           "buildVersion": "16",
           "date": "2026-11-23",
-          "localizedDescription": "New: root access with Magisk, Android's system libraries translated ahead of time, 120 Hz on ProMotion devices, Add to Home Screen, VoiceOver support, a frame rate that drops only when the device is very hot, text messages you write, and a notice when a newer version is out.\n\nFixed: Wi-Fi dropping when you return to Andarium, face scans in some apps that use the front camera, connections hanging after a move from Wi-Fi to cellular data, apps failing to reach servers after the network returns. VP9 videos now play with the hardware decoder.",
           "downloadURL": "https://github.com/imxieyi/Kernarium/releases/download/andarium-1.1/Andarium-1.1-16.ipa",
           "size": 1248669708,
           "minOSVersion": "26.0"
@@ -35,7 +29,6 @@
       ],
       "version": "1.3",
       "versionDate": "2026-12-15T00:13:32Z",
-      "versionDescription": "New: Android fills the whole screen by default, with a Screen area choice on Home. Music and podcasts keep playing after you leave Andarium, and Picture in Picture keeps Android in a small window. JIT turns on by itself when StikDebug attaches, with a Turn on JIT control on Home. Send feedback by email from the Info menu. Side keys that fade when idle, safe mode and a Magisk app reinstall with root on, ADB over network from a terminal app on the device, and a warning when the installation lacks the Increased Memory Limit capability.\n\nFixed: Android failing to start on some devices with iOS 26, some 32-bit apps closing as soon as they open, Android losing the location while the device stays still. Android also starts faster.",
       "downloadURL": "https://github.com/imxieyi/Kernarium/releases/download/andarium-1.3/Andarium-1.3-20.ipa",
       "size": 1274099672,
       "minOSVersion": "26.0"
@@ -44,8 +37,6 @@
       "name": "BattLab",
       "bundleIdentifier": "com.huami.battlab",
       "developerName": "huami1314",
-      "subtitle": "手机端电池底层遥测体检",
-      "localizedDescription": "手机端电池底层遥测体检，纯只读分析系统日志。读取 iOS 每日生成的本地分析日志，在手机上直接显示电池底层遥测数据：真实容量保持率、循环次数、电芯内阻、满充/原始/设计容量、Qmax、电池真伪与历史趋势。只读不写系统文件。",
       "iconURL": "https://raw.githubusercontent.com/huami1314/BattLab/main/Sources/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
       "category": "utilities",
       "versions": [
@@ -68,8 +59,6 @@
       "name": "Camlo",
       "bundleIdentifier": "com.kianuni.Camlo",
       "developerName": "Kianuni",
-      "subtitle": "开幕 · 零门槛「滑动解锁变身 + 动态锁屏」壁纸工坊",
-      "localizedDescription": "Camlo（开幕）是一款零门槛 iOS / iPadOS 原生 Core Animation (.tendies / CAML) 动态与滑动变身锁屏制作工坊。内置 120Hz 原生 `.ca` 实时交互试穿、陀螺仪 3D 裸眼视差 (ParameterizedCA)、昼夜双生壁纸 (appearanceAware)、智能时钟配色字体与主屏柔焦配套、6 套内置获奖风光双态预设与 70 套零体积馆藏大师级官方云端壁纸、8 款异形粒子与体积流光特效、AI 主体抠图遮挡时钟、视频/实况抽帧无缝循环与免电脑一键直写 iOS 26 / iOS 27 锁屏画廊。",
       "iconURL": "https://raw.githubusercontent.com/Kianuni/Camlo/main/PreviewIcon.png",
       "tintColor": "#6B4EFF",
       "category": "utilities",
@@ -78,7 +67,6 @@
         {
           "version": "1.3.5",
           "date": "2026-12-12T13:40:42Z",
-          "localizedDescription": "## Camlo v1.3.4 (Build 27)\n\n### 彻底修复 iOS 真机锁屏景深破框不触发 (#7, #3)\n- **定位并满足 `WallpaperKit` 原生景深白名单校验**：通过逆向 iOS `WallpaperKit.framework` (`supportsDepthEffect`)，确认系统会在切换真机锁屏前强制检查路径中是否包含 `Clownfish` 标记（`ParameterizedCA` 检查 `wallpaper.ca` 所在 `.wallpaper` 路径；`LayeredAnimation` 检查 `floatingAnimationFileNameKey` 指向的 `Floating.ca` 路径）；若不满足，系统即记录 `Depth not supported, collapsing floating view into foreground view` 并将前景层降级压到系统时间之后（导致在 Camlo App 内能遮挡 `09:41`，回到系统真机锁屏却总是时间压人物）。\n- **双引擎与历史壁纸自动原地自愈**：现已全面升级 3D `ParameterizedCA`（`7920.Camlo_Clownfish_3D-...wallpaper`）与滑动变身/实况 `LayeredAnimation`（`7400.Clownfish_WWDC_2022-...wallpaper` / `7400.WWDC_2022_Clownfish_Floating-...ca`）；**已保存在金库或外部导入的旧版 `.tendies` 壁纸**在升级至 `v1.3.4` 后会自动原地自愈迁移，无需重新创作。\n\n### 重塑 3D 陀螺仪 (`ParameterizedCA`) 立体视差与消重影 (#3)\n- **消除主体背后「双重轮廓重影」**：将背景 (`BG`) 与前景抠图 (`FG`) 的静止超采样倍率对齐为严格 `1:1`（`1.065x`），彻底解决旧版 `1.104x` 与 `1.052x` 尺寸不一致导致静止或晃动时人物头部、剑柄外侧露出一圈较大残影的问题。\n- **自动背景遮挡补全 (Occlusion Inpainting)**：在编译 3D 陀螺仪壁纸及金库自愈旧包时，自动对被前景抠图遮住的背景区域执行多尺度金字塔与水平扫线上下文补全，晃动手机错位时背后露出自然衔接的天空/云海/背景纹理，不再出现克隆人影。\n- **增加 `sublayerTransform` 3D 透视与立体倾斜**：收窄合理平移幅度并加入 `transform.rotation.x` / `transform.rotation.y` 空间倾角变换，还原接近原生的立体视差体验。\n- **云端全部 76 套官方 `.tendies` 同步升级**：涵盖「次元 3D」「海岸海报 3D」「iPhone Duo」「馆藏名画」共 76 套官方云端包已全部重新编译并通过 `CAPackage` 与 SHA-256 校验。\n\n---\n\n### Fix On-Device Lock Screen Clock-Depth (#7, #3)\n- **Satisfies `WallpaperKit` `Clownfish` Depth Gate**: Disassembling `WallpaperKit.framework` (`supportsDepthEffect`) confirmed that iOS collapses `FLOATING` behind the system clock (`\"Depth not supported, collapsing floating view into foreground view\"`) unless `\"Clownfish\"` appears in the `ParameterizedCA` bundle path or `LayeredAnimation` `Floating.ca` path. Both Camlo compilers (`7920.Camlo_Clownfish_3D-...wallpaper` & `7400.WWDC_2022_Clownfish_Floating-...ca`), all 76 cloud `.tendies` packs, and automatic in-place Vault/import self-healing now conform cleanly.\n\n### Overhaul 3D Gyroscope (`ParameterizedCA`) Spatial Depth & Ghosting Fix (#3)\n- **Exact 1:1 Rest Registration (`1.065x`)**: Aligns `Camlo_BG_Overscan` and `Camlo_FG_Overscan` scale identically so subjects register pixel-for-pixel at neutral rest.\n- **Exterior-Inward Background Occlusion Inpainting**: Automatically inpaints the occluded region behind `cutout_lock.png` / `cutout_unlock.png` in background JPEGs so tilting reveals continuous background scenery instead of a duplicated ghost silhouette.\n- **True 3D Perspective Tilt**: Adds `sublayerTransform` perspective projection (`m34 = -0.0010`), matched `zPosition=\"0\"` parallax planes, and subtle `transform.rotation.x/y` angular tilt alongside tight balanced translation.\n\n> ⚠️ **iOS Compatibility Reminder**: On-device Computer-Free Direct Write supports **iOS / iPadOS 26.0 – 27.3 beta 1** (Apple patched `worse_query` in `27.3 beta 2`). Creation, 120Hz preview, and `.tendies` export continue to work on all versions.",
           "downloadURL": "https://github.com/Kianuni/Camlo/releases/download/v1.3.5/Camlo_v1.3.5_Bilingual.ipa",
           "size": 9566762,
           "minOSVersion": "26.0"
@@ -87,7 +75,6 @@
           "version": "1.3.3",
           "buildVersion": "26",
           "date": "2026-11-19T00:45:24Z",
-          "localizedDescription": "## Camlo v1.3.3 (Build 26)\n\n### 修复 SideStore / AltStore 个人免费 Apple ID 安装失败 (#6)\n- **修复 `appIdName` 非法字符报错**：感谢 `@linszx` 的精准定位！此前主 `Info.plist` 顶层 `CFBundleDisplayName` 设为 `\"开幕 Camlo\"`，导致 SideStore / AltStore（底层 `SideSign` / `AltSign`）在向苹果开发者接口 `addAppId` 注册 App ID 时因包含中文及空格而触发 `An invalid value '开幕 Camlo' was provided for the parameter 'appIdName'` 安装失败。\n- **纯 ASCII 顶层名称 + 原生 `InfoPlist.strings` 本地化**：现已将主 `Info.plist` 顶层 `CFBundleDisplayName` 与 `apps.json` `name` 统一改为纯 ASCII 的 `\"Camlo\"`，同时启用 `LSHasLocalizedDisplayName` 并通过 `InfoPlist.xcstrings` 生成 `zh-Hans.lproj/InfoPlist.strings` 与 `en.lproj/InfoPlist.strings`——SideStore / AltStore 个人免费签可顺利完成 App ID 注册并保留 `App Group` 权限，简体中文桌面图标仍优雅显示为 **「开幕 Camlo」**。\n- 完整继承 `v1.3.2` 对 iPhone Duo 折叠屏 `retinaMultiplier` 与内屏偏移的修复、10 套原创「次元 3D」二次元交互云端包与金库旧包自动原地自愈。\n\n### Fix SideStore / AltStore Free Apple ID Installation Failure (#6)\n- **Fixed `appIdName` Validation Error**: Thanks to `@linszx` for the detailed root-cause report! SideStore / AltStore pass the top-level `Info.plist` `CFBundleDisplayName` directly to Apple's `addAppId` Developer Portal API, which rejects non-ASCII characters (`\"开幕 Camlo\"`).\n- **Pure ASCII Bundle Display Name + Localized `InfoPlist.strings`**: Top-level `CFBundleDisplayName` and `apps.json` `name` are now `\"Camlo\"`, while `zh-Hans.lproj/InfoPlist.strings` (via `InfoPlist.xcstrings` + `LSHasLocalizedDisplayName = true`) preserves the localized Chinese Home Screen label (`\"开幕 Camlo\"`). Free Apple ID sideloading via SideStore / AltStore now registers seamlessly with `App Group` entitlements preserved.\n- Includes all `v1.3.2` iPhone Duo scaling/centering fixes, 10 official 3D Anime Cloud packs, and automatic Vault self-healing.\n\n> ⚠️ **iOS Compatibility Reminder**: On-device Computer-Free Direct Write supports **iOS / iPadOS 26.0 – 27.3 beta 1** (Apple patched `worse_query` in `27.3 beta 2`). Creation, 120Hz preview, and `.tendies` export continue to work on all versions.",
           "downloadURL": "https://github.com/Kianuni/Camlo/releases/download/v1.3.3/Camlo_v1.3.3_Bilingual.ipa",
           "size": 9541240,
           "sha256": "654f86282601b28d2883149bb419ccfc46c51d408045c7d92c94ec6874cdf9b5",
@@ -97,7 +84,6 @@
           "version": "1.3.2",
           "buildVersion": "25",
           "date": "2026-11-17T23:46:39Z",
-          "localizedDescription": "## Camlo v1.3.2 (Build 25)\n\n### 修复 iPhone Duo（折叠屏）所有壁纸缩小为 1/3 与展开内屏偏移问题 (#4)\n- **彻底修复缩放比例 (`retinaMultiplier: 3 → 1`)**：在 `WallpaperKit` `<wallpapers>` 多屏描述中，由于 Camlo 以逻辑点坐标（外屏 `466×678`、内屏 `951×669`）编译底层 Core Animation 图层树，将其 `retinaMultiplier` 设为 `3` 会导致系统 `WKParameterizedCAPackageLoader` 将绘制尺寸再除以 `3`，从而把壁纸缩小为约 `1/3`（实测 `951×669` px）；现已修正为 `retinaMultiplier = 1` 并保留完整物理像素资源。\n- **修复展开内屏居中偏移 (`BACKGROUND_INNER` / `FLOATING_INNER` position 对齐)**：在折叠屏展开状态下，`WKParameterizedCAWallpaperRepresentedView` 会将 `BACKGROUND_INNER` / `FLOATING_INNER` 直接挂入外屏 `__capRootLayer__` 的 `hostingLayer`（中心点 `233 339`），旧版 `475.5 334.5` 坐标会导致向右下角明显偏移；现统一对齐为 `233 339`，实现外屏/内屏严丝合缝全屏铺满。\n- **Duo 导出分辨率升级**：外屏素材采样升级至原生 `@3x`（`1398×2034`），展开内屏升级至高清（`2282×1606`）；10 套官方云端 iPhone Duo 双屏壁纸（`18951`–`18960`）已全量重新编译并通过 `CAPackage` 渲染校验。\n- **金库旧包自动原地自愈 + 120Hz 实时预览居中修复**：升级至 `v1.3.2` 后，已下载或自制保存在金库的旧版 Duo `.tendies` 包会在后台与写入瞬间自动原地修复（无需重新下载或重新创作，只需重新点击一次**「一键应用到锁屏」**并注销即可满屏生效）；同时修复应用内 `120Hz` 实时预览外/内屏定位。\n\n### Fix iPhone Duo 1/3 Shrunk Scaling & Off-Center Inner Screen (#4)\n- **Fixed `retinaMultiplier` (`3 → 1`)**: `CAMLCompiler` authors Duo root layers in logical points (`466×678` Outer, `951×669` Inner); changing `<wallpapers>` `retinaMultiplier` from `3` to `1` stops `WallpaperKit` from shrinking the rendered wallpaper to `1/3` size while keeping full-resolution texture assets (`1398×2034` Outer `@3x`, `2282×1606` Inner).\n- **Fixed Unfolded Inner-Screen Offset**: Aligned `BACKGROUND_INNER` / `FLOATING_INNER` layer `position` to `__capRootLayer__` center (`233 339`) so `WKParameterizedCAWallpaperRepresentedView`'s `hostingLayer` fills `(0, 0, 951, 669)` edge-to-edge on unfold.\n- **Recompiled All 10 Official Cloud Duo Packs (`18951`–`18960`)**: Verified via `CAPackage` & simulated `WallpaperKit` layout bounds.\n- **Automatic Vault Self-Healing & Accurate Live Preview**: Existing downloaded or Studio-created Duo packs in your Vault heal automatically in-place upon updating to `v1.3.2` — just tap **1-Tap Apply** again and respring (or re-download from Cloud Gallery for crisp `1398×2034` / `2282×1606` assets).\n\n> ⚠️ **iOS Compatibility Reminder**: On-device Computer-Free Direct Write supports **iOS / iPadOS 26.0 – 27.3 beta 1** (Apple patched `worse_query` in `27.3 beta 2`). Creation, 120Hz preview, and `.tendies` export continue to work on all versions.",
           "downloadURL": "https://github.com/Kianuni/Camlo/releases/download/v1.3.2/Camlo_v1.3.2_Bilingual.ipa",
           "size": 9540236,
           "sha256": "5be9239af9f228957cff3d0f6dbeacd62948e12ae68bf3c2901fb3dfc2dfe595",
@@ -107,7 +93,6 @@
           "version": "1.3.1",
           "buildVersion": "24",
           "date": "2026-11-17T15:05:46Z",
-          "localizedDescription": "## What's New in Camlo v1.3.1 (Build 24)\n\n### 1. 10 Original 「次元 3D (Anime 3D)」 Cloud Wallpapers (`ParameterizedCA` + Apple Vision Clock Depth)\n- Official zero-bloat Cloud Gallery (`wallpapers/`) expanded from 60 to **70 packs** (**395+ total** across Official + Community channels), while keeping `Camlo_v1.3.1_Bilingual.ipa` ultra-slim at **~9.5 MB (`9.1 MiB`)**.\n- All 10 new 100%-original Anime packs (`18961`–`18970`) are natively compiled as single-screen **`ParameterizedCA` (`Marble` / `wantsDeviceMotion = true`)** bundles with **real hardware 120Hz 3D Gyroscope Parallax**, **Apple Vision foreground cutouts occluding the `09:41` clock**, **3-state (`Sleep → Locked → Unlock`) morphing**, and **hardware `CAEmitterLayer` / volumetric particles**:\n  1. `18961` · **墨线初醒 · 樱绘少女** (*Ink Sketch Bloom · Sakura*) — Obsidian ink sketch blooming into full color & drifting sakura\n  2. `18962` · **赛博视界 · 瞳孔开机** (*Cyber Visor · Wake Protocol*) — Standby cyber courier awakening cyan/magenta visor rings\n  3. `18963` · **雨岸平交道 · 破云霞光** (*Rainy Crossing · Sunbreak*) — Coastal rain clearing into amber cumulonimbus sunbeams\n  4. `18964` · **狐面鸟居 · 千灯夜祭** (*Kitsune Torii · Lantern Festival*) — Midnight shrine igniting vermilion-gold lanterns & maple sparks\n  5. `18965` · **猩红爵士 · 破屏切入** (*Crimson Velvet · Cut-In*) — Monochrome phantom erupting into crimson & gold-leaf graphic cut-in\n  6. `18966` · **天台星镜 · 流星夜话** (*Rooftop Observatory · Meteors*) — Twilight refractor telescope awakening Milky Way & meteor shower\n  7. `18967` · **深夜窗猫 · 暖灯可可** (*Midnight Desk · Cat & Cocoa*) — Cool moonlit Lo-Fi study switching on honey-amber lamp light\n  8. `18968` · **星穹魔女 · 古铜星盘** (*Astral Witch · Celestial Astrolabe*) — Silver-braided witch awakening molten-gold celestial rings & butterflies\n  9. `18969` · **格纳库整备 · 光翼出击** (*Orbital Hangar · Wing Ignition*) — Titanium mecha standby igniting emerald optics & azure plasma wings\n  10. `18970` · **松崖剑意 · 破晓青莲** (*Cliff Pine Swordswoman · Lotus Dawn*) — Moonlit swordswoman awakening golden cloud-sea dawn & jade lotus aura\n\n### 2. Cloud Gallery `Anime 3D` Category & Scrollable Pill Filter\n- Adds dedicated **`次元 3D / Anime 3D`** filter chip and upgrades the Cloud Gallery filter bar to a horizontal scrollable pill row with live pack counters.\n\n> ⚠️ **iOS Compatibility Reminder**: On-device Computer-Free Direct Write supports **iOS / iPadOS 26.0 – 27.3 beta 1** (Apple patched `worse_query` in `27.3 beta 2`). Creation, 120Hz preview, and `.tendies` export continue to work on all versions.",
           "downloadURL": "https://github.com/Kianuni/Camlo/releases/download/v1.3.1/Camlo_v1.3.1_Bilingual.ipa",
           "size": 9534904,
           "sha256": "c71a392d9d13f69337e810345f3aec3af55c84ab8cbf28a6a3231ca3eb03c037",
@@ -117,7 +102,6 @@
           "version": "1.3.0",
           "buildVersion": "23",
           "date": "2026-11-16T02:20:27Z",
-          "localizedDescription": "## What's New in Camlo v1.3.0\n\n### 📱 Native iPhone Duo Dual-Screen Canvas (Inner + Outer)\n- Compiles unified WallpaperKit `<wallpapers>` `ParameterizedCA` packages embedding both the **Outer Cover** (`466×678` pt) and **Inner Unfolded Landscape** (`951×669` pt) canvases with `requiresLandscapeScaling = true`, scaled gyro parallax, and synchronized `Sleep / Locked / Unlock` transitions.\n- Auto-detects **iPhone Duo (`iPhone19,4`)** and switches Slide-to-Morph Studio & Video Studio to dual-screen mode by default (with manual toggle available on every iPhone).\n- Interactive **Outer / Inner live preview switcher**, landscape crop guides, dual Vision AI foreground clock-depth cutouts, and 120Hz `.ca` preview support in Vault X-Ray.\n\n### 🎨 10 Exclusive iPhone Duo Official Cloud Packs (60 Official · 385+ Total)\n- Added a dedicated **iPhone Duo** category in Cloud Gallery with **10 bespoke museum-grade Inner+Outer packs** (8 Dual-Screen Depth Morph + 2 Dual-Screen Living Cinemagraphs) hosted outside the IPA for zero app bloat (~9.1 MB IPA).",
           "downloadURL": "https://github.com/Kianuni/Camlo/releases/download/v1.3.0/Camlo_v1.3.0_Bilingual.ipa",
           "size": 9528701,
           "sha256": "ec9e5855ecfdc9e846e615ce2ae33b5a10aae22af9a08cba6e40bed8d022cfbc",
@@ -135,7 +119,6 @@
       "version": "1.3.5",
       "buildVersion": "27",
       "versionDate": "2026-12-12T13:40:42Z",
-      "versionDescription": "## Camlo v1.3.4 (Build 27)\n\n### 彻底修复 iOS 真机锁屏景深破框不触发 (#7, #3)\n- **定位并满足 `WallpaperKit` 原生景深白名单校验**：通过逆向 iOS `WallpaperKit.framework` (`supportsDepthEffect`)，确认系统会在切换真机锁屏前强制检查路径中是否包含 `Clownfish` 标记（`ParameterizedCA` 检查 `wallpaper.ca` 所在 `.wallpaper` 路径；`LayeredAnimation` 检查 `floatingAnimationFileNameKey` 指向的 `Floating.ca` 路径）；若不满足，系统即记录 `Depth not supported, collapsing floating view into foreground view` 并将前景层降级压到系统时间之后（导致在 Camlo App 内能遮挡 `09:41`，回到系统真机锁屏却总是时间压人物）。\n- **双引擎与历史壁纸自动原地自愈**：现已全面升级 3D `ParameterizedCA`（`7920.Camlo_Clownfish_3D-...wallpaper`）与滑动变身/实况 `LayeredAnimation`（`7400.Clownfish_WWDC_2022-...wallpaper` / `7400.WWDC_2022_Clownfish_Floating-...ca`）；**已保存在金库或外部导入的旧版 `.tendies` 壁纸**在升级至 `v1.3.4` 后会自动原地自愈迁移，无需重新创作。\n\n### 重塑 3D 陀螺仪 (`ParameterizedCA`) 立体视差与消重影 (#3)\n- **消除主体背后「双重轮廓重影」**：将背景 (`BG`) 与前景抠图 (`FG`) 的静止超采样倍率对齐为严格 `1:1`（`1.065x`），彻底解决旧版 `1.104x` 与 `1.052x` 尺寸不一致导致静止或晃动时人物头部、剑柄外侧露出一圈较大残影的问题。\n- **自动背景遮挡补全 (Occlusion Inpainting)**：在编译 3D 陀螺仪壁纸及金库自愈旧包时，自动对被前景抠图遮住的背景区域执行多尺度金字塔与水平扫线上下文补全，晃动手机错位时背后露出自然衔接的天空/云海/背景纹理，不再出现克隆人影。\n- **增加 `sublayerTransform` 3D 透视与立体倾斜**：收窄合理平移幅度并加入 `transform.rotation.x` / `transform.rotation.y` 空间倾角变换，还原接近原生的立体视差体验。\n- **云端全部 76 套官方 `.tendies` 同步升级**：涵盖「次元 3D」「海岸海报 3D」「iPhone Duo」「馆藏名画」共 76 套官方云端包已全部重新编译并通过 `CAPackage` 与 SHA-256 校验。\n\n---\n\n### Fix On-Device Lock Screen Clock-Depth (#7, #3)\n- **Satisfies `WallpaperKit` `Clownfish` Depth Gate**: Disassembling `WallpaperKit.framework` (`supportsDepthEffect`) confirmed that iOS collapses `FLOATING` behind the system clock (`\"Depth not supported, collapsing floating view into foreground view\"`) unless `\"Clownfish\"` appears in the `ParameterizedCA` bundle path or `LayeredAnimation` `Floating.ca` path. Both Camlo compilers (`7920.Camlo_Clownfish_3D-...wallpaper` & `7400.WWDC_2022_Clownfish_Floating-...ca`), all 76 cloud `.tendies` packs, and automatic in-place Vault/import self-healing now conform cleanly.\n\n### Overhaul 3D Gyroscope (`ParameterizedCA`) Spatial Depth & Ghosting Fix (#3)\n- **Exact 1:1 Rest Registration (`1.065x`)**: Aligns `Camlo_BG_Overscan` and `Camlo_FG_Overscan` scale identically so subjects register pixel-for-pixel at neutral rest.\n- **Exterior-Inward Background Occlusion Inpainting**: Automatically inpaints the occluded region behind `cutout_lock.png` / `cutout_unlock.png` in background JPEGs so tilting reveals continuous background scenery instead of a duplicated ghost silhouette.\n- **True 3D Perspective Tilt**: Adds `sublayerTransform` perspective projection (`m34 = -0.0010`), matched `zPosition=\"0\"` parallax planes, and subtle `transform.rotation.x/y` angular tilt alongside tight balanced translation.\n\n> ⚠️ **iOS Compatibility Reminder**: On-device Computer-Free Direct Write supports **iOS / iPadOS 26.0 – 27.3 beta 1** (Apple patched `worse_query` in `27.3 beta 2`). Creation, 120Hz preview, and `.tendies` export continue to work on all versions.",
       "downloadURL": "https://github.com/Kianuni/Camlo/releases/download/v1.3.5/Camlo_v1.3.5_Bilingual.ipa",
       "size": 9566762,
       "minOSVersion": "26.0"
@@ -144,13 +127,10 @@
       "name": "cilicili",
       "bundleIdentifier": "com.rayc.cilicili",
       "developerName": "Rone89",
-      "subtitle": "第三方哔哩哔哩 iOS 客户端",
-      "localizedDescription": "## v2.0.1 更新说明（Build 334）\n\n本版本在 `v2.0.0` 基础上累计推进 80 个提交，重点补齐 **iOS 原生搜索联想词与最近历史体验**，全面重塑 **直播广场与直播间播放/聊天交互**，采用 **Apple HIG 与 Liquid Glass 规范升级播放器控件与设置面板**，并统一全端自适应页面边距与弹幕渲染架构。\n\n---\n\n### 一、搜索体验升级\n\n- **iOS 原生搜索联想词**：\n  - 修复 B 站联想词接口地址为 `https://s.search.bilibili.com/main/suggest`，将输入防抖缩短至 `200ms`，并在输入与请求在途期间保持联想态，避免每次键入时闪回“大家都在搜”。\n  - 采用 iOS `InsetGrouped` 圆角分组卡片与 `44pt` 内缩分割线设计；自动置顶最多 2 条命中的本地搜索历史（前缀匹配优先，展示时钟图标）并与远端联想词（放大镜图标）合并去重，最多展示 8 条。\n  - 支持关键词高亮：优先解析接口 `<em class=\"suggest_high_light\">` 标记并兜底不区分大小写子串匹配，以强调色半粗体突出匹配词。\n  - 实现双热区交互：点击整行直接收起键盘并搜索，点击右侧 `44×46pt` 的 `↖` 按钮将词条填入搜索框、保持聚焦并拉取下一级联想；卡片底部附带「搜索「当前关键词」」兜底入口。\n- **最近搜索历史**：支持本地保存最近 10 条搜索记录，在发现页展示并支持一键点击搜索、单条删除与一键清空；同步修复搜索状态快照未包含搜索历史的问题。\n- **直播间搜索**：搜索页新增支持直播间检索与结果展示。\n\n---\n\n### 二、直播广场与直播间全面升级\n\n- **直播广场改版**：\n  - 新增已关注主播头像条与「关注直播间」列表展示，重构分页加载链路提升稳定性。\n  - 将直播分区分类筛选整合进原生导航工具栏，保持列表视觉清爽。\n- **聊天优先的直播间布局**：\n  - 采用以聊天弹幕为主导的竖屏直播间布局，精简设置项与界面层级。\n  - 接入原生工具栏与全屏主播信息胶囊菜单；直播间播放设置弹窗与竖屏交互全面向视频详情页 1:1 对齐，竖屏全屏下采用适配竖屏弹窗、精简线路胶囊文案并优化底部工具栏样式。\n- **直播后台播放、画中画与「听直播」**：\n  - 直播间支持后台持续播放、系统画中画（PiP）以及应用内迷你播放器接管切换，菜单提供后台播放开关、竖屏 PiP 与迷你播放器快捷入口。\n  - 新增直播「听视频 / 听直播」纯音频播放模式，兼顾后台收听场景。\n- **直播播放与弹幕稳定性修复**：\n  - 修复直播 PiP 视频表面重复附着风暴、切出即刻被迷你播放器劫持及恢复卡顿问题，完善直播启播回退与卡顿恢复策略。\n  - 将直播弹幕全面统一到同步层渲染器（`DanmakuSynchronizedLayerView`），移除旧 Metal 弹幕后端与相关诊断残留，提升跨端时间轴同步稳定性。\n\n---\n\n### 三、播放器与视频详情页（Apple HIG & Liquid Glass）\n\n- **Liquid Glass 播放控件重设计**：\n  - 依照 iOS 26/27 Liquid Glass 与 Apple HIG 重设计全屏/竖屏自适应播放控件与全屏顶部状态栏胶囊。\n  - 全屏控制层布局与视频实际宽高比解耦；依据文本内容动态撑开清晰度与线路胶囊宽度，并针对顶部文字可读性、横屏位置偏移与进度条粗细进行细节打磨。\n- **播放与弹幕设置面板重构**：\n  - 统一全站设置齿轮图标，按 Apple HIG 重构视频详情与直播间的播放设置菜单及弹幕设置表单（Form），完善听视频模式回退逻辑。\n- **视频详情页功能与修复**：\n  - 相关推荐列表自动过滤已观看视频，加固详情页路由复用；新增「隐藏相关推荐统计数据」与「自定义详情默认内容标签页」设置项。\n  - 优化分集与详情弹窗交互，采用分层滚动优先（scroll-first）停靠高度与自适应高度策略；修复 iPhone Duo 分栏模式下内联清晰度/字幕弹窗导致播放页意外弹出的问题；修复「稍后再看」状态同步及首页推荐卡片发布时间展示。\n\n---\n\n### 四、动态、首页、我的页与全端布局规范\n\n- **自适应边距与排版统一**：\n  - 抽取统一自适应居中容器 `adaptiveCenteredFeedContainer`，将 iPhone 常规页面左右边距统一为 `16pt`，对齐首页、动态、直播、搜索（含骨架屏与空状态）、UP 主空间及 iPhone Duo 封面页间距。\n  - 动态流卡片字号排版与 UP 主徽章样式对齐首页卡片，动态详情页恢复顶部柔和滚动边缘效果。\n- **细节与基础体验修复**：\n  - **评论区**：修复新增评论追加后 gRPC 评论分页允许复用会话游标的问题。\n  - **看图器**：修复分页全屏图片缩放时底部安全区裁剪显示异常。\n  - **「我的」与动态页**：动态页头精简为纯头像展示；历史记录页面新增本地搜索能力；关于页面支持展示版本号与构建号。\n\n---\n\n### 五、发布产物与校验信息\n\n- **Git 提交**：`c82c7768`（`main` 分支）\n- **应用版本**：`2.0.1`（Build `334`）\n- **未签名 IPA**：`bili-release-unsigned.ipa`（Bundle ID：`com.rayc.cilicili`，已校验无 `_CodeSignature` 与 `embedded.mobileprovision`，可供自签工具重签安装）\n- **SHA-256 校验值**：\n  ```text\n  583b3275eaf9754ba0421cdef6ebc36eb93608c4d781c340ff1399a1e780d1ae  bili-release-unsigned.ipa\n  ```",
       "versions": [
         {
           "version": "2.2.3",
           "date": "2026-12-18T13:23:52Z",
-          "localizedDescription": "## v2.0.3 更新说明（Build 569）\n\n本版本在 `v2.0.2`（Build `503`）基础上累计推进 31 个提交，带来了 **iPad 与 iPhone Duo 横屏三区双栏视频播放页重构与局部原生液态玻璃弹窗体系、视频详情页可选「显示操作按钮数量」等宽胶囊样式、全形态统一 Apple HIG 评论与回复输入舱、应用内 GitHub Releases 自动/手动更新检测、动态页可选布局样式显隐管理、播放器底部防误触与旋转隐藏控件原生动画** 等核心新特性与稳定性修复。\n\n---\n\n### 一、iPad 与 iPhone Duo 横屏三区双栏播放页与局部液态玻璃弹窗\n\n- **三区同屏响应式双栏布局**：\n  - 横屏双栏下左栏（占 `63%–69%` 宽度）采用 **顶部固定吸顶播放器 + 下方独立滚动简介与推荐** 布局（播放器舞台受 `min(60% 屏高, 可用高 - 240pt)` 约束，9:16 竖屏视频按原始比例居中且不将简介挤出首屏；左栏宽度 `≥ 660pt` 时相关推荐自动切换 2 列网格，窄分屏与系统无障碍大字号自动回退 1 列）。\n  - 右栏（`320–420pt`）全高独立承载评论区，常驻固定「评论 + 实时条数 + 排序切换」顶栏与 UIKit 评论列表，两栏以 `1px` 系统语义分割线分隔。\n  - 移除双栏模式下冗余的「简介 | 评论」切换器，横屏底栏/右侧竖栏精简为单组 Regular Liquid Glass「返回（支持长按导航历史）+ 加入评论大军悬浮胶囊 + 发弹幕」控件。\n- **右栏专属「评论回复 / 查看对话」原生液态玻璃弹窗**：\n  - 采用原生 SwiftUI `.sheet` + iOS 27 `.presentationPlacement(.trailing)` 实现模态导航栈隔离，左侧视频与简介保持不压暗且可直接交互，彻底修复唤起评论弹窗导致详情页退栈及再次点击视频 `comparisonTypeMismatch` 闪退的问题。\n  - 自动抵消 Duo 右侧 `76pt` 竖栏安全区使评论正文满宽排版；新增分栏中心水平对齐策略（`splitColumnSheetCenterX`），修复 iPadOS 26/27 系统默认 `25pt` 外边距导致评论弹窗整体向左偏移压住视频画面及右侧漏出底层评论文字的问题。\n- **左栏视频下方自适应双档「分P / 合集 / 分集」弹窗**：\n  - 在双栏左栏使用 `.presentationPlacement(.leading)` 弹出自适应双档液态玻璃 Sheet（少量分P紧凑贴底零留白，多集默认停靠于视频正下方 0% 遮挡画面，支持上拉展开第二档至 `82%` 屏高），内置双列 `16:9` 封面紧凑卡片网格、播放中动态波形标识及打开/切换正倒序自动滚动居中定位当前播放集，并锁定左栏水平中心不越过分栏分割线。\n- **评论加载骨架屏窄分栏自适应**：\n  - 重构主评论区 `CommentsSkeletonContent` 与分栏回复弹窗 `CommentLoadingSkeletonRow` 为按可用列宽比例收敛的自适应骨架布局，修复 Duo 横屏窄评论栏下骨架圆形头像与右上角点赞占位色块被左右裁切遮挡的问题。\n\n---\n\n### 二、视频详情页操作按钮计数胶囊、相关推荐与竖屏/外屏限高弹窗\n\n- **新增「显示操作按钮数量」可选开关**：\n  - 在「我的 → 界面与外观 → 视频详情页」的「操作按钮样式」下方新增 **「显示操作按钮数量」** 开关（默认关闭，支持设置脱敏 JSON 备份与恢复）。\n  - 开启后点赞、投币、收藏切换为 **`78×44pt` 固定等宽胶囊**（与首尾 `44×44pt` UP 主头像及「更多」圆钮严格等高，全行五项四段间距严格相等排布；零值或加载中保持等宽胶囊轮廓仅居中显示图标，消除数值变化引发的位移）。\n  - 支持等宽数字翻滚过渡动画、已赞/已收藏实心图标回弹动效，以及点赞/投币/收藏即时乐观 `+1/-1` 更新与 CDN 延迟防回跳对账。\n  - 深度适配双材质语义配色：将 `.biliGlassEffect` 直接挂载于前景胶囊容器避免毛玻璃反压模糊；未选中态在「普通」样式下采用系统 `.secondary` 柔和次级灰（与评论区「热度」按钮一致）、在「液态玻璃」样式下采用系统 `.primary` 清晰主色，免疫浅色播放页白色状态栏 `.dark` 窗口覆盖引发的反白问题。\n- **相关推荐数量扩展为 6 个**：\n  - 视频播放页相关推荐条数由 `5` 条调整为 `6` 条，在单列与宽屏双列网格中均保持整齐双数排布。\n- **竖屏与折叠外屏弹窗严格限制在顶部 16:9 视频下方**：\n  - 为 Duo 折叠外屏、Duo 内屏竖屏与 iPad 竖屏（`.compactStacked`）非竖屏视频下方的分P、评论、评论回复及「查看对话」二级 push 页面统一注入跨 `NavigationStack` 继承的双档贴底限高（`applyManagedStackedBelowVideoDetents`），并在竖向 Duo 折叠外屏覆盖弹窗宿主 `verticalSizeClass = .regular` 及顶栏紧凑关闭/返回按钮，解决外屏评论/对话弹窗可被展开至覆盖全屏以及右侧 `76pt` 竖栏挤压正文宽度的问题。\n\n---\n\n### 三、全形态统一 Apple HIG 液态玻璃评论与回复输入弹窗\n\n- **跨入口、跨屏幕形态统一输入舱尺寸**：\n  - 统一「发主评论 / 主页点评论回复 / 查看回复或对话 Sheet 内点回复 / 动态与专栏评论」全部入口共用同一套键盘正上方居中可读宽度输入舱（普通 iPhone 竖屏 `12pt` 对称边距、Duo 折叠外屏抵消竖栏安全区后全宽对称居中、Duo 展开横屏与 iPad 竖屏 `560pt`、iPad 横屏 `600pt`，6 枚工具按钮完整平铺免横滑），解决原先 Duo 右栏输入框仅 `227pt` 过小及写评论与回复评论弹窗尺寸不一致的问题。\n- **固定上下文顶栏、3 行编辑槽与 `AutoFill` 遮挡抑制**：\n  - 新增固定 `28pt` 上下文顶栏（展示 `发表评论` 或 `回复 @用户名` + 单行原评论引用摘要 + 一键收起按钮）；编辑区升级为 `72pt`（约 3 行）起步至 `144pt` 自动增高凹陷编辑槽（支持中文拼音输入首键即隐动态占位提示）；过滤空焦点时自动弹出的系统 `AutoFill` 气泡遮挡，同时完整保留剪贴板「粘贴」等正常菜单操作。\n\n---\n\n### 四、应用内 GitHub Releases 自动与手动更新检测\n\n- **GitHub Releases 版本检测服务**：\n  - 新增针对 `Rone89/cilicili` 官方仓库的语义化版本比对与更新检测服务，内置 6 小时自动检测冷却与 `If-None-Match`（`ETag` `304`）缓存复用，自动过滤草稿/预发布版本并提取 `.ipa` 附件直链与体积，支持忽略指定版本并在本地升级后自动清理旧标记。\n- **原生更新说明弹窗与「关于」常驻入口**：\n  - 首页首屏稳定后自动静默检查更新；在「我的 → 关于」新增新版胶囊徽标、「检查更新」手动检测行与「启动时自动检查更新」开关。发现新版本时弹出原生液态玻璃更新说明 Sheet，支持浏览更新内容、跳转 GitHub Release、直接下载 `.ipa`、复制链接与忽略当前版本。\n\n---\n\n### 五、播放器手势防误触、旋转隐藏控件动画与动态/全局界面优化\n\n- **底部上滑返回桌面防误触亮度/音量与自动回滚**：\n  - 捕获真实落指起手点 `touchBegan` 消除识别前上漂误差，加宽播放器底部系统手势保护区并在底部 Home 条居中区域阶梯加高（横屏约 `81pt`、竖屏约 `94pt`，同步覆盖非全屏贴底、双栏与直播画面）；当手势被系统接管取消或应用切入后台时，自动将亮度/音量回滚至起手前初值。\n- **横竖屏旋转默认隐藏播放控件与 iOS 原生显隐动画**：\n  - 物理旋转、点击全屏/退出全屏按钮及 180° 翻转过程中与转场完成后均保持播放控件隐藏，不再自动唤醒遮挡画面；修复 SwiftUI 动画事务覆盖问题，为顶部/底部液态玻璃播放控件接入平滑淡入淡出与边缘轻柔位移过渡动画（遵循系统「减弱动态效果」）。\n- **动态页布局样式支持按需隐藏**：\n  - 支持在动态页右上角布局菜单内直接显示/隐藏不需要的样式，或在「我的 → 首页、动态与搜索 → 动态页可选样式」中集中管理（纳入设置备份，至少保留 1 种可见样式）；当仅保留 1 种样式（如仅保留「经典列表」）时自动隐藏动态页右上角样式切换按钮。\n- **全站顶部 Toolbar 按钮统一中性主色**：\n  - 将全站各页面顶部导航栏按钮（历史、稍后再看、收藏夹、消息、私信、动态、直播、UP 主空间、设置编辑、诊断及评论菜单等）统一为 `.primary` 中性主色，消除被全局主题色过度染色的问题（保留语义化红色破坏性按钮）。\n\n---\n\n### 六、导航与稳定性关键修复\n\n- **修复进入直播间立即自动返回 & Duo 折展切换进入视频详情自动退回/右侧栏消失**：\n  - 移除视频详情与直播间 `.appAdaptiveVideoSheet` 在 `NavigationStack` 推入",
           "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.2.3/bili-release-unsigned.ipa",
           "size": 25320689,
           "minOSVersion": "26.1",
@@ -159,7 +139,6 @@
         {
           "version": "2.0.2",
           "date": "2026-12-06T13:50:03Z",
-          "localizedDescription": "## v2.0.2 更新说明（Build 503）\n\n本版本在 `v2.0.1` 基础上累计推进 **85 个提交**，带来了 **底部 TabBar 自由定制与全站底部返回导航**、**空降助手（SponsorBlock）服务迁移与本地多信号识别**、**弹幕防挡字幕与原生 UIKit 同步层渲染重构**、**零脱离全屏转场与原生 iOS 27 底部栏弹窗**、**评论区独立「屏蔽置顶抽奖动态」开关**、**iPhone Duo 折叠屏内外屏全宽与竖栏深度适配**、**设置脱敏 JSON 备份/恢复** 等核心新功能与全方位体验优化。\n\n---\n\n### 一、底部 TabBar 自由定制与单手导航体验升级\n\n- **可选一级 Tab 扩展与 5 个上限管理**：\n  - 在原有默认页面之外，新增 **「账号收藏」「消息」「稍后再看」「历史（观看记录）」** 4 个可选根级 Tab（其中「消息」Tab 支持原生未读计数红点徽标）。\n  - 底部 TabBar 统一限制最多显示 **5 个 Tab**；在「外观与显示 → 底部 Tab 显示」中支持独立开关与 **拖拽调整顺序**，首页右上角菜单仅保留被隐藏的默认一级页面。\n- **全站二级页面底部返回栏**：\n  - 将二级与深层推送页面的返回按钮统一移至底部工具栏左侧（支持长按调出导航历史菜单），配合优化后的系统边缘/内容右滑返回，大幅提升大屏单手返回效率。\n- **动态与专栏导航视觉统一**：\n  - 动态页主标题随当前筛选分组实时更新，动态与专栏顶部工具栏统一采用 SF Symbol 图标风格与主色调，动态详情分享整合至右上角更多菜单。\n\n---\n\n### 二、空降助手（SponsorBlock）全面升级\n\n- **新服务节点迁移与自动容灾**：\n  - 参考 BiliPai 实践将空降助手默认服务迁移至 `https://bsbsb.top`，内置官方节点自动故障转移（Failover），并提供自定义服务器地址与完整空降偏好设置。\n- **本地多信号智能检测**：\n  - 当云端暂无标记片段时，结合评论区置顶链接/时间戳、视频简介/章节与弹幕关键词进行本地多信号识别，自动发现恰饭/推广段落，显著提升空降助手可用性。\n\n---\n\n### 三、播放器全屏转场、原生弹窗与稳定性增强\n\n- **零脱离（Zero-Detach）全屏转场与交互式下拉退出**：\n  - 新增不脱离播放视图的平滑全屏转场舞台，支持交互式下拉手势顺滑退出全屏，并支持左右双向横屏全屏。\n  - 修复竖屏视频误触发横屏旋转、全屏顶部系统手势干扰、快速连续进出全屏状态异常、横竖屏旋转状态栏闪烁以及控制中心暂停后恢复卡死等问题；对齐视频/直播详情页状态栏进出过渡行为。\n- **原生 iOS 27 底部栏弹窗体系**：\n  - 视频详情、评论与播放工具全面接入原生底部栏 Sheet 交互，统一顶部柔和边缘模糊效果，竖屏播放场景下弹窗高度自适应并收敛上限至屏幕 65%，修复评论弹窗崩溃、返回按钮响应与内容间距问题。\n- **细节与内存管理优化**：\n  - 暂停态播放器顶部收起/展开响应改为即时流畅动画，完全收起后隐藏被遮挡的播放器容器；新增系统内存压力监听与自动缓存裁剪机制。\n\n---\n\n### 四、弹幕引擎重构：防挡字幕、重复合并与原生高帧渲染\n\n- **智能防挡字幕（`dm_mask`）与重复弹幕合并**：\n  - 支持解析 B 站原生人物蒙版（`dm_mask`），实现弹幕自动避让视频人物主体；新增重复/刷屏弹幕自动合并与计数折叠功能。\n- **原生 UIKit 同步层渲染与帧率可选**：\n  - 重构为原生 UIKit `AVSynchronizedLayer` 渲染宿主与无锁 CoreText 光栅化，支持柔和光晕描边（Soft Halo）、像素对齐轨道、单调 VSync 时钟、严格 LRU 密集弹幕缓存与 **弹幕帧率可选**（默认 60fps，支持按需 120Hz 滚动），大幅降低高密度弹幕下的掉帧与主线程负担。\n- **弹幕稳定性诊断与压测工具**：\n  - 「开发者与诊断」新增弹幕稳定性实时检视器与合成高密度弹幕压测基准。\n\n---\n\n### 五、评论区内容过滤与分页交互修复\n\n- **新增「屏蔽置顶抽奖动态」独立开关**：\n  - 在「内容过滤」中提供独立开关，可精准屏蔽 UP 主在评论区置顶的抽奖动态，不影响正常置顶评论及其他评论过滤规则。\n- **折叠评论页脚互斥与续页修复**：\n  - 修复常规评论加载完毕且存在折叠评论时，底部同时显示「查看更多评论」与「没有更多评论了」的问题；补齐折叠评论 `nextOffset` 连续加载，并修复不可用评论提示行与顶栏重叠的问题。\n\n---\n\n### 六、iPhone Duo 折叠屏内外屏全宽与竖栏深度适配\n\n- **外屏/展开内屏全宽布局与独立栏位方向**：\n  - 外屏与展开内屏自动隐藏系统状态栏并将首页、动态、视频、直播与「我的」页面全宽铺开；在「外观与显示」中新增 **外屏 TabBar 与工具栏方向** 及 **内屏横屏 TabBar 与工具栏方向** 独立切换（横向底栏 / 右侧竖栏），展开双栏视频详情页同样原生支持右侧竖栏。\n- **收藏夹进入视频流畅度专项优化**：\n  - 修复 Duo 右侧安全区中和器正反馈级联重排与压栈首帧宽度抖动；将收藏夹与 UP 主空间收藏全面改造为值路由，解耦收藏夹列表对 `LibraryStore` 的整库监听，并补齐收藏夹条目 `ugc.first_cid` 解析以加速视频启播。\n- **展开内屏横屏返回位移修复**：\n  - 修复在展开内屏横屏 + 右侧竖栏模式下，从「我的」任意二级页返回后因顶部浮动标题安全区误判与脱窗中和态重置引起的 48pt 内容上移与宽度抖动。\n\n---\n\n### 七、看图器升级、设置备份、架构精简与辅助工具\n\n- **Zoomy 看图器升级**：重构为 UIKit 分页容器，支持二维拖拽关闭（2D Dismiss）与可见性检测。\n- **设置备份与恢复**：新增脱敏 JSON 设置导出与导入功能（不含任何登录凭证），支持自签重装或跨设备一键恢复全部偏好（包含底部 Tab 顺序、空降助手、评论过滤与 Duo 栏位方向等）。\n- **代码架构精简**：将 1,251 个分散源码文件收敛整合为 144 个高内聚模块，精简约 45.5% 应用代码量，提升编译速度与长期可维护性。\n- **真机脚本与赞助文档**：新增一键拉取最新工作树并签名安装真机的 `Scripts/install_latest_device.sh` 脚本；更新 `SUPPORT.md` 补齐微信收款码并优化说明文档。\n\n---\n\n### 八、发布产物与校验信息\n\n- **Git 提交**：`52fd8404`（`main` 分支）\n- **应用版本**：`2.0.2`（Build `503`）\n- **最低系统要求**：iOS 26.1+\n- **未签名 IPA**：`bili-release-unsigned.ipa`（Bundle ID：`com.rayc.cilicili`，已校验无 `_CodeSignature` 与 `embedded.mobileprovision`，可供自签工具重签安装）\n- **SHA-256 校验值**：\n  ```text\n  0657534069fe24b7f3f78ce50d033b6c5ca858deed28e9466ae62ffd75c59fbe  bili-release-unsigned.ipa\n  ```",
           "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.0.2/bili-release-unsigned.ipa",
           "size": 27564242,
           "minOSVersion": "26.1",
@@ -168,7 +147,6 @@
         {
           "version": "2.0.1",
           "date": "2026-12-03",
-          "localizedDescription": "## v2.0.1 更新说明（Build 334）\n\n本版本在 `v2.0.0` 基础上累计推进 80 个提交，重点补齐 **iOS 原生搜索联想词与最近历史体验**，全面重塑 **直播广场与直播间播放/聊天交互**，采用 **Apple HIG 与 Liquid Glass 规范升级播放器控件与设置面板**，并统一全端自适应页面边距与弹幕渲染架构。\n\n---\n\n### 一、搜索体验升级\n\n- **iOS 原生搜索联想词**：\n  - 修复 B 站联想词接口地址为 `https://s.search.bilibili.com/main/suggest`，将输入防抖缩短至 `200ms`，并在输入与请求在途期间保持联想态，避免每次键入时闪回“大家都在搜”。\n  - 采用 iOS `InsetGrouped` 圆角分组卡片与 `44pt` 内缩分割线设计；自动置顶最多 2 条命中的本地搜索历史（前缀匹配优先，展示时钟图标）并与远端联想词（放大镜图标）合并去重，最多展示 8 条。\n  - 支持关键词高亮：优先解析接口 `<em class=\"suggest_high_light\">` 标记并兜底不区分大小写子串匹配，以强调色半粗体突出匹配词。\n  - 实现双热区交互：点击整行直接收起键盘并搜索，点击右侧 `44×46pt` 的 `↖` 按钮将词条填入搜索框、保持聚焦并拉取下一级联想；卡片底部附带「搜索「当前关键词」」兜底入口。\n- **最近搜索历史**：支持本地保存最近 10 条搜索记录，在发现页展示并支持一键点击搜索、单条删除与一键清空；同步修复搜索状态快照未包含搜索历史的问题。\n- **直播间搜索**：搜索页新增支持直播间检索与结果展示。\n\n---\n\n### 二、直播广场与直播间全面升级\n\n- **直播广场改版**：\n  - 新增已关注主播头像条与「关注直播间」列表展示，重构分页加载链路提升稳定性。\n  - 将直播分区分类筛选整合进原生导航工具栏，保持列表视觉清爽。\n- **聊天优先的直播间布局**：\n  - 采用以聊天弹幕为主导的竖屏直播间布局，精简设置项与界面层级。\n  - 接入原生工具栏与全屏主播信息胶囊菜单；直播间播放设置弹窗与竖屏交互全面向视频详情页 1:1 对齐，竖屏全屏下采用适配竖屏弹窗、精简线路胶囊文案并优化底部工具栏样式。\n- **直播后台播放、画中画与「听直播」**：\n  - 直播间支持后台持续播放、系统画中画（PiP）以及应用内迷你播放器接管切换，菜单提供后台播放开关、竖屏 PiP 与迷你播放器快捷入口。\n  - 新增直播「听视频 / 听直播」纯音频播放模式，兼顾后台收听场景。\n- **直播播放与弹幕稳定性修复**：\n  - 修复直播 PiP 视频表面重复附着风暴、切出即刻被迷你播放器劫持及恢复卡顿问题，完善直播启播回退与卡顿恢复策略。\n  - 将直播弹幕全面统一到同步层渲染器（`DanmakuSynchronizedLayerView`），移除旧 Metal 弹幕后端与相关诊断残留，提升跨端时间轴同步稳定性。\n\n---\n\n### 三、播放器与视频详情页（Apple HIG & Liquid Glass）\n\n- **Liquid Glass 播放控件重设计**：\n  - 依照 iOS 26/27 Liquid Glass 与 Apple HIG 重设计全屏/竖屏自适应播放控件与全屏顶部状态栏胶囊。\n  - 全屏控制层布局与视频实际宽高比解耦；依据文本内容动态撑开清晰度与线路胶囊宽度，并针对顶部文字可读性、横屏位置偏移与进度条粗细进行细节打磨。\n- **播放与弹幕设置面板重构**：\n  - 统一全站设置齿轮图标，按 Apple HIG 重构视频详情与直播间的播放设置菜单及弹幕设置表单（Form），完善听视频模式回退逻辑。\n- **视频详情页功能与修复**：\n  - 相关推荐列表自动过滤已观看视频，加固详情页路由复用；新增「隐藏相关推荐统计数据」与「自定义详情默认内容标签页」设置项。\n  - 优化分集与详情弹窗交互，采用分层滚动优先（scroll-first）停靠高度与自适应高度策略；修复 iPhone Duo 分栏模式下内联清晰度/字幕弹窗导致播放页意外弹出的问题；修复「稍后再看」状态同步及首页推荐卡片发布时间展示。\n\n---\n\n### 四、动态、首页、我的页与全端布局规范\n\n- **自适应边距与排版统一**：\n  - 抽取统一自适应居中容器 `adaptiveCenteredFeedContainer`，将 iPhone 常规页面左右边距统一为 `16pt`，对齐首页、动态、直播、搜索（含骨架屏与空状态）、UP 主空间及 iPhone Duo 封面页间距。\n  - 动态流卡片字号排版与 UP 主徽章样式对齐首页卡片，动态详情页恢复顶部柔和滚动边缘效果。\n- **细节与基础体验修复**：\n  - **评论区**：修复新增评论追加后 gRPC 评论分页允许复用会话游标的问题。\n  - **看图器**：修复分页全屏图片缩放时底部安全区裁剪显示异常。\n  - **「我的」与动态页**：动态页头精简为纯头像展示；历史记录页面新增本地搜索能力；关于页面支持展示版本号与构建号。\n\n---\n\n### 五、发布产物与校验信息\n\n- **Git 提交**：`c82c7768`（`main` 分支）\n- **应用版本**：`2.0.1`（Build `334`）\n- **未签名 IPA**：`bili-release-unsigned.ipa`（Bundle ID：`com.rayc.cilicili`，已校验无 `_CodeSignature` 与 `embedded.mobileprovision`，可供自签工具重签安装）\n- **SHA-256 校验值**：\n  ```text\n  583b3275eaf9754ba0421cdef6ebc36eb93608c4d781c340ff1399a1e780d1ae  bili-release-unsigned.ipa\n  ```",
           "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.0.1/bili-release-unsigned.ipa",
           "size": 27768231,
           "buildVersion": "334",
@@ -177,7 +155,6 @@
         {
           "version": "2.0.0",
           "date": "2026-11-30T18:44:55Z",
-          "localizedDescription": "## v2.0.0 更新说明\n\n### 界面与 Apple HIG 体验升级\n- **首页重构**：卡片字号、圆角、间距与原生顶栏动效对齐 Apple HIG，支持自适应多列网格，优化卡片排版与封面角标精简展示。\n- **动态页优化**：默认采用「等高网格」布局，统一经典列表、等高网格与瀑布流在各尺寸屏幕下的标准左右边距（iPhone 16pt / 20pt，平板 24 / 28 / 32pt），规范空白/错误态与卡片视觉层次。\n- **「我的」页与设置分组重构**：新增显式「账号管理与分流」入口、独立页尾退出区与柔和低饱和度图标徽章；将设置按功能域重组为「外观与显示」「首页、动态与搜索」「详情与评论」「播放设置」「内容过滤」「隐私」「缓存空间与清理」「开发者与诊断」，并移除应用内版本号后的构建号显示。\n- **视频详情与评论区**：优化竖屏进度条交互热区与视频简介排版，新增无评论空状态友好提示，修复评论输入框时间点按钮图标。\n\n### 性能优化\n- **首页推荐流**：提升上传时间（`pubdate`）流式分批补全并发与优先级，首屏卡片更快显示发布时间。\n- **动态页**：合并 `ScrollView` 双重几何监听，隔离列表/网格状态订阅，改为尾部第 4 条哨兵预分页，新增瀑布流布局 $O(1)$ 缓存并缩短翻页图片预取延迟。\n- **「我的」页**：隔离全局状态订阅避免播放期无效重绘，历史/收藏/稍后再看改为按需懒加载。\n\n### 产物校验\n- 未签名 Release IPA：`bili-release-unsigned.ipa`（Bundle ID: `com.rayc.cilicili`）\n- SHA-256：`4b79143ab0b0028c5cc51b1c610b7b1d717258cf710d0dfe15b50cb7df266761`",
           "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.0.0/bili-release-unsigned.ipa",
           "size": 27322877,
           "minOSVersion": "26.1"
@@ -185,7 +162,6 @@
       ],
       "version": "2.2.3",
       "versionDate": "2026-12-18T13:23:52Z",
-      "versionDescription": "## v2.0.3 更新说明（Build 569）\n\n本版本在 `v2.0.2`（Build `503`）基础上累计推进 31 个提交，带来了 **iPad 与 iPhone Duo 横屏三区双栏视频播放页重构与局部原生液态玻璃弹窗体系、视频详情页可选「显示操作按钮数量」等宽胶囊样式、全形态统一 Apple HIG 评论与回复输入舱、应用内 GitHub Releases 自动/手动更新检测、动态页可选布局样式显隐管理、播放器底部防误触与旋转隐藏控件原生动画** 等核心新特性与稳定性修复。\n\n---\n\n### 一、iPad 与 iPhone Duo 横屏三区双栏播放页与局部液态玻璃弹窗\n\n- **三区同屏响应式双栏布局**：\n  - 横屏双栏下左栏（占 `63%–69%` 宽度）采用 **顶部固定吸顶播放器 + 下方独立滚动简介与推荐** 布局（播放器舞台受 `min(60% 屏高, 可用高 - 240pt)` 约束，9:16 竖屏视频按原始比例居中且不将简介挤出首屏；左栏宽度 `≥ 660pt` 时相关推荐自动切换 2 列网格，窄分屏与系统无障碍大字号自动回退 1 列）。\n  - 右栏（`320–420pt`）全高独立承载评论区，常驻固定「评论 + 实时条数 + 排序切换」顶栏与 UIKit 评论列表，两栏以 `1px` 系统语义分割线分隔。\n  - 移除双栏模式下冗余的「简介 | 评论」切换器，横屏底栏/右侧竖栏精简为单组 Regular Liquid Glass「返回（支持长按导航历史）+ 加入评论大军悬浮胶囊 + 发弹幕」控件。\n- **右栏专属「评论回复 / 查看对话」原生液态玻璃弹窗**：\n  - 采用原生 SwiftUI `.sheet` + iOS 27 `.presentationPlacement(.trailing)` 实现模态导航栈隔离，左侧视频与简介保持不压暗且可直接交互，彻底修复唤起评论弹窗导致详情页退栈及再次点击视频 `comparisonTypeMismatch` 闪退的问题。\n  - 自动抵消 Duo 右侧 `76pt` 竖栏安全区使评论正文满宽排版；新增分栏中心水平对齐策略（`splitColumnSheetCenterX`），修复 iPadOS 26/27 系统默认 `25pt` 外边距导致评论弹窗整体向左偏移压住视频画面及右侧漏出底层评论文字的问题。\n- **左栏视频下方自适应双档「分P / 合集 / 分集」弹窗**：\n  - 在双栏左栏使用 `.presentationPlacement(.leading)` 弹出自适应双档液态玻璃 Sheet（少量分P紧凑贴底零留白，多集默认停靠于视频正下方 0% 遮挡画面，支持上拉展开第二档至 `82%` 屏高），内置双列 `16:9` 封面紧凑卡片网格、播放中动态波形标识及打开/切换正倒序自动滚动居中定位当前播放集，并锁定左栏水平中心不越过分栏分割线。\n- **评论加载骨架屏窄分栏自适应**：\n  - 重构主评论区 `CommentsSkeletonContent` 与分栏回复弹窗 `CommentLoadingSkeletonRow` 为按可用列宽比例收敛的自适应骨架布局，修复 Duo 横屏窄评论栏下骨架圆形头像与右上角点赞占位色块被左右裁切遮挡的问题。\n\n---\n\n### 二、视频详情页操作按钮计数胶囊、相关推荐与竖屏/外屏限高弹窗\n\n- **新增「显示操作按钮数量」可选开关**：\n  - 在「我的 → 界面与外观 → 视频详情页」的「操作按钮样式」下方新增 **「显示操作按钮数量」** 开关（默认关闭，支持设置脱敏 JSON 备份与恢复）。\n  - 开启后点赞、投币、收藏切换为 **`78×44pt` 固定等宽胶囊**（与首尾 `44×44pt` UP 主头像及「更多」圆钮严格等高，全行五项四段间距严格相等排布；零值或加载中保持等宽胶囊轮廓仅居中显示图标，消除数值变化引发的位移）。\n  - 支持等宽数字翻滚过渡动画、已赞/已收藏实心图标回弹动效，以及点赞/投币/收藏即时乐观 `+1/-1` 更新与 CDN 延迟防回跳对账。\n  - 深度适配双材质语义配色：将 `.biliGlassEffect` 直接挂载于前景胶囊容器避免毛玻璃反压模糊；未选中态在「普通」样式下采用系统 `.secondary` 柔和次级灰（与评论区「热度」按钮一致）、在「液态玻璃」样式下采用系统 `.primary` 清晰主色，免疫浅色播放页白色状态栏 `.dark` 窗口覆盖引发的反白问题。\n- **相关推荐数量扩展为 6 个**：\n  - 视频播放页相关推荐条数由 `5` 条调整为 `6` 条，在单列与宽屏双列网格中均保持整齐双数排布。\n- **竖屏与折叠外屏弹窗严格限制在顶部 16:9 视频下方**：\n  - 为 Duo 折叠外屏、Duo 内屏竖屏与 iPad 竖屏（`.compactStacked`）非竖屏视频下方的分P、评论、评论回复及「查看对话」二级 push 页面统一注入跨 `NavigationStack` 继承的双档贴底限高（`applyManagedStackedBelowVideoDetents`），并在竖向 Duo 折叠外屏覆盖弹窗宿主 `verticalSizeClass = .regular` 及顶栏紧凑关闭/返回按钮，解决外屏评论/对话弹窗可被展开至覆盖全屏以及右侧 `76pt` 竖栏挤压正文宽度的问题。\n\n---\n\n### 三、全形态统一 Apple HIG 液态玻璃评论与回复输入弹窗\n\n- **跨入口、跨屏幕形态统一输入舱尺寸**：\n  - 统一「发主评论 / 主页点评论回复 / 查看回复或对话 Sheet 内点回复 / 动态与专栏评论」全部入口共用同一套键盘正上方居中可读宽度输入舱（普通 iPhone 竖屏 `12pt` 对称边距、Duo 折叠外屏抵消竖栏安全区后全宽对称居中、Duo 展开横屏与 iPad 竖屏 `560pt`、iPad 横屏 `600pt`，6 枚工具按钮完整平铺免横滑），解决原先 Duo 右栏输入框仅 `227pt` 过小及写评论与回复评论弹窗尺寸不一致的问题。\n- **固定上下文顶栏、3 行编辑槽与 `AutoFill` 遮挡抑制**：\n  - 新增固定 `28pt` 上下文顶栏（展示 `发表评论` 或 `回复 @用户名` + 单行原评论引用摘要 + 一键收起按钮）；编辑区升级为 `72pt`（约 3 行）起步至 `144pt` 自动增高凹陷编辑槽（支持中文拼音输入首键即隐动态占位提示）；过滤空焦点时自动弹出的系统 `AutoFill` 气泡遮挡，同时完整保留剪贴板「粘贴」等正常菜单操作。\n\n---\n\n### 四、应用内 GitHub Releases 自动与手动更新检测\n\n- **GitHub Releases 版本检测服务**：\n  - 新增针对 `Rone89/cilicili` 官方仓库的语义化版本比对与更新检测服务，内置 6 小时自动检测冷却与 `If-None-Match`（`ETag` `304`）缓存复用，自动过滤草稿/预发布版本并提取 `.ipa` 附件直链与体积，支持忽略指定版本并在本地升级后自动清理旧标记。\n- **原生更新说明弹窗与「关于」常驻入口**：\n  - 首页首屏稳定后自动静默检查更新；在「我的 → 关于」新增新版胶囊徽标、「检查更新」手动检测行与「启动时自动检查更新」开关。发现新版本时弹出原生液态玻璃更新说明 Sheet，支持浏览更新内容、跳转 GitHub Release、直接下载 `.ipa`、复制链接与忽略当前版本。\n\n---\n\n### 五、播放器手势防误触、旋转隐藏控件动画与动态/全局界面优化\n\n- **底部上滑返回桌面防误触亮度/音量与自动回滚**：\n  - 捕获真实落指起手点 `touchBegan` 消除识别前上漂误差，加宽播放器底部系统手势保护区并在底部 Home 条居中区域阶梯加高（横屏约 `81pt`、竖屏约 `94pt`，同步覆盖非全屏贴底、双栏与直播画面）；当手势被系统接管取消或应用切入后台时，自动将亮度/音量回滚至起手前初值。\n- **横竖屏旋转默认隐藏播放控件与 iOS 原生显隐动画**：\n  - 物理旋转、点击全屏/退出全屏按钮及 180° 翻转过程中与转场完成后均保持播放控件隐藏，不再自动唤醒遮挡画面；修复 SwiftUI 动画事务覆盖问题，为顶部/底部液态玻璃播放控件接入平滑淡入淡出与边缘轻柔位移过渡动画（遵循系统「减弱动态效果」）。\n- **动态页布局样式支持按需隐藏**：\n  - 支持在动态页右上角布局菜单内直接显示/隐藏不需要的样式，或在「我的 → 首页、动态与搜索 → 动态页可选样式」中集中管理（纳入设置备份，至少保留 1 种可见样式）；当仅保留 1 种样式（如仅保留「经典列表」）时自动隐藏动态页右上角样式切换按钮。\n- **全站顶部 Toolbar 按钮统一中性主色**：\n  - 将全站各页面顶部导航栏按钮（历史、稍后再看、收藏夹、消息、私信、动态、直播、UP 主空间、设置编辑、诊断及评论菜单等）统一为 `.primary` 中性主色，消除被全局主题色过度染色的问题（保留语义化红色破坏性按钮）。\n\n---\n\n### 六、导航与稳定性关键修复\n\n- **修复进入直播间立即自动返回 & Duo 折展切换进入视频详情自动退回/右侧栏消失**：\n  - 移除视频详情与直播间 `.appAdaptiveVideoSheet` 在 `NavigationStack` 推入",
       "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.2.3/bili-release-unsigned.ipa",
       "size": 25320689,
       "iconURL": "https://raw.githubusercontent.com/uaococ/source/main/icons/cilicili.png",
@@ -195,8 +171,6 @@
       "name": "Facet",
       "bundleIdentifier": "com.wq.hotd0g",
       "developerName": "huami1314",
-      "subtitle": "iPhone 系统自定义工具",
-      "localizedDescription": "适用于 iPhone 的系统自定义工具：钱包卡面、自定义应用图标、应用红点角标、状态栏覆盖、原生相机开关、系统调整、通话录音静音、快捷指令与控制中心小组件。支持 iOS 26.0–27.3 RC。由 huamidev 开发。",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Facet/main/Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
       "category": "utilities",
       "versions": [
@@ -225,8 +199,6 @@
       "name": "iPadn",
       "bundleIdentifier": "app.local.iPadn",
       "developerName": "mengangs",
-      "subtitle": "Search, download and install the apps you own",
-      "localizedDescription": "Search, download and install the apps you own on iPhone and iPad: older versions, apps removed from sale, regional price comparison, TestFlight download and native install. Free, open source, ad-free, 11 languages.\n\n在 iPhone 和 iPad 上搜索、下载、安装你拥有的 App：历史版本、已下架应用、多地区比价、TestFlight 下载与原生安装。免费开源，没有广告。",
       "iconURL": "https://raw.githubusercontent.com/uaococ/source/main/icons/iPadn.png",
       "tintColor": "#111111",
       "category": "utilities",
@@ -266,15 +238,12 @@
       "name": "iReloc",
       "bundleIdentifier": "com.ireloc.ios",
       "developerName": "copymuse",
-      "subtitle": "iOS accessory-level location simulator (Virtual Accessory GPS)",
-      "localizedDescription": "iOS accessory-level location simulator (Virtual Accessory GPS).",
       "iconURL": "https://raw.githubusercontent.com/copymuse/iReloc/main/docs/icon.png",
       "category": "utilities",
       "versions": [
         {
           "version": "1.1.0",
           "date": "2026-12-10T12:20:10Z",
-          "localizedDescription": "- **Anti-Reselling & Disclaimer**: Added clear anti-reselling notices and legal disclaimers.\n- **Fixed Plaintext MFi-v3 Credential Exposure in IPA**: Removed plaintext `MFi/` files from the `.ipa` bundle and switched to encrypted embedded credential protection.\n- **Comprehensive AI-Assisted UI & UX Polish**: Refined the UI and interaction experience across all screens with AI assistance for a cleaner interface and smoother, friendlier interactions.\n- **Anti-Snapback & Background Keep-Alive Enhancements**: Eliminated void-fix gaps during live updates and soft reconnects, added high-authority distant NMEA output, smooth micro-drift, `CLBackgroundActivitySession` authorization guards, and expanded `gs-loc` anti-snapback rules.\n- **Copy & Localization Refinements**: Polished user-facing copy across all 6 languages into clear, plain guidance and added Settings navigation hints to the PiP refresh overlay.",
           "downloadURL": "https://github.com/copymuse/iReloc/releases/download/1.1.0/iReloc-v1.1.0.ipa",
           "size": 6845016,
           "buildVersion": "10",
@@ -283,7 +252,6 @@
       ],
       "version": "1.1.0",
       "versionDate": "2026-12-10T12:20:10Z",
-      "versionDescription": "- **Anti-Reselling & Disclaimer**: Added clear anti-reselling notices and legal disclaimers.\n- **Fixed Plaintext MFi-v3 Credential Exposure in IPA**: Removed plaintext `MFi/` files from the `.ipa` bundle and switched to encrypted embedded credential protection.\n- **Comprehensive AI-Assisted UI & UX Polish**: Refined the UI and interaction experience across all screens with AI assistance for a cleaner interface and smoother, friendlier interactions.\n- **Anti-Snapback & Background Keep-Alive Enhancements**: Eliminated void-fix gaps during live updates and soft reconnects, added high-authority distant NMEA output, smooth micro-drift, `CLBackgroundActivitySession` authorization guards, and expanded `gs-loc` anti-snapback rules.\n- **Copy & Localization Refinements**: Polished user-facing copy across all 6 languages into clear, plain guidance and added Settings navigation hints to the PiP refresh overlay.",
       "downloadURL": "https://github.com/copymuse/iReloc/releases/download/1.1.0/iReloc-v1.1.0.ipa",
       "size": 6845016,
       "minOSVersion": "16.0"
@@ -292,8 +260,6 @@
       "name": "LiveContainer",
       "bundleIdentifier": "com.kdt.livecontainer",
       "developerName": "LiveContainer Team",
-      "subtitle": "Run iOS apps without actually installing them!",
-      "localizedDescription": "An app launcher that runs iOS apps without actually installing them.",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/master/apps/LiveContainer+SideStore/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/master/apps/LiveContainer+SideStore/images/apps.webp",
@@ -306,7 +272,6 @@
         {
           "version": "3.8.16",
           "date": "2026-12-18T16:08:57Z",
-          "localizedDescription": "**Commit:** [5e25b29094b47cce3112de078d5cf63ac363bb8d](https://github.com/LiveContainer/LiveContainer/commit/5e25b29094b47cce3112de078d5cf63ac363bb8d)\n**Message:** show device model in sidestore info overlay, bump version\n\nThis is a nightly release [created automatically with GitHub Actions workflow](https://github.com/LiveContainer/LiveContainer/actions/runs/47486313520/attempts/1).",
           "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer.ipa",
           "size": 3073366,
           "minOSVersion": "15.0"
@@ -314,7 +279,6 @@
       ],
       "version": "3.8.16",
       "versionDate": "2026-12-18T16:08:57Z",
-      "versionDescription": "**Commit:** [5e25b29094b47cce3112de078d5cf63ac363bb8d](https://github.com/LiveContainer/LiveContainer/commit/5e25b29094b47cce3112de078d5cf63ac363bb8d)\n**Message:** show device model in sidestore info overlay, bump version\n\nThis is a nightly release [created automatically with GitHub Actions workflow](https://github.com/LiveContainer/LiveContainer/actions/runs/47486313520/attempts/1).",
       "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer.ipa",
       "size": 3073366,
       "minOSVersion": "15.0",
@@ -328,8 +292,6 @@
       "name": "PureLive",
       "bundleIdentifier": "com.mystyle.purelive.liu",
       "developerName": "liuchuancong",
-      "subtitle": "基于 Flutter 的开源多平台直播聚合播放器",
-      "localizedDescription": "纯粹直播（Pure Live）是一款基于 Flutter 的开源第三方多平台直播聚合播放器，支持 Bilibili、虎牙、斗鱼、快手、抖音、网易 CC、Twitch 等平台，以及自定义 M3U/M3U8 直播源。",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PureLive/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PureLive/images/list.webp",
@@ -342,7 +304,6 @@
         {
           "version": "3.1.19",
           "date": "2026-10-10T04:32:55Z",
-          "localizedDescription": "# 纯粹直播 v3.1.19\n|版本|下载地址|\n|---|---|\n|TV版|[pure_live_TV](https://github.com/liuchuancong/pure_live_TV/releases/latest)|\n|Windows/macOS/Android/iOS版|[pure_live](https://github.com/liuchuancong/pure_live/releases/latest)|\n### 🖥️ Windows 版\n- **Portable ZIP**：解压即用，无需安装\n- **EXE 安装包**：适合所有用户\n- **MSIX 包**：现代应用格式，支持干净卸载\n- 适配：Windows 10/11 x64\n### 🍎 macOS 版\n- macOS 桌面版\n- Universal：Apple Silicon + Intel\n- ZIP / DMG\n### 📱 Android 版\n- Android 8.0+（API 26，FFmpegKit 录制依赖要求）\n- ARM64-v8a\n- ARMv7\n- x86_64\n- 统一 SHA256 校验文件：[**ANDROID_SHA256SUM.txt**](https://github.com/liuchuancong/pure_live/releases/download/v3.1.19/ANDROID_SHA256SUM.txt)\n### 🐧 Linux 版\n- Linux x64\n- **DEB 安装包**：适合 Debian/Ubuntu 及其衍生发行版\n- **Portable ZIP / tar.gz**：解压即用，无需安装\n### 🍎 iOS 版\n- unsigned iOS device application\n- TrollStore / ad-hoc IPA\n- ARM64\n### 🔧 Build Metadata\n[**BUILD_METADATA.json**](https://github.com/liuchuancong/pure_live/releases/download/v3.1.19/BUILD_METADATA.json)\n### 📝 本次更新\nversion: 3.1.19\n版本更新：\n- 修复部分bug",
           "downloadURL": "https://github.com/liuchuancong/pure_live/releases/download/v3.1.19/PureLive-3.1.19-4108-ios-arm64-trollstore.ipa",
           "size": 66858114,
           "minOSVersion": "15.6"
@@ -350,7 +311,6 @@
       ],
       "version": "3.1.19",
       "versionDate": "2026-10-10T04:32:55Z",
-      "versionDescription": "# 纯粹直播 v3.1.19\n|版本|下载地址|\n|---|---|\n|TV版|[pure_live_TV](https://github.com/liuchuancong/pure_live_TV/releases/latest)|\n|Windows/macOS/Android/iOS版|[pure_live](https://github.com/liuchuancong/pure_live/releases/latest)|\n### 🖥️ Windows 版\n- **Portable ZIP**：解压即用，无需安装\n- **EXE 安装包**：适合所有用户\n- **MSIX 包**：现代应用格式，支持干净卸载\n- 适配：Windows 10/11 x64\n### 🍎 macOS 版\n- macOS 桌面版\n- Universal：Apple Silicon + Intel\n- ZIP / DMG\n### 📱 Android 版\n- Android 8.0+（API 26，FFmpegKit 录制依赖要求）\n- ARM64-v8a\n- ARMv7\n- x86_64\n- 统一 SHA256 校验文件：[**ANDROID_SHA256SUM.txt**](https://github.com/liuchuancong/pure_live/releases/download/v3.1.19/ANDROID_SHA256SUM.txt)\n### 🐧 Linux 版\n- Linux x64\n- **DEB 安装包**：适合 Debian/Ubuntu 及其衍生发行版\n- **Portable ZIP / tar.gz**：解压即用，无需安装\n### 🍎 iOS 版\n- unsigned iOS device application\n- TrollStore / ad-hoc IPA\n- ARM64\n### 🔧 Build Metadata\n[**BUILD_METADATA.json**](https://github.com/liuchuancong/pure_live/releases/download/v3.1.19/BUILD_METADATA.json)\n### 📝 本次更新\nversion: 3.1.19\n版本更新：\n- 修复部分bug",
       "downloadURL": "https://github.com/liuchuancong/pure_live/releases/download/v3.1.19/PureLive-3.1.19-4108-ios-arm64-trollstore.ipa",
       "size": 66858114,
       "minOSVersion": "15.6"
@@ -359,13 +319,10 @@
       "name": "SideInstaller",
       "bundleIdentifier": "com.frizzlem.sideinstaller",
       "developerName": "FrizzleM",
-      "subtitle": "在设备上直接安装 SideStore（iOS 27）",
-      "localizedDescription": "## Brand new siboot\r\n\r\nSiboot now has a SideInstaller-like UI and has almost any feature sideinstaller has. This includes being able to install any app (Sidestore, Livecontainer, Altstore, Madeira or custom .ipas) and use any tool (JIT, Pairing, Certificates, etc.)\r\n\r\n## v2.4.0 changes\r\n\r\n- New “My Apps” tab, where users can view the apps they have side loaded with their account’s free dev cert and refresh them at any time (as long as they were installed by Sideinstaller). This was already available in the tools but adding a tab for it makes it easier for users to be aware of.",
       "versions": [
         {
           "version": "2.6.0",
           "date": "2026-12-20T18:52:22Z",
-          "localizedDescription": "## v2.4.2 fixes\n\n- SideStore's certificate imports again when SideStore sends it with the wrong password (\"MAC tag mismatch\", #130).\n- Tools › Pairing has an **Import pairing file** button, next to generating and exporting one (#126).\n- When Apple asks which certificate to revoke, the one SideInstaller itself is signed with is marked and listed last, since revoking it stops SideInstaller from opening (#133). Tools › Certificates marks it too.\n- JIT and Location spoofing download the developer disk image from raw.githubusercontent.com or jsDelivr when github.com doesn't answer (#179).\n- IPAs whose files carry setuid or setgid bits no longer stop at \"Sign the app\" with \"Operation not permitted\" (#119).",
           "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.6.0/SideInstaller.ipa",
           "size": 13030842,
           "minOSVersion": "17.4",
@@ -374,7 +331,6 @@
         {
           "version": "2.4.1",
           "date": "2026-12-04T08:36:13Z",
-          "localizedDescription": "## v2.4.1 fixes\n\n- Signing in works with an Apple ID typed with a capital letter (Name@icloud.com used to fail as a wrong password).\n- Every custom IPA is kept, one per app, so My apps and Shortcuts can refresh all your custom apps, not only the last one imported (#192, #194). Settings › Downloaded IPAs lists them.\n- SideInstaller shows in My apps after it installs itself (#194).\n- Apps that carry an Apple Watch app install without deleting its folder by hand, and so do IPAs zipped on a Mac (`._` files).\n- The Device IP set under Settings › Advanced is kept between launches, for example a reflector's over Tailscale (#198).\n\n## siboot 2.1.0\n\n- `siboot refresh` refreshes the apps siboot installed, so a Shortcut can keep them going ([how](https://github.com/FrizzleM/siboot/tree/main/ashell#refreshing-from-shortcuts)).\n- Pairing recovers after the Picture in Picture was closed, and the pairing popup lists what to check when \"Pair with siboot\" doesn't show.\n- Apps that carry an Apple Watch app install, as in SideInstaller.",
           "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.4.1/SideInstaller.ipa",
           "size": 11996821,
           "minOSVersion": "17.4",
@@ -383,7 +339,6 @@
         {
           "version": "2.4.0",
           "date": "2026-11-30",
-          "localizedDescription": "## Brand new siboot\r\n\r\nSiboot now has a SideInstaller-like UI and has almost any feature sideinstaller has. This includes being able to install any app (Sidestore, Livecontainer, Altstore, Madeira or custom .ipas) and use any tool (JIT, Pairing, Certificates, etc.)\r\n\r\n## v2.4.0 changes\r\n\r\n- New “My Apps” tab, where users can view the apps they have side loaded with their account’s free dev cert and refresh them at any time (as long as they were installed by Sideinstaller). This was already available in the tools but adding a tab for it makes it easier for users to be aware of.",
           "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.4.0/SideInstaller.ipa",
           "size": 11989802,
           "buildVersion": "1",
@@ -392,7 +347,6 @@
       ],
       "version": "2.6.0",
       "versionDate": "2026-12-20T18:52:22Z",
-      "versionDescription": "## v2.4.2 fixes\n\n- SideStore's certificate imports again when SideStore sends it with the wrong password (\"MAC tag mismatch\", #130).\n- Tools › Pairing has an **Import pairing file** button, next to generating and exporting one (#126).\n- When Apple asks which certificate to revoke, the one SideInstaller itself is signed with is marked and listed last, since revoking it stops SideInstaller from opening (#133). Tools › Certificates marks it too.\n- JIT and Location spoofing download the developer disk image from raw.githubusercontent.com or jsDelivr when github.com doesn't answer (#179).\n- IPAs whose files carry setuid or setgid bits no longer stop at \"Sign the app\" with \"Operation not permitted\" (#119).",
       "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.6.0/SideInstaller.ipa",
       "size": 13030842,
       "iconURL": "https://raw.githubusercontent.com/FrizzleM/SideInstaller/main/app-icon.png",
@@ -402,13 +356,10 @@
       "name": "SideKite",
       "bundleIdentifier": "com.zhosix.sidekite",
       "developerName": "zhosix",
-      "subtitle": "全能、美观、高效的 iOS 端签名工具",
-      "localizedDescription": "## What's New\r\n\r\nFixed Apple ID sign-in issues and other bug fixes.\r\n\r\n## 更新日志\r\n\r\n修复Apple ID登录问题和其他一些问题",
       "versions": [
         {
           "version": "2.2.8",
           "date": "2026-12-18T22:51:27Z",
-          "localizedDescription": "## What's New\r\n\r\n1. Adds version downgrading and decryption (dumping) for App Store and TestFlight apps\r\n2. Adds Kite Assistant (AI Agent) to manage and handle everything, including taking direct control of your device, so beginners can make full use of SideKite's powerful features\r\n3. Adds a built-in official software source\r\n4. A wide range of refinements and fixes across features, details, and the overall experience for greater efficiency\r\n\r\n## 更新日志\r\n\r\n1. 新增App Store和TestFlight的app版本降级和解密（脱壳）功能\r\n2. 新增小鸢助手（Ai Agent），管控处理一切，包括直接接管设备，新手也能玩转sidekite强大功能\r\n3. 新增内置官方软件源\r\n4. 一系列问题、功能、细节和体验等优化和修复，体验更好，效率更高",
           "downloadURL": "https://github.com/zhosix/sidekite/releases/download/v2.2.8/SideKite_2.2.8.ipa",
           "size": 61747465,
           "minOSVersion": "17.0",
@@ -417,7 +368,6 @@
         {
           "version": "2.2.2",
           "date": "2026-11-21",
-          "localizedDescription": "## What's New\r\n\r\nFixed Apple ID sign-in issues and other bug fixes.\r\n\r\n## 更新日志\r\n\r\n修复Apple ID登录问题和其他一些问题",
           "downloadURL": "https://github.com/zhosix/sidekite/releases/download/v2.2.2/SideKite_2.2.2.ipa",
           "size": 41101914,
           "buildVersion": "20261121",
@@ -426,7 +376,6 @@
       ],
       "version": "2.2.8",
       "versionDate": "2026-12-18T22:51:27Z",
-      "versionDescription": "## What's New\r\n\r\n1. Adds version downgrading and decryption (dumping) for App Store and TestFlight apps\r\n2. Adds Kite Assistant (AI Agent) to manage and handle everything, including taking direct control of your device, so beginners can make full use of SideKite's powerful features\r\n3. Adds a built-in official software source\r\n4. A wide range of refinements and fixes across features, details, and the overall experience for greater efficiency\r\n\r\n## 更新日志\r\n\r\n1. 新增App Store和TestFlight的app版本降级和解密（脱壳）功能\r\n2. 新增小鸢助手（Ai Agent），管控处理一切，包括直接接管设备，新手也能玩转sidekite强大功能\r\n3. 新增内置官方软件源\r\n4. 一系列问题、功能、细节和体验等优化和修复，体验更好，效率更高",
       "downloadURL": "https://github.com/zhosix/sidekite/releases/download/v2.2.8/SideKite_2.2.8.ipa",
       "size": 61747465,
       "iconURL": "https://sidekite.zhosix.com/apple-touch-icon.png",
@@ -436,8 +385,6 @@
       "name": "SideStore",
       "bundleIdentifier": "com.SideStore",
       "developerName": "SideStore",
-      "subtitle": "iOS 端签名工具（Tina 精简版）",
-      "localizedDescription": "Tina 精简版：三栏、浅色设置、无内置源，更新走本订阅源。",
       "iconURL": "https://raw.githubusercontent.com/uaococ/source/main/icons/SideStore.png",
       "tintColor": "A405FA",
       "versions": [
@@ -463,8 +410,6 @@
       "name": "Simple Live",
       "bundleIdentifier": "com.xycz.simple-live",
       "developerName": "June6699",
-      "subtitle": "支持弹幕与 IPTV 的开源多平台直播聚合播放器",
-      "localizedDescription": "简简单单的看直播（Simple Live）是一款使用 Flutter 开发的开源多平台直播聚合播放器，支持虎牙、斗鱼、哔哩哔哩、抖音、快手等平台的直播与弹幕，并内置公开的 IPTV 直播源。支持关注、标签、历史与弹幕屏蔽词，配置可导入导出，并可通过房间服务、局域网或 WebDAV 同步。",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/SimpleLive/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/SimpleLive/images/home.webp",
@@ -477,7 +422,6 @@
         {
           "version": "1.13.5",
           "date": "2026-12-21T07:04:05Z",
-          "localizedDescription": "# Simple Live v1.13.4 更新速览\r\n\r\n更新日期：2026-11-29\r\n\r\n本版主题：IPTV跨源聚合与多线路播放、全量公开源扩容、自定义分区管理（社区贡献）、IPTV播放稳定性与加载速度优化、探活体系与频道排序优化、主页底栏与平台标签显隐自定义（社区贡献）、移动端安全区域适配、Android 快速切房稳定性、Windows 播放兼容性设置、平板横屏灰屏修复、抖音画质修复。\r\n\r\n追加更新：移动端IPTV无法全屏问题。\r\n\r\n## IPTV 功能全面升级\r\n> [!IMPORTANT]\r\n> \r\n> 注意，不接受IPTV源任何形式的关于不稳定的issue和Discussion，仅支持PR提交\r\n> 另外你可以自定义/自建你自己的IP源.\r\n\r\n- 移除原 12 个频道的精选源，接入 4 个社区稳定公开源，频道扩容至 400+，覆盖央视、卫视、体育、电影及全国各省市地方频道。\r\n- 自动拆分地方频道到对应省份分组，无需手动整理；多源多镜像自动容灾，5 秒超时自动切换，加载页显示完整进度提示。\r\n- 账号管理页新增源开关，支持自由启用/禁用预置源，状态持久化，强制保留至少 1 个启用源。\r\n- 修复横向选择条无法滑动问题，全平台支持手动滚动，选中项自动平滑居中，桌面端适配鼠标滚轮与拖动。\r\n- 完整保留源作者公告、赞助频道与官方提示，文档标注所有源作者、项目地址与版权声明；自动兼容系统代理。\r\n- 保留频道搜索、收藏、上下切台、配置备份等原有能力。\r\n- 修复双击全屏失效，桌面端仅顶部栏可拖动窗口，播放器手势正常；全链路展示频道所属源名称。\r\n- 央视频道、卫视频道固定置顶，打开即可看到核心央视频道；新增支持自定义命名的用户自建源，账号管理统一管理。\r\n- 跨启用源同名频道自动聚合，每个频道明确列出所有支持的具体源名称与线路数，彻底移除模糊源表述。\r\n- 播放器支持无缝线路切换，内置线路选择列表；完整对齐普通直播控件，包含音量调节、上下切台、完整手势与控制栏。\r\n- 账号管理页展示每个源全部镜像实际链接，支持一键复制；频道页新增手动刷新入口。\r\n- IPTV收藏支持远程同步，可完整还原到对应源的对应频道，支持覆盖/合并导入。\r\n\r\n## 自定义分区管理（社区贡献）\r\n\r\n- 分类页新增自定义分区：直播间链接、分享口令、分区网页链接或手动填写均可添加，抖音分区 ID 自动规范化。\r\n- 分类顶部聚合「自定义分区」分组，支持置顶、编辑、删除与 JSON 导入导出；直播间、子分区页可一键固定当前分区。\r\n- 接入配置包备份与 WebDAV 同步（「同步自定义分区」开关，默认开启）；无图标分区显示关键词绘制的默认图标。\r\n- TV 端分类页同步展示；修复抖音、斗鱼分区识别的接口兼容问题（PR #175，感谢 @unifan）。\r\n- 分区解析加固：抖音分区 ID 须为纯数字、B 站分区链接校验路径合法性，异常输入不再误识别。\r\n\r\n## IPTV 播放稳定性与加载速度\r\n\r\n- 修复 Windows 端 IPTV 频道页顶部出现灰色条块的问题（刷新按钮提示缺少响应式数据依赖导致页面异常）。\r\n- 播放失败或反复缓冲自动切换同频道下一条可用线路，全部线路不可用才提示；TV 端补齐缓冲自动重试。\r\n- 多源并行拉取，首次加载耗时降为最慢单源；频道数据本地缓存，冷启动秒开，源站全部不可达时沿用上次缓存不白屏。\r\n- 线路状态检测结果缓存并去重，进页不再大量重复探测；镜像源重复线路不再重复展示。\r\n- 音量增强开关对 IPTV 生效（最高 300%）；切台优先使用上次手动选择的线路源，线路弹窗显示红黄绿状态。\r\n- 播放器先开播后加载节目单（EPG），加载失败有明确提示；XMLTV 时间解析容错，坏节目不再拖垮整份节目单。\r\n- 修复分组排序比较器不自洽的问题，分组排序结果更稳定。\r\n\r\n## 主页底栏与平台标签显隐（社区贡献）\r\n\r\n- 「主页设置」每行新增显示开关，底栏入口与平台标签均可单独隐藏，排序与显隐即时生效，无需重启。\r\n- 「我的」固定可见，平台至少保留一个（隐藏最后一个时弹窗提示），异常配置自动恢复；隐藏仅作用于首页/分类/搜索，关注页不受影响。\r\n- 排序键跨版本兼容：降级回旧版本不再出现启动灰屏崩溃，降级期间在旧版本里调整过的顺序重新升级后自动保留（PR #176，感谢 @zhonglixun）。\r\n\r\n## 移动端显示适配\r\n\r\n- 修正可能截短 Pixel 等挖孔屏顶部安全区域的兼容处理，保留系统真实的状态栏、导航栏及横屏挖孔区域。\r\n- 设置 → 外观设置，新增顶部、底部额外留白，各 0–80dp，默认 0，支持一键恢复自动。\r\n- 调整只保存在本设备，不随备份或同步迁移；普通页面生效，全屏、画中画及小窗单独处理。\r\n- 修正窄屏手机看不到全屏按钮的问题，按宽度收纳播放器次要操作，保留全屏入口。\r\n- 直播间「更多」菜单支持滚动，修复 Windows 小窗口下末尾项目不可见的问题（discussion #170）。\r\n\r\n## 关注页筛选与操作\r\n\r\n- 关注列表下滚后显示「回到顶部」按钮，保留现有筛选面板与状态提示。\r\n- 标签/分组筛选面板改为随列表滚动的自适应头部，支持折叠并记忆；切换筛选后自动回到顶部（PR #173）。\r\n- 筛选条保留「仅显示开播」「进页自动刷新」一键关闭入口；面板默认展开，主动收起后记忆。\r\n\r\n## 直播间入口与菜单\r\n\r\n- 桌面竖屏保留悬浮「更多」入口，横屏展开侧栏时按钮内嵌到侧栏标题栏；弹层限高 85% 可滚动。\r\n- 播放器播放设置与紧凑操作改用 tune 图标，避免与「更多」图标混淆。\r\n\r\n## 平板横屏灰屏修复\r\n\r\n- 修复平板/大屏横屏（短边 ≥600dp）进入直播间整页灰屏的问题（issue #174）：布局响应式组件在 Android 上未订阅数据源导致构建中断，release 表现为灰色空白。\r\n- 1.13.3 正常，属本版播放器重构引入的回归；手机竖屏与桌面端不受影响。\r\n\r\n## 快速切房与播放兼容性\r\n\r\n- 修复 Windows 端窗口已最大化时进入直播间全屏出现空边、以及退出全屏后取消最大化回不到原窗口尺寸的问题；IPTV 播放页全屏行为与普通直播间对齐。\r\n- Android 优化旧播放器释放与新房间启动的交接，处理迟到请求、清理异常和字幕收尾，异常等待时给出重试提示。\r\n- Windows「硬件解码」与新增的「视频渲染加速」可分别调整；关闭硬解后真正使用软件解码，重新进入直播间后生效。\r\n- Windows GPU 偏好改为通用显卡说明，AMD、NVIDIA、Intel 均适用，修改偏好后需完全重启应用。\r\n- 播放信息和日志补充解码、渲染设置及播放器生命周期诊断。\r\n\r\n## 探活体系升级\r\n\r\n- 线路探活结果持久化：重启后红绿灯与线路排序直接暖启动，不再全部退回灰色「检测中」；存储容量4000条按最旧淘汰。\r\n- 差异化重验：绿/黄线路30分钟内不重复探测，红色失效线路10分钟即复核，探测资源集中在最需要的地方。\r\n- 探测并发从5提升到10，单轮500条线路的反馈时间减半。\r\n- 探活胶囊改为渲染时按最新探活实时排序（绿前黄中红后），修复线路排序在列表上不生效的显示问题；同源多线路序号按当前显示顺序分配。\r\n- 主App搜索框移入AppBar：点放大镜后标题变为搜索输入框，去掉占据整行的灰色搜索条。\r\n\r\n## IPTV 频道排序与交互优化\r\n\r\n- 频道列表排序算法升级：频道层级（央视/卫视/其他）→ 可用性（可用>未探测>全失败，可用数降序）→ CCTV编号 → 名称；探测结果到达时频道与线路两级动态重排，可用多的频道和线路实时靠前。\r\n- 手动刷新改为建议制：按钮始终可点，当日已刷新过时弹确认提示（提示今日更新时间与源站压力），坚持即刷新，不再置灰拦截。\r\n- 桌面端鼠标滚轮可直接横向滚动分组/来源/标签选择条；TV-Windows 同样生效。\r\n- 频道页头部选择区加底色与底部分隔线，滚动内容不再从选择条缝隙透出。\r\n- 收藏模式新增退出按钮；收藏匹配改为任意线路，线路重排后星标不再丢失、同频道不会重复收藏多条。\r\n- 线路选择弹窗展示完整地址，区分同源多条容灾线路。\r\n\r\n## IPTV 源扩容与选源刷新\r\n\r\n- 预置源扩容至 11 个（新增 fanmingming 咪咕/IPv6、hujingguang 实时、zhi35 聚合、hacks.tools 日更、xisohi 全量、iptv-org 国际源），镜像兜底链换为 ghfast.top。\r\n- 刷新可选部分源并记忆选择，未选中源沿用上次结果；聚合缓存按自然日失效，当日刷新后按钮置灰。\r\n- 频道页按分组/按来源双维度浏览；探活胶囊美化并显示可用线路数；线路列表标注延迟；起播自动寻优。\r\n- 自定义源添加三重校验（格式/查重/实拉测试），TV 端新增直播源管理页并修复首页 IPTV 入口。\r\n\r\n## 抖音画质修复\r\n\r\n- 游客态「假原画」自动隐藏：2026-11 改版后游客最高档（原画/蓝光）直链实为 720p 超清流改名，现按实际流标识识别并去虚标，画质列表按真实内容展示，全平台生效。\r\n- 配置抖音 Cookie 后取流携带登录态：真原画（or4 独立流）与「高清」档解锁；登录态请求失败自动回退匿名 ttwid。",
           "downloadURL": "https://github.com/June6699/dart_simple_live/releases/download/v1.13.5/SimpleLive-iOS-v1.13.5-unsigned.ipa",
           "size": 35420463,
           "minOSVersion": "13.0"
@@ -485,7 +429,6 @@
       ],
       "version": "1.13.5",
       "versionDate": "2026-12-21T07:04:05Z",
-      "versionDescription": "# Simple Live v1.13.4 更新速览\r\n\r\n更新日期：2026-11-29\r\n\r\n本版主题：IPTV跨源聚合与多线路播放、全量公开源扩容、自定义分区管理（社区贡献）、IPTV播放稳定性与加载速度优化、探活体系与频道排序优化、主页底栏与平台标签显隐自定义（社区贡献）、移动端安全区域适配、Android 快速切房稳定性、Windows 播放兼容性设置、平板横屏灰屏修复、抖音画质修复。\r\n\r\n追加更新：移动端IPTV无法全屏问题。\r\n\r\n## IPTV 功能全面升级\r\n> [!IMPORTANT]\r\n> \r\n> 注意，不接受IPTV源任何形式的关于不稳定的issue和Discussion，仅支持PR提交\r\n> 另外你可以自定义/自建你自己的IP源.\r\n\r\n- 移除原 12 个频道的精选源，接入 4 个社区稳定公开源，频道扩容至 400+，覆盖央视、卫视、体育、电影及全国各省市地方频道。\r\n- 自动拆分地方频道到对应省份分组，无需手动整理；多源多镜像自动容灾，5 秒超时自动切换，加载页显示完整进度提示。\r\n- 账号管理页新增源开关，支持自由启用/禁用预置源，状态持久化，强制保留至少 1 个启用源。\r\n- 修复横向选择条无法滑动问题，全平台支持手动滚动，选中项自动平滑居中，桌面端适配鼠标滚轮与拖动。\r\n- 完整保留源作者公告、赞助频道与官方提示，文档标注所有源作者、项目地址与版权声明；自动兼容系统代理。\r\n- 保留频道搜索、收藏、上下切台、配置备份等原有能力。\r\n- 修复双击全屏失效，桌面端仅顶部栏可拖动窗口，播放器手势正常；全链路展示频道所属源名称。\r\n- 央视频道、卫视频道固定置顶，打开即可看到核心央视频道；新增支持自定义命名的用户自建源，账号管理统一管理。\r\n- 跨启用源同名频道自动聚合，每个频道明确列出所有支持的具体源名称与线路数，彻底移除模糊源表述。\r\n- 播放器支持无缝线路切换，内置线路选择列表；完整对齐普通直播控件，包含音量调节、上下切台、完整手势与控制栏。\r\n- 账号管理页展示每个源全部镜像实际链接，支持一键复制；频道页新增手动刷新入口。\r\n- IPTV收藏支持远程同步，可完整还原到对应源的对应频道，支持覆盖/合并导入。\r\n\r\n## 自定义分区管理（社区贡献）\r\n\r\n- 分类页新增自定义分区：直播间链接、分享口令、分区网页链接或手动填写均可添加，抖音分区 ID 自动规范化。\r\n- 分类顶部聚合「自定义分区」分组，支持置顶、编辑、删除与 JSON 导入导出；直播间、子分区页可一键固定当前分区。\r\n- 接入配置包备份与 WebDAV 同步（「同步自定义分区」开关，默认开启）；无图标分区显示关键词绘制的默认图标。\r\n- TV 端分类页同步展示；修复抖音、斗鱼分区识别的接口兼容问题（PR #175，感谢 @unifan）。\r\n- 分区解析加固：抖音分区 ID 须为纯数字、B 站分区链接校验路径合法性，异常输入不再误识别。\r\n\r\n## IPTV 播放稳定性与加载速度\r\n\r\n- 修复 Windows 端 IPTV 频道页顶部出现灰色条块的问题（刷新按钮提示缺少响应式数据依赖导致页面异常）。\r\n- 播放失败或反复缓冲自动切换同频道下一条可用线路，全部线路不可用才提示；TV 端补齐缓冲自动重试。\r\n- 多源并行拉取，首次加载耗时降为最慢单源；频道数据本地缓存，冷启动秒开，源站全部不可达时沿用上次缓存不白屏。\r\n- 线路状态检测结果缓存并去重，进页不再大量重复探测；镜像源重复线路不再重复展示。\r\n- 音量增强开关对 IPTV 生效（最高 300%）；切台优先使用上次手动选择的线路源，线路弹窗显示红黄绿状态。\r\n- 播放器先开播后加载节目单（EPG），加载失败有明确提示；XMLTV 时间解析容错，坏节目不再拖垮整份节目单。\r\n- 修复分组排序比较器不自洽的问题，分组排序结果更稳定。\r\n\r\n## 主页底栏与平台标签显隐（社区贡献）\r\n\r\n- 「主页设置」每行新增显示开关，底栏入口与平台标签均可单独隐藏，排序与显隐即时生效，无需重启。\r\n- 「我的」固定可见，平台至少保留一个（隐藏最后一个时弹窗提示），异常配置自动恢复；隐藏仅作用于首页/分类/搜索，关注页不受影响。\r\n- 排序键跨版本兼容：降级回旧版本不再出现启动灰屏崩溃，降级期间在旧版本里调整过的顺序重新升级后自动保留（PR #176，感谢 @zhonglixun）。\r\n\r\n## 移动端显示适配\r\n\r\n- 修正可能截短 Pixel 等挖孔屏顶部安全区域的兼容处理，保留系统真实的状态栏、导航栏及横屏挖孔区域。\r\n- 设置 → 外观设置，新增顶部、底部额外留白，各 0–80dp，默认 0，支持一键恢复自动。\r\n- 调整只保存在本设备，不随备份或同步迁移；普通页面生效，全屏、画中画及小窗单独处理。\r\n- 修正窄屏手机看不到全屏按钮的问题，按宽度收纳播放器次要操作，保留全屏入口。\r\n- 直播间「更多」菜单支持滚动，修复 Windows 小窗口下末尾项目不可见的问题（discussion #170）。\r\n\r\n## 关注页筛选与操作\r\n\r\n- 关注列表下滚后显示「回到顶部」按钮，保留现有筛选面板与状态提示。\r\n- 标签/分组筛选面板改为随列表滚动的自适应头部，支持折叠并记忆；切换筛选后自动回到顶部（PR #173）。\r\n- 筛选条保留「仅显示开播」「进页自动刷新」一键关闭入口；面板默认展开，主动收起后记忆。\r\n\r\n## 直播间入口与菜单\r\n\r\n- 桌面竖屏保留悬浮「更多」入口，横屏展开侧栏时按钮内嵌到侧栏标题栏；弹层限高 85% 可滚动。\r\n- 播放器播放设置与紧凑操作改用 tune 图标，避免与「更多」图标混淆。\r\n\r\n## 平板横屏灰屏修复\r\n\r\n- 修复平板/大屏横屏（短边 ≥600dp）进入直播间整页灰屏的问题（issue #174）：布局响应式组件在 Android 上未订阅数据源导致构建中断，release 表现为灰色空白。\r\n- 1.13.3 正常，属本版播放器重构引入的回归；手机竖屏与桌面端不受影响。\r\n\r\n## 快速切房与播放兼容性\r\n\r\n- 修复 Windows 端窗口已最大化时进入直播间全屏出现空边、以及退出全屏后取消最大化回不到原窗口尺寸的问题；IPTV 播放页全屏行为与普通直播间对齐。\r\n- Android 优化旧播放器释放与新房间启动的交接，处理迟到请求、清理异常和字幕收尾，异常等待时给出重试提示。\r\n- Windows「硬件解码」与新增的「视频渲染加速」可分别调整；关闭硬解后真正使用软件解码，重新进入直播间后生效。\r\n- Windows GPU 偏好改为通用显卡说明，AMD、NVIDIA、Intel 均适用，修改偏好后需完全重启应用。\r\n- 播放信息和日志补充解码、渲染设置及播放器生命周期诊断。\r\n\r\n## 探活体系升级\r\n\r\n- 线路探活结果持久化：重启后红绿灯与线路排序直接暖启动，不再全部退回灰色「检测中」；存储容量4000条按最旧淘汰。\r\n- 差异化重验：绿/黄线路30分钟内不重复探测，红色失效线路10分钟即复核，探测资源集中在最需要的地方。\r\n- 探测并发从5提升到10，单轮500条线路的反馈时间减半。\r\n- 探活胶囊改为渲染时按最新探活实时排序（绿前黄中红后），修复线路排序在列表上不生效的显示问题；同源多线路序号按当前显示顺序分配。\r\n- 主App搜索框移入AppBar：点放大镜后标题变为搜索输入框，去掉占据整行的灰色搜索条。\r\n\r\n## IPTV 频道排序与交互优化\r\n\r\n- 频道列表排序算法升级：频道层级（央视/卫视/其他）→ 可用性（可用>未探测>全失败，可用数降序）→ CCTV编号 → 名称；探测结果到达时频道与线路两级动态重排，可用多的频道和线路实时靠前。\r\n- 手动刷新改为建议制：按钮始终可点，当日已刷新过时弹确认提示（提示今日更新时间与源站压力），坚持即刷新，不再置灰拦截。\r\n- 桌面端鼠标滚轮可直接横向滚动分组/来源/标签选择条；TV-Windows 同样生效。\r\n- 频道页头部选择区加底色与底部分隔线，滚动内容不再从选择条缝隙透出。\r\n- 收藏模式新增退出按钮；收藏匹配改为任意线路，线路重排后星标不再丢失、同频道不会重复收藏多条。\r\n- 线路选择弹窗展示完整地址，区分同源多条容灾线路。\r\n\r\n## IPTV 源扩容与选源刷新\r\n\r\n- 预置源扩容至 11 个（新增 fanmingming 咪咕/IPv6、hujingguang 实时、zhi35 聚合、hacks.tools 日更、xisohi 全量、iptv-org 国际源），镜像兜底链换为 ghfast.top。\r\n- 刷新可选部分源并记忆选择，未选中源沿用上次结果；聚合缓存按自然日失效，当日刷新后按钮置灰。\r\n- 频道页按分组/按来源双维度浏览；探活胶囊美化并显示可用线路数；线路列表标注延迟；起播自动寻优。\r\n- 自定义源添加三重校验（格式/查重/实拉测试），TV 端新增直播源管理页并修复首页 IPTV 入口。\r\n\r\n## 抖音画质修复\r\n\r\n- 游客态「假原画」自动隐藏：2026-11 改版后游客最高档（原画/蓝光）直链实为 720p 超清流改名，现按实际流标识识别并去虚标，画质列表按真实内容展示，全平台生效。\r\n- 配置抖音 Cookie 后取流携带登录态：真原画（or4 独立流）与「高清」档解锁；登录态请求失败自动回退匿名 ttwid。",
       "downloadURL": "https://github.com/June6699/dart_simple_live/releases/download/v1.13.5/SimpleLive-iOS-v1.13.5-unsigned.ipa",
       "size": 35420463,
       "minOSVersion": "13.0"
@@ -494,8 +437,6 @@
       "name": "StikDebug",
       "bundleIdentifier": "com.stik.stikdebug",
       "developerName": "StikDebug",
-      "subtitle": "On-device JIT enabler and device toolbox.",
-      "localizedDescription": "An on-device debugger and developer toolbox for iOS versions 17.4+ powered by idevice. Note: requires LocalDevVPN and cannot be used inside LiveContainer to enable JIT for that same LiveContainer.",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/StikDebug/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/StikDebug/images/home.webp",
@@ -508,7 +449,6 @@
         {
           "version": "3.4.0",
           "date": "2026-12-16T06:07:23Z",
-          "localizedDescription": "- Fix Utsuro, Henge, and \"MeloCafe\"\n\n**Full Changelog**: https://github.com/StikDebug/StikDebug/compare/3.2.1...3.2.2",
           "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.4.0/StikDebug-3.4.0.ipa",
           "size": 17399661,
           "minOSVersion": "17.4"
@@ -516,7 +456,6 @@
       ],
       "version": "3.4.0",
       "versionDate": "2026-12-16T06:07:23Z",
-      "versionDescription": "- Fix Utsuro, Henge, and \"MeloCafe\"\n\n**Full Changelog**: https://github.com/StikDebug/StikDebug/compare/3.2.1...3.2.2",
       "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.4.0/StikDebug-3.4.0.ipa",
       "size": 17399661,
       "minOSVersion": "17.4"
@@ -525,8 +464,6 @@
       "name": "WQ Files",
       "bundleIdentifier": "cz.kolbi.wqfiles",
       "developerName": "kolbicz",
-      "subtitle": "File manager for iOS 26 and 27 (worse_query)",
-      "localizedDescription": "File browser, app data manager and cache cleaner for iOS 26 and 27, built on the worse_query sandbox technique. No jailbreak and no kernel exploit.\n\n• Browse every app's data container, app groups, extension and daemon containers\n• Plist editor and hex viewer/editor; edits are backed up first\n• Select, move across apps, compress and extract ZIPs; import files and whole folders\n• Syntax highlighting, SQLite viewer and media player\n• Back up, restore and clear app data; AirDrop backups as ZIP\n• Cache cleaner\n• Shortcuts actions for files, cache cleaning and app backups\n\niOS 26 and 27 (tested on 26.7.1, 27.0.1 and 27.2.1; on iOS 26, System Data and System Groups are not available). Needs a signer that keeps the App Group entitlement (AltStore, SideStore or Impactor; not Sideloadly).",
       "iconURL": "https://raw.githubusercontent.com/kolbicz/WQFiles/main/icons/AppIcon1024.png",
       "tintColor": "#1E8FC7",
       "category": "utilities",
@@ -534,7 +471,6 @@
         {
           "version": "0.9.80",
           "date": "2026-12-20T15:32:46Z",
-          "localizedDescription": "> **Requires:** iOS 26.0 – 26.7.2, or iOS 27.0 up to 27.3 beta 1. **Not supported:** iOS 27.3 beta 2 and later, where Apple patched worse_query. Tested on iOS 27.0.1, 27.2.1, 27.3 beta 1 (confirmed by a user) and 26.7.1; see [Tested devices](https://github.com/kolbicz/WQFiles#tested-devices).\n> **Needs:** a sideloading tool that keeps the App Group entitlement; see [Signing](https://github.com/kolbicz/WQFiles#signing-the-app-group) in the README.\n\n# Worse Query Files 0.9.50\n\nFolder sizes are back where 0.9.40 showed \"size unavailable\", 30 new languages, a separate switch for Shortcuts that read files, and restores that go through when you chose Restore Anyway.\n\n> [!IMPORTANT]\n> **Shortcuts that read files stop working until you turn on a new switch.** List Folder, Get File and List App Backups now need **Allow Shortcuts to Read Files** in Settings, which is off. Copy and Move need it too, together with **Allow Shortcuts to Change Files**. Shortcuts that only clean caches, back up or restore are not affected.\n\n## New\n\n- **30 new languages:** Bengali, Bulgarian, Catalan, Croatian, Czech, Danish, Dutch, Estonian, Filipino, Finnish, French, Greek, Hebrew, Hindi, Hungarian, Icelandic, Indonesian, Latvian, Lithuanian, Malay, Norwegian, Persian, Romanian, Serbian, Slovak, Slovenian, Swedish, Tamil, Ukrainian and Urdu, by Mr3242-Scripter ([#84](https://github.com/kolbicz/WQFiles/pull/84)). WQ Files now comes in 44 languages; pick one in **Settings → Language**.\n- **Shortcuts actions in your language:** the names, descriptions and summaries of WQ Files' actions in the Shortcuts app are translated now. Before, they were always in English.\n- **Allow Shortcuts to Read Files:** a new switch in Settings, off by default ([#85](https://github.com/kolbicz/WQFiles/issues/85)). Up to 0.9.40, any shortcut could list folders and get files from any app's data without asking. A shortcut that can read files can also send them anywhere, so turn it on only if you run shortcuts you trust.\n- **Guide: clean caches with Shortcuts:** a [step-by-step guide](https://github.com/kolbicz/WQFiles/blob/main/docs/clean-caches-with-shortcuts.md) to a shortcut that cleans the caches of the apps you choose, with one tap or every night.\n\n## Fixed\n\n- **\"Size unavailable\" for some apps:** since 0.9.40, some apps (reported for Alipay) and folders showed no size. The faster way of measuring from 0.9.40 fails on some folders; WQ Files now measures those the old way instead of giving up.\n- **Folder sizes after a change:** after deleting, moving or saving in a folder, a measurement that was still running could put the old size back.\n- **Restore Anyway could still fail:** if the app kept writing to a folder during the restore, the restore stopped even after you chose **Restore Anyway**. It now goes through, and so does putting your data back if the restore fails. The folder list is read again for each attempt, so a folder the app creates in the meantime no longer fails them all.\n- **Compare with Current Data** missed folders that the backup doesn't have and the restore empties. They are listed as new now.\n- **Shortcuts could change WQ Files' own files:** changing actions now work only in WQ Files' Documents, not in its other folders. A file moved into its `tmp` was removed at the next start, even with **Allow Deleting** off.\n- **Unsaved changes:** tapping the selected tab while an editor had unsaved changes left without asking. It asks now.\n- **Media playback** could close an unrelated file after a video or audio file failed to open.\n- **Wi-Fi Sharing** pages use the language picked in WQ Files and are laid out right to left in Arabic, Hebrew, Persian and Urdu.\n- **Delete backups:** the message when deleting several backups reads correctly for any number, in every language.\n\n## Changed\n\n- **README:** the Tools section has an overview table and a part for each tool.\n\n## Credit\n\nNew design: GpGp700. Sandbox technique: [worse_query](https://github.com/forcequitOS/worse_query) by ",
           "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.80/WQFiles.ipa",
           "size": 4250537,
           "minOSVersion": "26.0"
@@ -542,7 +478,6 @@
         {
           "version": "0.9.40",
           "date": "2026-12-04T19:39:34Z",
-          "localizedDescription": "> **Requires:** iOS 26.0 – 26.7.2, or iOS 27.0 up to 27.3 beta 1. **Not supported:** iOS 27.3 beta 2 and later, where Apple patched worse_query. Tested on iOS 27.0.1, 27.2.1, 27.3 beta 1 (confirmed by a user) and 26.7.1; see [Tested devices](https://github.com/kolbicz/WQFiles#tested-devices).\n> **Needs:** a sideloading tool that keeps the App Group entitlement; see [Signing](https://github.com/kolbicz/WQFiles#signing-the-app-group) in the README.\n\n# Worse Query Files 0.9.40\n\nSee what a restore would change before you run it, restores that no longer give up when the app keeps writing, backups of App Groups that move between devices, three more Shortcuts actions, and a crash report in the Log.\n\n## New\n\n- **Compare a backup with the current data:** the **Restore …?** question has a new button, **Compare with Current Data…**. It lists what changed, was deleted or is new since the backup, so you see what the restore replaces, brings back and removes. It works for apps and App Groups.\n  - Nothing is changed by comparing. **Restore…** on that screen leads back to the restore question.\n  - The screen shows the first 300 items of each list; the Log gets all of them.\n  - A backup made before 0.9.31 has no file list, so comparing it takes longer: its files are read first.\n- **Share any backup:** with more than one backup of an app or App Group, **Share a Backup… (n)** asks which one to share. Before, only the latest could be shared.\n- **Import as Backup for App Groups:** a group's menu (**Apps** → tap an app → **App Groups… (n)** → the group) now has **Import as Backup…**. It takes a group backup shared from WQ Files, as its ZIP or as the unpacked folder, so App Group data can move to another device like app data.\n- **Three more Shortcuts actions** (thirteen in total):\n  - **Back Up App Group** takes a group identifier and gives the backup folder.\n  - **List App Backups** takes an app's bundle ID or a group identifier and gives its backup folders, newest first. It only reads, so it works without **Allow Shortcuts to Change Files**.\n  - **Restore App Backup** takes a backup folder and restores it into its app or App Group. It does not ask, so use it with care: the current data is backed up first and put back if anything fails, as in the app. A backup that is unverified or was changed after it was made is refused; restore those in WQ Files.\n- **Crash report in the Log:** if WQ Files crashes, the next start says so and puts a report into the Log: the exception or signal, the stack, and for an exception the last Log lines before it. Nothing is sent anywhere. If you report a crash, please share the Log.\n\n## Fixed\n\n- **Restore failed when the app kept writing:** before a restore, WQ Files copies the app's current data so it can be put back. If a file changed during that copy, the restore stopped with \"The source changed while it was being copied\". This happened most right after an app was installed or opened (reported for TikTok after a reinstall).\n  - The copy is now tried up to three times, a few seconds apart.\n  - If the data still changes, nothing is touched and WQ Files asks: **Try Again** after closing the app, or **Restore Anyway**. With **Restore Anyway** the copy of the current data is taken as it is; a file being written at that moment may be incomplete in it. Such a copy is labelled \"taken while the app was writing\".\n  - **Back Up Data** stays strict: a backup you make yourself is only saved when nothing changed while it was copied. It also retries three times, and then says to close the app.\n- **Crash in Apps with Show → Backed Up:** pulling down to refresh could crash the app. The Backed Up list also emptied and filled again after every rescan; it now keeps its rows. Not yet confirmed by the reporter: if it still crashes, the new crash report in the Log will say where.\n- **iPad: text hidden under the tab bar:** on an iPad the tab bar floats at the top and covered the line \"Last scanned … · Pull to refresh\" on **Apps** and **Cache ",
           "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.40/WQFiles.ipa",
           "size": 2411848,
           "minOSVersion": "26.0"
@@ -550,7 +485,6 @@
         {
           "version": "0.9.32",
           "date": "2026-11-30T11:23:15Z",
-          "localizedDescription": "> **Requires:** iOS 26.0 – 26.7.2, or iOS 27.0 up to 27.3 beta 1. **Not supported:** iOS 27.3 beta 2 and later, where Apple patched worse_query. Tested on iOS 27.0.1, 27.2.1, 27.3 beta 1 (confirmed by a user) and 26.7.1; see [Tested devices](https://github.com/kolbicz/WQFiles#tested-devices).\n> **Needs:** a sideloading tool that keeps the App Group entitlement; see [Signing](https://github.com/kolbicz/WQFiles#signing-the-app-group) in the README.\n\n# Worse Query Files 0.9.32\n\nBack up an app's App Groups, release notes in the app, file actions that work while searching, and restore errors that name the file.\n\n## New\n\n- **Back up App Groups:** many apps keep most of their data in an App Group rather than in their own folder (WhatsApp keeps its chats and media there, see [#78](https://github.com/kolbicz/WQFiles/issues/78)). In **Apps**, tap an app → **App Groups… (n)** to see the groups it probably uses, with their sizes.\n  - Each group has **Back Up Data**, **Restore Backup**, **Share Latest Backup (AirDrop…)**, **Open Data Folder** and **Copy Identifier**. **Back Up All** backs up every group of the app at once.\n  - Group backups appear in **App Backups** under the group's identifier, with the same checks as app backups: a content hash, the file list, the \"Backup was edited\" warning, and a backup of the current data before every restore.\n  - Restoring a group asks first and names the installed apps that probably use it, since they all see the change. Close those apps before restoring.\n  - Group backups are separate from the app's own backup: back up both when you need everything.\n  - iOS doesn't record which app owns a group, so groups are matched by name: groups named after the app, and other groups from the same developer. A group named unlike its app isn't listed; open it from the App Groups folder instead.\n- **Release notes in the app:** **Settings** → **Release Notes** lists every version, newest first, and shows its notes without a connection ([#75](https://github.com/kolbicz/WQFiles/issues/75)). In the classic design the row is in the tools list on the start screen. The notes are in English.\n\n## Fixed\n\n- **Language in LiveContainer:** the language picked in **Settings** → **Language** had no effect when WQ Files ran inside LiveContainer, so the app could stay in a language you couldn't change ([#77](https://github.com/kolbicz/WQFiles/issues/77)). WQ Files now loads the picked language itself. Not yet confirmed in LiveContainer: if it still doesn't switch, please send the Log.\n  - **System Default** still follows the language iOS starts the app in. If that is the wrong one in LiveContainer, pick a language from the list.\n- **File actions while searching:** with the search field open in the file browser, **Share as ZIP**, **Share**, **Rename**, **Delete** and the other actions that open a sheet or ask first did nothing, and their messages weren't shown. They now work from search results, and closing a progress window no longer closes the search.\n- **\"Backup was edited\" for older backups:** backups made before 0.9.31 have no file list, so the warning now says plainly that it can't name the changed files, instead of listing nothing.\n\n## Changed\n\n- **Clearer restore errors:** when a restore stops because its copy of the backup doesn't match the backup (\"The copied tree could not be verified\"), the message now names the first file that differs, and the Log lists up to 20 differences with sizes and permissions. If the backup itself changed during the restore, it says that instead. Nothing is changed in either case. If you see this, please send the Log.\n\n## Known issue\n\n- **Import as Backup → Folder** does nothing when WQ Files was installed directly over USB with `ios-deploy` or `ideviceinstaller`: iOS then doesn't hand the picked folder back to the app ([#72](https://github.com/kolbicz/WQFiles/issues/72), found by truongtv22 on iOS 27.2.1). Install with AltStore, SideStore or another tool from [Signing](https://github.com/kolbicz/WQFiles#signing-the-app-group) instead, or zip the folder and pick the ZIP with **File**. See [Troubleshooting](https://github.com/kolbicz/WQFiles#troubleshooting).\n\n## Credit\n\nNew design: GpGp700. Sandbox technique: [worse_query](https://github.com/forcequitOS/worse_query) by Taj C (forcequit). Container enumeration: [KAMUI](https://github.com/murk-sus/kamui-escape) by murk-sus. Resumable scans: hhh2210. Custom inspectors idea: deltaII. Translations: iosrxwy and FrogTool (Simplified Chinese), kinboy56 (Japanese), hfip (Arabic), hooray804 (Korean), Reinascape (Russian), romlayvn-93 (Vietnamese), buraakkcayir (Turkish review). Thanks to everyone who asked for App Group backups and sent screenshots and Logs. GPL-3.0-or-later.\n\nSHA-256 of WQFiles.ipa: `00a1f4dbae9adcd63c358d1ed0d3db5b4b5150dcfbd8fd3481e0f85a2801e3a6`",
           "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.32/WQFiles.ipa",
           "size": 2368670,
           "minOSVersion": "26.0"
@@ -561,7 +495,6 @@
           "date": "2026-11-30",
           "size": 2368670,
           "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.32/WQFiles.ipa",
-          "localizedDescription": "Back up an app's App Groups (where WhatsApp and others keep most of their data), release notes in the app, file actions that work while searching, and the picked language now applies inside LiveContainer.",
           "minOSVersion": "26.0"
         },
         {
@@ -570,7 +503,6 @@
           "date": "2026-11-28",
           "size": 2291693,
           "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.31/WQFiles.ipa",
-          "localizedDescription": "Change a file's or folder's permissions in Get Info, Import as Backup of Apps Manager backups works on iOS 27.2.1, and \"Backup was edited\" names the files that changed.",
           "minOSVersion": "26.0"
         },
         {
@@ -579,7 +511,6 @@
           "date": "2026-11-26",
           "size": 2268148,
           "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.30/WQFiles.ipa",
-          "localizedDescription": "Shortcuts actions for files and apps (list, get, save, copy, move, rename, delete, clean caches, back up), a working update check, and many fixes from a full code review: safer restores and imports, fewer hangs, faster lists.",
           "minOSVersion": "26.0"
         },
         {
@@ -588,7 +519,6 @@
           "date": "2026-11-21",
           "size": 2199929,
           "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.20/WQFiles.ipa",
-          "localizedDescription": "Imports Apps Manager backups (.adbk), says when another app is using a file instead of showing errno 35, and keeps an app's database and its -wal/-shm files together.",
           "minOSVersion": "26.0"
         },
         {
@@ -597,7 +527,6 @@
           "date": "2026-11-20",
           "size": 2182170,
           "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.19/WQFiles.ipa",
-          "localizedDescription": "Optional App Store icons for other apps (Settings → App Store Icons), fixes apps with one-word bundle ids (like Pinterest) and the empty gap above the Apps list on iOS 27, and keeps the Backups tab working on iOS 27 beta 5.",
           "minOSVersion": "26.0"
         },
         {
@@ -606,7 +535,6 @@
           "date": "2026-11-17",
           "size": 2171189,
           "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.18/WQFiles.ipa",
-          "localizedDescription": "Custom inspectors (read-only JavaScript, install from a .zip), your own folders and files in the Cache Cleaner, and Japanese.",
           "minOSVersion": "26.0"
         },
         {
@@ -615,7 +543,6 @@
           "date": "2026-11-17",
           "size": 2089006,
           "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.17/WQFiles.ipa",
-          "localizedDescription": "Fixes LiveContainer setups where every folder was refused, SQLite restore with -wal files, lossless SQLite and plist edits, and backups listed newest first.",
           "minOSVersion": "26.0"
         },
         {
@@ -624,7 +551,6 @@
           "date": "2026-11-16",
           "size": 2078252,
           "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.16/WQFiles.ipa",
-          "localizedDescription": "Works inside LiveContainer again. Cache Cleaner: Clean is ready after a scan, plus Invert Selection. Wi-Fi uploads stop with sharing.",
           "minOSVersion": "26.0"
         },
         {
@@ -633,7 +559,6 @@
           "date": "2026-11-16",
           "size": 2076710,
           "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.15/WQFiles.ipa",
-          "localizedDescription": "Recognizes iOS 27.3 beta 2+, where Apple patched worse_query. The access cache repairs itself when another app in the App Group broke it.",
           "minOSVersion": "26.0"
         },
         {
@@ -642,7 +567,6 @@
           "date": "2026-11-16",
           "size": 2071017,
           "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.14/WQFiles.ipa",
-          "localizedDescription": "Show Folder Sizes, empty folder hints, Colored Cards with a pickable color, themed tiles; WQ Files is back in the Files app; fixes wrong app names on iOS 26.5 and the Crash Logs note.",
           "minOSVersion": "26.0"
         },
         {
@@ -651,7 +575,6 @@
           "date": "2026-11-16",
           "size": 2053060,
           "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.13/WQFiles.ipa",
-          "localizedDescription": "Apps and Cache Cleaner scans are fast again (more than twice as fast as 0.9.11 and 0.9.12).",
           "minOSVersion": "26.0"
         },
         {
@@ -660,7 +583,6 @@
           "date": "2026-11-16",
           "size": 2053202,
           "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.12/WQFiles.ipa",
-          "localizedDescription": "Wi-Fi Sharing: browse, download and upload files from any browser on the same Wi-Fi. Themes with importable .wqtheme files, Recent folders and files, progress bars, and a fix for a frozen screen.",
           "minOSVersion": "26.0"
         },
         {
@@ -669,7 +591,6 @@
           "date": "2026-11-15",
           "size": 1969224,
           "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.11/WQFiles.ipa",
-          "localizedDescription": "Vietnamese translation. Apps and Clean scans keep running across tabs and app restarts, with Pause/Resume and a spinner or clock in the tab bar.",
           "minOSVersion": "26.0"
         },
         {
@@ -678,7 +599,6 @@
           "date": "2026-11-15",
           "size": 1918805,
           "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.10/WQFiles.ipa",
-          "localizedDescription": "Fixes installed apps missing from Apps, App Data and Extension Data (e.g. on iOS 26.5).",
           "minOSVersion": "26.0"
         },
         {
@@ -687,7 +607,6 @@
           "date": "2026-11-15",
           "size": 1918433,
           "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.9/WQFiles.ipa",
-          "localizedDescription": "App Groups now show their names on iOS 27.2+. Plain Background option, dark and tinted app icon, files you can't open are dimmed, and a clear notice on iOS 18 and older.",
           "minOSVersion": "26.0"
         },
         {
@@ -696,7 +615,6 @@
           "date": "2026-11-14",
           "size": 817121,
           "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.8/WQFiles.ipa",
-          "localizedDescription": "Reset Access Cache is now in Settings → Troubleshooting (both designs). The Log explains why access is blocked and logs a repeated failure only once.",
           "minOSVersion": "26.0"
         },
         {
@@ -705,7 +623,6 @@
           "date": "2026-11-14",
           "size": 814659,
           "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.7/WQFiles.ipa",
-          "localizedDescription": "New design: Home with container cards, tabs for Apps, Clean and Backups, Settings behind the gear. The previous design stays available (Settings → New Design). New screens translated into every language.",
           "minOSVersion": "26.0"
         },
         {
@@ -714,7 +631,6 @@
           "date": "2026-11-13",
           "size": 780279,
           "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.6/WQFiles.ipa",
-          "localizedDescription": "New: Search Inside Folders, Largest Files, Get Info, Duplicate, Copy to Folder, Favorites, Reopen Last Folder, update notice, Extract and Open for ZIPs, Thai. Safer SQLite save and app restore. Fixed: app backups could come out empty; app names and missing app folders on iOS versions with an unknown app database layout.",
           "minOSVersion": "26.0"
         },
         {
@@ -723,7 +639,6 @@
           "date": "2026-11-12",
           "size": 715465,
           "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.5/WQFiles.ipa",
-          "localizedDescription": "New: iOS 27.3 beta, Turkish, flags in the language list, Replace All when importing several files, Rename in Select, restore edited backups. Many safety fixes from a code review (folder delete, SQLite backups, ZIP, hex and plist editors, media).",
           "minOSVersion": "26.0"
         },
         {
@@ -732,7 +647,6 @@
           "date": "2026-11-12",
           "size": 647595,
           "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.4/WQFiles.ipa",
-          "localizedDescription": "New: delete folders with everything in them (backed up, restorable), Polish and Russian, filters in App Data, version in the device strip, Reset Access Cache. Fixed: backups with sockets, Share as ZIP of app folders, app names.",
           "minOSVersion": "26.0"
         },
         {
@@ -741,7 +655,6 @@
           "date": "2026-11-11",
           "size": 559984,
           "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.3/WQFiles.ipa",
-          "localizedDescription": "New: startup check (stops with what failed instead of empty lists when access breaks), Recently Deleted under Backups. Cache Cleaner progress bar.",
           "minOSVersion": "26.0"
         },
         {
@@ -750,7 +663,6 @@
           "date": "2026-11-11",
           "size": 535984,
           "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.2/WQFiles.ipa",
-          "localizedDescription": "New: edit SQLite databases (Edit, then Save writes back with a backup and integrity check). Korean translation. Fixed: Arabic corrections, empty app lists after an iOS update.",
           "minOSVersion": "26.0"
         },
         {
@@ -759,7 +671,6 @@
           "date": "2026-11-11",
           "size": 493734,
           "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.1/WQFiles.ipa",
-          "localizedDescription": "Now in Simplified Chinese, Arabic, German, Italian and Spanish, with a Language setting. New: Import as Backup, Keep Data Before Restore, media streams instead of copying, offloaded apps and App Bundles (iOS 27). Apps and the Cache Cleaner reopen instantly.",
           "minOSVersion": "26.0"
         },
         {
@@ -768,7 +679,6 @@
           "date": "2026-11-11",
           "size": 359440,
           "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9/WQFiles.ipa",
-          "localizedDescription": "Select, move across apps, compress and extract ZIPs; import several files or whole folders. New: syntax highlighting, media player, Apps filter, bundle IDs and Copy Bundle ID, restore from App Backups, Allow Deleting and Show Item Counts settings. Fixed: iOS 26.5 app list, deleting locked files. Signing: use AltStore, SideStore or Impactor (Sideloadly drops the App Group).",
           "minOSVersion": "26.0"
         },
         {
@@ -777,7 +687,6 @@
           "date": "2026-11-10",
           "size": 320067,
           "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.8/WQFiles.ipa",
-          "localizedDescription": "Apps show up in seconds on every iOS version (no more long first scan); full scans only when needed and after you agree. New: sorting, A–Z sidebar, read-only SQLite viewer, swipe to delete, signing check at launch. Preliminary iOS 26 support.",
           "minOSVersion": "26.0"
         },
         {
@@ -786,7 +695,6 @@
           "date": "2026-11-10",
           "size": 295895,
           "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.7/WQFiles.ipa",
-          "localizedDescription": "iOS 27.2: app names are back. iOS 26 (26.0 – 26.7.2) is supported. Faster scans that are remembered, swipe to delete in the file browser, and a more detailed Log.",
           "minOSVersion": "26.0"
         },
         {
@@ -795,7 +703,6 @@
           "date": "2026-11-09",
           "size": 274646,
           "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.6/WQFiles.ipa",
-          "localizedDescription": "Cooler, faster scans (one shared pass, fewer cores); manage and delete backups, stop a cache clean, cancel ZIP exports; checked backups and restores; signing help in the README. Requires iOS 27.",
           "minOSVersion": "27.0"
         },
         {
@@ -804,7 +711,6 @@
           "date": "2026-11-09",
           "size": 220846,
           "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.5/WQFiles.ipa",
-          "localizedDescription": "AltStore/SideStore source; safer saves and restores (rollback, interrupted-restore recovery, no overwriting changed files); Log shows version, device and iOS.",
           "minOSVersion": "27.0"
         },
         {
@@ -813,7 +719,6 @@
           "date": "2026-11-09",
           "size": 208625,
           "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.4/WQFiles.ipa",
-          "localizedDescription": "Plist editor, hex viewer/editor, Open As, search bar, Home button, readable paths.",
           "minOSVersion": "27.0"
         },
         {
@@ -822,7 +727,6 @@
           "date": "2026-11-09",
           "size": 178674,
           "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.3/WQFiles.ipa",
-          "localizedDescription": "Safer backups and restores; large files are streamed.",
           "minOSVersion": "27.0"
         },
         {
@@ -831,7 +735,6 @@
           "date": "2026-11-09",
           "size": 173725,
           "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.2/WQFiles.ipa",
-          "localizedDescription": "Fixed: apps you installed were missing.",
           "minOSVersion": "27.0"
         },
         {
@@ -840,7 +743,6 @@
           "date": "2026-11-09",
           "size": 173183,
           "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.1/WQFiles.ipa",
-          "localizedDescription": "First release.",
           "minOSVersion": "27.0"
         }
       ],
@@ -852,7 +754,6 @@
       },
       "version": "0.9.80",
       "versionDate": "2026-12-20T15:32:46Z",
-      "versionDescription": "> **Requires:** iOS 26.0 – 26.7.2, or iOS 27.0 up to 27.3 beta 1. **Not supported:** iOS 27.3 beta 2 and later, where Apple patched worse_query. Tested on iOS 27.0.1, 27.2.1, 27.3 beta 1 (confirmed by a user) and 26.7.1; see [Tested devices](https://github.com/kolbicz/WQFiles#tested-devices).\n> **Needs:** a sideloading tool that keeps the App Group entitlement; see [Signing](https://github.com/kolbicz/WQFiles#signing-the-app-group) in the README.\n\n# Worse Query Files 0.9.50\n\nFolder sizes are back where 0.9.40 showed \"size unavailable\", 30 new languages, a separate switch for Shortcuts that read files, and restores that go through when you chose Restore Anyway.\n\n> [!IMPORTANT]\n> **Shortcuts that read files stop working until you turn on a new switch.** List Folder, Get File and List App Backups now need **Allow Shortcuts to Read Files** in Settings, which is off. Copy and Move need it too, together with **Allow Shortcuts to Change Files**. Shortcuts that only clean caches, back up or restore are not affected.\n\n## New\n\n- **30 new languages:** Bengali, Bulgarian, Catalan, Croatian, Czech, Danish, Dutch, Estonian, Filipino, Finnish, French, Greek, Hebrew, Hindi, Hungarian, Icelandic, Indonesian, Latvian, Lithuanian, Malay, Norwegian, Persian, Romanian, Serbian, Slovak, Slovenian, Swedish, Tamil, Ukrainian and Urdu, by Mr3242-Scripter ([#84](https://github.com/kolbicz/WQFiles/pull/84)). WQ Files now comes in 44 languages; pick one in **Settings → Language**.\n- **Shortcuts actions in your language:** the names, descriptions and summaries of WQ Files' actions in the Shortcuts app are translated now. Before, they were always in English.\n- **Allow Shortcuts to Read Files:** a new switch in Settings, off by default ([#85](https://github.com/kolbicz/WQFiles/issues/85)). Up to 0.9.40, any shortcut could list folders and get files from any app's data without asking. A shortcut that can read files can also send them anywhere, so turn it on only if you run shortcuts you trust.\n- **Guide: clean caches with Shortcuts:** a [step-by-step guide](https://github.com/kolbicz/WQFiles/blob/main/docs/clean-caches-with-shortcuts.md) to a shortcut that cleans the caches of the apps you choose, with one tap or every night.\n\n## Fixed\n\n- **\"Size unavailable\" for some apps:** since 0.9.40, some apps (reported for Alipay) and folders showed no size. The faster way of measuring from 0.9.40 fails on some folders; WQ Files now measures those the old way instead of giving up.\n- **Folder sizes after a change:** after deleting, moving or saving in a folder, a measurement that was still running could put the old size back.\n- **Restore Anyway could still fail:** if the app kept writing to a folder during the restore, the restore stopped even after you chose **Restore Anyway**. It now goes through, and so does putting your data back if the restore fails. The folder list is read again for each attempt, so a folder the app creates in the meantime no longer fails them all.\n- **Compare with Current Data** missed folders that the backup doesn't have and the restore empties. They are listed as new now.\n- **Shortcuts could change WQ Files' own files:** changing actions now work only in WQ Files' Documents, not in its other folders. A file moved into its `tmp` was removed at the next start, even with **Allow Deleting** off.\n- **Unsaved changes:** tapping the selected tab while an editor had unsaved changes left without asking. It asks now.\n- **Media playback** could close an unrelated file after a video or audio file failed to open.\n- **Wi-Fi Sharing** pages use the language picked in WQ Files and are laid out right to left in Arabic, Hebrew, Persian and Urdu.\n- **Delete backups:** the message when deleting several backups reads correctly for any number, in every language.\n\n## Changed\n\n- **README:** the Tools section has an overview table and a part for each tool.\n\n## Credit\n\nNew design: GpGp700. Sandbox technique: [worse_query](https://github.com/forcequitOS/worse_query) by ",
       "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.80/WQFiles.ipa",
       "size": 4250537,
       "minOSVersion": "26.0"
@@ -861,13 +762,10 @@
       "name": "WQManager",
       "bundleIdentifier": "mumu.pduola.WQManager",
       "developerName": "hseons",
-      "subtitle": "iOS 应用数据备份、还原与缓存清理工具",
-      "localizedDescription": "**恢复工作台、Wi‑Fi 分享与换机迁移**\n\n- 恢复工作台：应用 → 某个 App → 恢复工作台，按时间倒序列出它的备份。先校验备份，再逐目录列出恢复后会新增、替换、清空的内容。备份页也能进入，那份看不到与当前数据的差异。\n- Wi‑Fi 分享：找回文件 → 选一个文件版本 → Wi‑Fi 分享，同网段设备用浏览器下载。15 分钟到期，离开页面就停。\n- Wi‑Fi 迁移：备份 → Wi‑Fi 迁移，整份备份打包成迁移包并给出迁移码。新机扫码、从照片识别或粘贴，核对 SHA‑256 后进恢复预检。\n- 接收页新增「从照片识别迁移码」：选截图或照片就能读，只认二维码，只接受通过校验的迁移码。\n- 修复检查更新把 0.6.1 判成有新版（WQMReleaseVersion 停在 0.5.0）。\n\n**安装**\n\nldid 签名，需重签并保留 App Group `group.mumu.wqmanager`（App 与分享扩展都要）。构建号 8，高于 0.6.1 的 7，覆盖安装是升级。\n\n| 文件 | 说明 |\n| --- | --- |\n| `WQManager-0.6.2.ipa` | 0.6.2 (build 8)，ldid 签名，`mumu.pduola.WQManager` |\n| `WQManager-0.6.2.ipa.sha256` | SHA-256 |\n| `WQManager-0.6.2-dSYM.zip` | 调试符号 |\n\n```\n170a804d86cb8d79328a4c8bc131f4e70725365b60ad3adef27bafff328bf5c6  WQManager-0.6.2.ipa\n```",
       "versions": [
         {
           "version": "0.7.1-20261222.190",
           "date": "2026-12-22T13:52:42Z",
-          "localizedDescription": "**全新 UI，备份与记录体验升级**\n\n- 界面焕新：重做应用、备份、清理、记录和设置等页面，优化深浅色显示与操作体验。\n- 流程完善：接通备份与恢复，记录支持查看详情、左滑拷贝和删除。\n- 问题修复：提升备份可靠性，优化系统兼容性，修复多处交互问题。\n\n感谢伙伴 @JoiHouse（钟意小屋）对本次界面重做、问题修复与日常维护的贡献！\n\n**安装**\n\n0.7.0（构建 9），ldid 签名。重签安装时，请为主 App 和分享扩展保留 App Group `group.mumu.wqmanager`。\n\n| 文件 | 说明 |\n| --- | --- |\n| `WQManager-0.7.0.ipa` | 0.7.0 (build 9)，ldid 签名，`mumu.pduola.WQManager` |\n| `WQManager-0.7.0.ipa.sha256` | SHA-256 |\n| `WQManager-0.7.0-dSYM.zip` | 调试符号 |\n\n```\n909287999577f72d6e778e62c7435db394396141bfb446a17b7d22a17a5401a1  WQManager-0.7.0.ipa\n```",
           "downloadURL": "https://github.com/uaococ/WQManager/releases/download/latest/WQManager-v0.7.1-20261222.190-unsigned.ipa",
           "size": 951319,
           "minOSVersion": "26.0"
@@ -875,7 +773,6 @@
         {
           "version": "0.6.2",
           "date": "2026-12-01T15:15:00Z",
-          "localizedDescription": "**恢复工作台、Wi‑Fi 分享与换机迁移**\n\n- 恢复工作台：应用 → 某个 App → 恢复工作台，按时间倒序列出它的备份。先校验备份，再逐目录列出恢复后会新增、替换、清空的内容。备份页也能进入，那份看不到与当前数据的差异。\n- Wi‑Fi 分享：找回文件 → 选一个文件版本 → Wi‑Fi 分享，同网段设备用浏览器下载。15 分钟到期，离开页面就停。\n- Wi‑Fi 迁移：备份 → Wi‑Fi 迁移，整份备份打包成迁移包并给出迁移码。新机扫码、从照片识别或粘贴，核对 SHA‑256 后进恢复预检。\n- 接收页新增「从照片识别迁移码」：选截图或照片就能读，只认二维码，只接受通过校验的迁移码。\n- 修复检查更新把 0.6.1 判成有新版（WQMReleaseVersion 停在 0.5.0）。\n\n**安装**\n\nldid 签名，需重签并保留 App Group `group.mumu.wqmanager`（App 与分享扩展都要）。构建号 8，高于 0.6.1 的 7，覆盖安装是升级。\n\n| 文件 | 说明 |\n| --- | --- |\n| `WQManager-0.6.2.ipa` | 0.6.2 (build 8)，ldid 签名，`mumu.pduola.WQManager` |\n| `WQManager-0.6.2.ipa.sha256` | SHA-256 |\n| `WQManager-0.6.2-dSYM.zip` | 调试符号 |\n\n```\n170a804d86cb8d79328a4c8bc131f4e70725365b60ad3adef27bafff328bf5c6  WQManager-0.6.2.ipa\n```",
           "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.6.2/WQManager-0.6.2.ipa",
           "size": 1137838,
           "minOSVersion": "26.0"
@@ -883,7 +780,6 @@
         {
           "version": "0.6.2",
           "date": "2026-12-01",
-          "localizedDescription": "**恢复工作台、Wi‑Fi 分享与换机迁移**\n\n- 恢复工作台：应用 → 某个 App → 恢复工作台，按时间倒序列出它的备份。先校验备份，再逐目录列出恢复后会新增、替换、清空的内容。备份页也能进入，那份看不到与当前数据的差异。\n- Wi‑Fi 分享：找回文件 → 选一个文件版本 → Wi‑Fi 分享，同网段设备用浏览器下载。15 分钟到期，离开页面就停。\n- Wi‑Fi 迁移：备份 → Wi‑Fi 迁移，整份备份打包成迁移包并给出迁移码。新机扫码、从照片识别或粘贴，核对 SHA‑256 后进恢复预检。\n- 接收页新增「从照片识别迁移码」：选截图或照片就能读，只认二维码，只接受通过校验的迁移码。\n- 修复检查更新把 0.6.1 判成有新版（WQMReleaseVersion 停在 0.5.0）。\n\n**安装**\n\nldid 签名，需重签并保留 App Group `group.mumu.wqmanager`（App 与分享扩展都要）。构建号 8，高于 0.6.1 的 7，覆盖安装是升级。\n\n| 文件 | 说明 |\n| --- | --- |\n| `WQManager-0.6.2.ipa` | 0.6.2 (build 8)，ldid 签名，`mumu.pduola.WQManager` |\n| `WQManager-0.6.2.ipa.sha256` | SHA-256 |\n| `WQManager-0.6.2-dSYM.zip` | 调试符号 |\n\n```\n170a804d86cb8d79328a4c8bc131f4e70725365b60ad3adef27bafff328bf5c6  WQManager-0.6.2.ipa\n```",
           "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.6.2/WQManager-0.6.2.ipa",
           "size": 1137838,
           "buildVersion": "8",
@@ -892,7 +788,6 @@
       ],
       "version": "0.7.1-20261222.190",
       "versionDate": "2026-12-22T13:52:42Z",
-      "versionDescription": "**全新 UI，备份与记录体验升级**\n\n- 界面焕新：重做应用、备份、清理、记录和设置等页面，优化深浅色显示与操作体验。\n- 流程完善：接通备份与恢复，记录支持查看详情、左滑拷贝和删除。\n- 问题修复：提升备份可靠性，优化系统兼容性，修复多处交互问题。\n\n感谢伙伴 @JoiHouse（钟意小屋）对本次界面重做、问题修复与日常维护的贡献！\n\n**安装**\n\n0.7.0（构建 9），ldid 签名。重签安装时，请为主 App 和分享扩展保留 App Group `group.mumu.wqmanager`。\n\n| 文件 | 说明 |\n| --- | --- |\n| `WQManager-0.7.0.ipa` | 0.7.0 (build 9)，ldid 签名，`mumu.pduola.WQManager` |\n| `WQManager-0.7.0.ipa.sha256` | SHA-256 |\n| `WQManager-0.7.0-dSYM.zip` | 调试符号 |\n\n```\n909287999577f72d6e778e62c7435db394396141bfb446a17b7d22a17a5401a1  WQManager-0.7.0.ipa\n```",
       "downloadURL": "https://github.com/uaococ/WQManager/releases/download/latest/WQManager-v0.7.1-20261222.190-unsigned.ipa",
       "size": 951319,
       "iconURL": "https://raw.githubusercontent.com/hseons/WQManager/main/docs/images/icon.png",
@@ -909,7 +804,6 @@
       "appID": "mumu.pduola.WQManager",
       "title": "WQManager 0.6.2 · 01 Dec 2026",
       "identifier": "WQManager-release-v0.6.2",
-      "caption": "WQManager 0.6.2 is available.",
       "date": "2026-12-01T15:15:00Z",
       "tintColor": "#242529",
       "imageURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WQManager/images/news.webp",
@@ -920,7 +814,6 @@
       "appID": "com.rayc.cilicili",
       "title": "cilicili 2.0.0 · 30 Nov 2026",
       "identifier": "cilicili-release-v2.0.0",
-      "caption": "cilicili 2.0.0 is available.",
       "date": "2026-11-30T18:44:55Z",
       "tintColor": "#F06090",
       "imageURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/cilicili/images/news.webp",
@@ -931,7 +824,6 @@
       "appID": "cz.kolbi.wqfiles",
       "title": "WQ Files 0.9.32 · 30 Nov 2026",
       "identifier": "WQ Files-release-v0.9.32",
-      "caption": "WQ Files 0.9.32 is available.",
       "date": "2026-11-30T11:23:15Z",
       "tintColor": "#1E8FC7",
       "imageURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WQFiles/images/news.webp",
@@ -942,7 +834,6 @@
       "appID": "com.xycz.simple-live",
       "title": "Simple Live 1.13.4 · 29 Nov 2026",
       "identifier": "Simple Live-release-v1.13.4",
-      "caption": "Simple Live 1.13.4 is available.",
       "date": "2026-11-29T09:34:13Z",
       "tintColor": "#24A7EB",
       "imageURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/SimpleLive/images/news.webp",
@@ -953,7 +844,6 @@
       "appID": "com.kdt.livecontainer",
       "title": "LiveContainer+SideStore 3.8.14 · 27 Nov 2026",
       "identifier": "LiveContainer+SideStore-release-nightly",
-      "caption": "LiveContainer+SideStore 3.8.14 is available.",
       "date": "2026-11-27T08:54:40Z",
       "tintColor": "#0784FC",
       "imageURL": "https://raw.githubusercontent.com/bebound/AltGallery/master/apps/LiveContainer+SideStore/images/news.webp",
@@ -964,7 +854,6 @@
       "appID": "com.kianuni.Camlo",
       "title": "Camlo 1.3.4 · 20 Nov 2026",
       "identifier": "Camlo-release-v1.3.4",
-      "caption": "Camlo 1.3.4 is available.",
       "date": "2026-11-20T07:44:48Z",
       "tintColor": "#6B4EFF",
       "imageURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Camlo/images/news.webp",
@@ -975,7 +864,6 @@
       "appID": "com.stik.stikdebug",
       "title": "StikDebug 3.2.2 · 08 Nov 2026",
       "identifier": "StikDebug-release-3.2.2",
-      "caption": "StikDebug 3.2.2 is available.",
       "date": "2026-11-08T22:05:57Z",
       "tintColor": "#3B86F7",
       "imageURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/StikDebug/images/news.webp",
@@ -986,7 +874,6 @@
       "appID": "com.mystyle.purelive.liu",
       "title": "PureLive 3.1.19 · 10 Oct 2026",
       "identifier": "PureLive-release-v3.1.19",
-      "caption": "PureLive 3.1.19 is available.",
       "date": "2026-10-10T04:32:55Z",
       "tintColor": "#50B0F0",
       "imageURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PureLive/images/news.webp",

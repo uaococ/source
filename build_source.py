@@ -4,7 +4,9 @@
 Each app is tracked directly from its own GitHub repository's latest
 release (derived from the app's current downloadURL). Only the current
 version entry (versions[0] and its top-level mirrors) is rewritten in
-place; app order, descriptions, icons and news are preserved.
+place; app order, icons and news are preserved. All description text
+(subtitle / description / localizedDescription / versionDescription /
+caption) is stripped on every run and never re-added.
 
 IPA picking, in order:
   1. exact same asset filename as the current download
@@ -34,11 +36,6 @@ from urllib.parse import unquote
 
 SOURCE_NAME = "uaococ"
 SOURCE_IDENTIFIER = "com.uaococ.app.source"
-SOURCE_DESCRIPTION = (
-    "uaococ 自行维护的 SideStore 订阅源（AltStore 格式）：每个应用直接从其 "
-    "GitHub 仓库的最新 release 拉取，有多个商店分包时取 SideStore 版，"
-    "不再依赖其他订阅源。每天自动检查更新。"
-)
 SOURCE_ICON = "https://raw.githubusercontent.com/uaococ/source/main/icon.jpg"
 SOURCE_WEBSITE = "https://github.com/uaococ/source"
 
@@ -53,6 +50,21 @@ def strip_gh_proxy(obj):
         return [strip_gh_proxy(v) for v in obj]
     if isinstance(obj, dict):
         return {k: strip_gh_proxy(v) for k, v in obj.items()}
+    return obj
+
+
+DESCRIPTION_KEYS = frozenset((
+    "subtitle", "description", "localizedDescription",
+    "versionDescription", "caption"))
+
+
+def strip_descriptions(obj):
+    """Remove every description-text field, at any depth."""
+    if isinstance(obj, list):
+        return [strip_descriptions(v) for v in obj]
+    if isinstance(obj, dict):
+        return {k: strip_descriptions(v) for k, v in obj.items()
+                if k not in DESCRIPTION_KEYS}
     return obj
 
 
@@ -154,9 +166,9 @@ def main():
     with open(path, encoding="utf-8") as f:
         source = json.load(f)
 
+    source = strip_descriptions(source)
     source["name"] = SOURCE_NAME
     source["identifier"] = SOURCE_IDENTIFIER
-    source["description"] = SOURCE_DESCRIPTION
     source["iconURL"] = SOURCE_ICON
     source["website"] = SOURCE_WEBSITE
 
@@ -217,7 +229,7 @@ def main():
 
     # stable top-level key order
     ordered = {}
-    for key in ("name", "identifier", "subtitle", "description",
+    for key in ("name", "identifier",
                 "iconURL", "website", "apps", "news"):
         if key in source:
             ordered[key] = source[key]
