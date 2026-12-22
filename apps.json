@@ -803,9 +803,9 @@
         }
       ],
       "version": "0.7.1-20261223.196",
-      "versionDate": "2026-12-22T14:49:59Z",
-      "downloadURL": "https://github.com/uaococ/WQManager/releases/download/latest/WQManager-v0.7.1-20261222.191-unsigned.ipa",
-      "size": 917843,
+      "versionDate": "2026-12-22T21:55:13Z",
+      "downloadURL": "https://github.com/uaococ/WQManager/releases/download/latest/WQManager-v0.7.1-20261223.196-unsigned.ipa",
+      "size": 917221,
       "iconURL": "https://raw.githubusercontent.com/hseons/WQManager/main/docs/images/icon.png",
       "minOSVersion": "26.0",
       "appPermissions": {
