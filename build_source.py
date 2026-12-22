@@ -5,9 +5,14 @@ Each app is tracked directly from its own GitHub repository's latest
 release (derived from the app's current downloadURL). Only the current
 version entry (versions[0] and its top-level mirrors) is rewritten in
 place; app order and icons are preserved, and any news section is
-removed. All description text
-(subtitle / description / localizedDescription / versionDescription /
-caption) is stripped on every run and never re-added.
+removed. All long description text
+(subtitle / description / versionDescription / caption, and
+localizedDescription inside versions[]) is stripped on every run and
+never re-added. Each app's top-level localizedDescription is a
+required (non-optional) field for AltStore/SideStore decoding, so it
+is restored from SHORT_DESCRIPTIONS below as one very short line;
+apps missing from that map get an empty string so decoding never
+fails.
 
 IPA picking, in order:
   1. exact same asset filename as the current download
@@ -67,6 +72,46 @@ def strip_descriptions(obj):
         return {k: strip_descriptions(v) for k, v in obj.items()
                 if k not in DESCRIPTION_KEYS}
     return obj
+
+
+# One very short line per app, keyed by bundleIdentifier. The top-level
+# localizedDescription field is required by AltStore/SideStore, so it
+# must never be missing; keep these short, no paragraphs.
+SHORT_DESCRIPTIONS = {
+    "com.imxieyi.andarium": "在iPhone上运行安卓",
+    "com.huami.battlab": "电池底层数据查看",
+    "com.kianuni.Camlo": "动态锁屏壁纸制作",
+    "com.rayc.cilicili": "哔哩哔哩第三方客户端",
+    "com.wq.hotd0g": "钱包卡面与系统美化",
+    "app.local.iPadn": "应用下载与安装",
+    "com.ireloc.ios": "虚拟定位工具",
+    "com.kdt.livecontainer": "容器运行其他应用",
+    "com.mystyle.purelive.liu": "直播聚合观看",
+    "com.frizzlem.sideinstaller": "本机安装SideStore",
+    "com.zhosix.sidekite": "iOS签名工具",
+    "com.SideStore": "侧载安装工具",
+    "com.xycz.simple-live": "简洁直播聚合",
+    "com.stik.stikdebug": "本机调试与JIT启用",
+    "cz.kolbi.wqfiles": "文件浏览与缓存清理",
+    "mumu.pduola.WQManager": "文件与备份管理",
+}
+
+
+def apply_short_descriptions(source):
+    """Restore each app's required top-level localizedDescription as a
+    very short line (empty string for apps not in the map yet)."""
+    for app in source.get("apps", []):
+        text = SHORT_DESCRIPTIONS.get(app.get("bundleIdentifier"), "")
+        rebuilt = {}
+        for key, value in app.items():
+            rebuilt[key] = value
+            if key == "developerName":
+                rebuilt["localizedDescription"] = text
+        if "localizedDescription" not in rebuilt:
+            rebuilt["localizedDescription"] = text
+        app.clear()
+        app.update(rebuilt)
+    return source
 
 
 TOKEN = os.environ.get("GITHUB_TOKEN", "")
@@ -168,6 +213,7 @@ def main():
         source = json.load(f)
 
     source = strip_descriptions(source)
+    source = apply_short_descriptions(source)
     source.pop("news", None)
     source["name"] = SOURCE_NAME
     source["identifier"] = SOURCE_IDENTIFIER

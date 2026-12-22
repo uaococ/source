@@ -8,6 +8,7 @@
       "name": "Andarium",
       "bundleIdentifier": "com.imxieyi.andarium",
       "developerName": "imxieyi",
+      "localizedDescription": "在iPhone上运行安卓",
       "iconURL": "https://raw.githubusercontent.com/imxieyi/Kernarium/main/sideload/andarium.png",
       "versions": [
         {
@@ -37,6 +38,7 @@
       "name": "BattLab",
       "bundleIdentifier": "com.huami.battlab",
       "developerName": "huami1314",
+      "localizedDescription": "电池底层数据查看",
       "iconURL": "https://raw.githubusercontent.com/huami1314/BattLab/main/Sources/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
       "category": "utilities",
       "versions": [
@@ -59,6 +61,7 @@
       "name": "Camlo",
       "bundleIdentifier": "com.kianuni.Camlo",
       "developerName": "Kianuni",
+      "localizedDescription": "动态锁屏壁纸制作",
       "iconURL": "https://raw.githubusercontent.com/Kianuni/Camlo/main/PreviewIcon.png",
       "tintColor": "#6B4EFF",
       "category": "utilities",
@@ -127,6 +130,7 @@
       "name": "cilicili",
       "bundleIdentifier": "com.rayc.cilicili",
       "developerName": "Rone89",
+      "localizedDescription": "哔哩哔哩第三方客户端",
       "versions": [
         {
           "version": "2.2.3",
@@ -171,6 +175,7 @@
       "name": "Facet",
       "bundleIdentifier": "com.wq.hotd0g",
       "developerName": "huami1314",
+      "localizedDescription": "钱包卡面与系统美化",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Facet/main/Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
       "category": "utilities",
       "versions": [
@@ -199,6 +204,7 @@
       "name": "iPadn",
       "bundleIdentifier": "app.local.iPadn",
       "developerName": "mengangs",
+      "localizedDescription": "应用下载与安装",
       "iconURL": "https://raw.githubusercontent.com/uaococ/source/main/icons/iPadn.png",
       "tintColor": "#111111",
       "category": "utilities",
@@ -238,6 +244,7 @@
       "name": "iReloc",
       "bundleIdentifier": "com.ireloc.ios",
       "developerName": "copymuse",
+      "localizedDescription": "虚拟定位工具",
       "iconURL": "https://raw.githubusercontent.com/copymuse/iReloc/main/docs/icon.png",
       "category": "utilities",
       "versions": [
@@ -260,6 +267,7 @@
       "name": "LiveContainer",
       "bundleIdentifier": "com.kdt.livecontainer",
       "developerName": "LiveContainer Team",
+      "localizedDescription": "容器运行其他应用",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/master/apps/LiveContainer+SideStore/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/master/apps/LiveContainer+SideStore/images/apps.webp",
@@ -292,6 +300,7 @@
       "name": "PureLive",
       "bundleIdentifier": "com.mystyle.purelive.liu",
       "developerName": "liuchuancong",
+      "localizedDescription": "直播聚合观看",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PureLive/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PureLive/images/list.webp",
@@ -319,6 +328,7 @@
       "name": "SideInstaller",
       "bundleIdentifier": "com.frizzlem.sideinstaller",
       "developerName": "FrizzleM",
+      "localizedDescription": "本机安装SideStore",
       "versions": [
         {
           "version": "2.6.0",
@@ -356,6 +366,7 @@
       "name": "SideKite",
       "bundleIdentifier": "com.zhosix.sidekite",
       "developerName": "zhosix",
+      "localizedDescription": "iOS签名工具",
       "versions": [
         {
           "version": "2.2.8",
@@ -385,6 +396,7 @@
       "name": "SideStore",
       "bundleIdentifier": "com.SideStore",
       "developerName": "SideStore",
+      "localizedDescription": "侧载安装工具",
       "iconURL": "https://raw.githubusercontent.com/uaococ/source/main/icons/SideStore.png",
       "tintColor": "A405FA",
       "versions": [
@@ -410,6 +422,7 @@
       "name": "Simple Live",
       "bundleIdentifier": "com.xycz.simple-live",
       "developerName": "June6699",
+      "localizedDescription": "简洁直播聚合",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/SimpleLive/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/SimpleLive/images/home.webp",
@@ -437,6 +450,7 @@
       "name": "StikDebug",
       "bundleIdentifier": "com.stik.stikdebug",
       "developerName": "StikDebug",
+      "localizedDescription": "本机调试与JIT启用",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/StikDebug/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/StikDebug/images/home.webp",
@@ -464,6 +478,7 @@
       "name": "WQ Files",
       "bundleIdentifier": "cz.kolbi.wqfiles",
       "developerName": "kolbicz",
+      "localizedDescription": "文件浏览与缓存清理",
       "iconURL": "https://raw.githubusercontent.com/kolbicz/WQFiles/main/icons/AppIcon1024.png",
       "tintColor": "#1E8FC7",
       "category": "utilities",
@@ -762,6 +777,7 @@
       "name": "WQManager",
       "bundleIdentifier": "mumu.pduola.WQManager",
       "developerName": "hseons",
+      "localizedDescription": "文件与备份管理",
       "versions": [
         {
           "version": "0.7.1-20261222.190",
