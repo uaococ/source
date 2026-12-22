@@ -4,7 +4,8 @@
 Each app is tracked directly from its own GitHub repository's latest
 release (derived from the app's current downloadURL). Only the current
 version entry (versions[0] and its top-level mirrors) is rewritten in
-place; app order, icons and news are preserved. All description text
+place; app order and icons are preserved, and any news section is
+removed. All description text
 (subtitle / description / localizedDescription / versionDescription /
 caption) is stripped on every run and never re-added.
 
@@ -167,6 +168,7 @@ def main():
         source = json.load(f)
 
     source = strip_descriptions(source)
+    source.pop("news", None)
     source["name"] = SOURCE_NAME
     source["identifier"] = SOURCE_IDENTIFIER
     source["iconURL"] = SOURCE_ICON
@@ -230,7 +232,7 @@ def main():
     # stable top-level key order
     ordered = {}
     for key in ("name", "identifier",
-                "iconURL", "website", "apps", "news"):
+                "iconURL", "website", "apps"):
         if key in source:
             ordered[key] = source[key]
     for key, value in source.items():
