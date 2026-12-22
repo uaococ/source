@@ -780,10 +780,10 @@
       "localizedDescription": "文件与备份管理",
       "versions": [
         {
-          "version": "0.7.1-20261223.195",
-          "date": "2026-12-23T03:21:22+08:00",
-          "downloadURL": "https://github.com/uaococ/WQManager/releases/download/latest/WQManager-v0.7.1-20261223.195-unsigned.ipa",
-          "size": 917657,
+          "version": "0.7.1-20261223.196",
+          "date": "2026-12-23T05:55:13+08:00",
+          "downloadURL": "https://github.com/uaococ/WQManager/releases/download/latest/WQManager-v0.7.1-20261223.196-unsigned.ipa",
+          "size": 917221,
           "minOSVersion": "26.0"
         },
         {
@@ -802,7 +802,7 @@
           "minOSVersion": "26.0"
         }
       ],
-      "version": "0.7.1-20261222.191",
+      "version": "0.7.1-20261223.196",
       "versionDate": "2026-12-22T14:49:59Z",
       "downloadURL": "https://github.com/uaococ/WQManager/releases/download/latest/WQManager-v0.7.1-20261222.191-unsigned.ipa",
       "size": 917843,
