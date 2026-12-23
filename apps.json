@@ -1,819 +1,819 @@
 {
-  "name": "uaococ",
-  "identifier": "com.uaococ.app.source",
-  "iconURL": "https://raw.githubusercontent.com/uaococ/source/main/icon.jpg",
-  "website": "https://github.com/uaococ/source",
-  "apps": [
+ "name": "uaococ",
+ "identifier": "com.uaococ.app.source",
+ "iconURL": "https://raw.githubusercontent.com/uaococ/source/main/icon.jpg",
+ "website": "https://github.com/uaococ/source",
+ "apps": [
+  {
+   "name": "Andarium",
+   "bundleIdentifier": "com.imxieyi.andarium",
+   "developerName": "imxieyi",
+   "localizedDescription": "在iPhone上运行安卓",
+   "iconURL": "https://raw.githubusercontent.com/imxieyi/Kernarium/main/sideload/andarium.png",
+   "versions": [
     {
-      "name": "Andarium",
-      "bundleIdentifier": "com.imxieyi.andarium",
-      "developerName": "imxieyi",
-      "localizedDescription": "在iPhone上运行安卓",
-      "iconURL": "https://raw.githubusercontent.com/imxieyi/Kernarium/main/sideload/andarium.png",
-      "versions": [
-        {
-          "version": "1.3",
-          "buildVersion": "19",
-          "date": "2026-12-15T00:13:32Z",
-          "downloadURL": "https://github.com/imxieyi/Kernarium/releases/download/andarium-1.3/Andarium-1.3-20.ipa",
-          "size": 1274099672,
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "1.1",
-          "buildVersion": "16",
-          "date": "2026-11-23",
-          "downloadURL": "https://github.com/imxieyi/Kernarium/releases/download/andarium-1.1/Andarium-1.1-16.ipa",
-          "size": 1248669708,
-          "minOSVersion": "26.0"
-        }
-      ],
-      "version": "1.3",
-      "versionDate": "2026-12-15T00:13:32Z",
-      "downloadURL": "https://github.com/imxieyi/Kernarium/releases/download/andarium-1.3/Andarium-1.3-20.ipa",
-      "size": 1274099672,
-      "minOSVersion": "26.0"
+     "version": "1.3",
+     "buildVersion": "19",
+     "date": "2026-12-15T00:13:32Z",
+     "downloadURL": "https://github.com/imxieyi/Kernarium/releases/download/andarium-1.3/Andarium-1.3-20.ipa",
+     "size": 1274099672,
+     "minOSVersion": "26.0"
     },
     {
-      "name": "BattLab",
-      "bundleIdentifier": "com.huami.battlab",
-      "developerName": "huami1314",
-      "localizedDescription": "电池底层数据查看",
-      "iconURL": "https://raw.githubusercontent.com/huami1314/BattLab/main/Sources/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "0.1.2",
-          "date": "2026-12-16T08:41:41Z",
-          "downloadURL": "https://github.com/huami1314/BattLab/releases/download/v0.1.2/BattLab_0.1.2.ipa",
-          "size": 269082,
-          "buildVersion": "3",
-          "minOSVersion": "16.0"
-        }
-      ],
-      "version": "0.1.2",
-      "versionDate": "2026-12-16T08:41:41Z",
-      "downloadURL": "https://github.com/huami1314/BattLab/releases/download/v0.1.2/BattLab_0.1.2.ipa",
-      "size": 269082,
-      "minOSVersion": "16.0"
-    },
-    {
-      "name": "Camlo",
-      "bundleIdentifier": "com.kianuni.Camlo",
-      "developerName": "Kianuni",
-      "localizedDescription": "动态锁屏壁纸制作",
-      "iconURL": "https://raw.githubusercontent.com/Kianuni/Camlo/main/PreviewIcon.png",
-      "tintColor": "#6B4EFF",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "1.3.5",
-          "date": "2026-12-12T13:40:42Z",
-          "downloadURL": "https://github.com/Kianuni/Camlo/releases/download/v1.3.5/Camlo_v1.3.5_Bilingual.ipa",
-          "size": 9566762,
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "1.3.3",
-          "buildVersion": "26",
-          "date": "2026-11-19T00:45:24Z",
-          "downloadURL": "https://github.com/Kianuni/Camlo/releases/download/v1.3.3/Camlo_v1.3.3_Bilingual.ipa",
-          "size": 9541240,
-          "sha256": "654f86282601b28d2883149bb419ccfc46c51d408045c7d92c94ec6874cdf9b5",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "1.3.2",
-          "buildVersion": "25",
-          "date": "2026-11-17T23:46:39Z",
-          "downloadURL": "https://github.com/Kianuni/Camlo/releases/download/v1.3.2/Camlo_v1.3.2_Bilingual.ipa",
-          "size": 9540236,
-          "sha256": "5be9239af9f228957cff3d0f6dbeacd62948e12ae68bf3c2901fb3dfc2dfe595",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "1.3.1",
-          "buildVersion": "24",
-          "date": "2026-11-17T15:05:46Z",
-          "downloadURL": "https://github.com/Kianuni/Camlo/releases/download/v1.3.1/Camlo_v1.3.1_Bilingual.ipa",
-          "size": 9534904,
-          "sha256": "c71a392d9d13f69337e810345f3aec3af55c84ab8cbf28a6a3231ca3eb03c037",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "1.3.0",
-          "buildVersion": "23",
-          "date": "2026-11-16T02:20:27Z",
-          "downloadURL": "https://github.com/Kianuni/Camlo/releases/download/v1.3.0/Camlo_v1.3.0_Bilingual.ipa",
-          "size": 9528701,
-          "sha256": "ec9e5855ecfdc9e846e615ce2ae33b5a10aae22af9a08cba6e40bed8d022cfbc",
-          "minOSVersion": "26.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [
-          "com.apple.security.application-groups"
-        ],
-        "privacy": {
-          "NSPhotoLibraryUsageDescription": "用于选择锁屏变身图片、视频或实况照片制作动态壁纸。"
-        }
-      },
-      "version": "1.3.5",
-      "buildVersion": "27",
-      "versionDate": "2026-12-12T13:40:42Z",
-      "downloadURL": "https://github.com/Kianuni/Camlo/releases/download/v1.3.5/Camlo_v1.3.5_Bilingual.ipa",
-      "size": 9566762,
-      "minOSVersion": "26.0"
-    },
-    {
-      "name": "cilicili",
-      "bundleIdentifier": "com.rayc.cilicili",
-      "developerName": "Rone89",
-      "localizedDescription": "哔哩哔哩第三方客户端",
-      "versions": [
-        {
-          "version": "2.2.4",
-          "date": "2026-12-22T12:01:28Z",
-          "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.2.4/bili-release-unsigned.ipa",
-          "size": 26321235,
-          "minOSVersion": "26.1",
-          "buildVersion": "334"
-        },
-        {
-          "version": "2.0.2",
-          "date": "2026-12-06T13:50:03Z",
-          "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.0.2/bili-release-unsigned.ipa",
-          "size": 27564242,
-          "minOSVersion": "26.1",
-          "buildVersion": "334"
-        },
-        {
-          "version": "2.0.1",
-          "date": "2026-12-03",
-          "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.0.1/bili-release-unsigned.ipa",
-          "size": 27768231,
-          "buildVersion": "334",
-          "minOSVersion": "26.1"
-        },
-        {
-          "version": "2.0.0",
-          "date": "2026-11-30T18:44:55Z",
-          "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.0.0/bili-release-unsigned.ipa",
-          "size": 27322877,
-          "minOSVersion": "26.1"
-        }
-      ],
-      "version": "2.2.4",
-      "versionDate": "2026-12-22T12:01:28Z",
-      "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.2.4/bili-release-unsigned.ipa",
-      "size": 26321235,
-      "iconURL": "https://raw.githubusercontent.com/uaococ/source/main/icons/cilicili.png",
-      "minOSVersion": "26.1"
-    },
-    {
-      "name": "Facet",
-      "bundleIdentifier": "com.mgsp.facet",
-      "developerName": "huami1314",
-      "localizedDescription": "",
-      "iconURL": "https://raw.githubusercontent.com/uaococ/Facet/main/Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "0.2.6-20261223.3",
-          "date": "2026-12-23T05:59:58Z",
-          "downloadURL": "https://github.com/uaococ/Facet/releases/download/v0.2.6-20261223.3/Facet_0.2.6-20261223.3.ipa",
-          "size": 1402181,
-          "buildVersion": "202612233",
-          "minOSVersion": "26.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [
-          "com.apple.security.application-groups"
-        ]
-      },
-      "version": "0.2.6-20261223.3",
-      "buildVersion": "202612233",
-      "versionDate": "2026-12-23T05:59:58Z",
-      "downloadURL": "https://github.com/uaococ/Facet/releases/download/v0.2.6-20261223.3/Facet_0.2.6-20261223.3.ipa",
-      "size": 1402181,
-      "minOSVersion": "26.0",
-      "date": "2026-12-23T05:59:58Z"
-    },
-    {
-      "name": "iPadn",
-      "bundleIdentifier": "app.local.iPadn",
-      "developerName": "mengangs",
-      "localizedDescription": "应用下载与安装",
-      "iconURL": "https://raw.githubusercontent.com/uaococ/source/main/icons/iPadn.png",
-      "tintColor": "#111111",
-      "category": "utilities",
-      "screenshots": [
-        "https://raw.githubusercontent.com/mengangs/ipadn/main/docs/images/en/01-search.jpg",
-        "https://raw.githubusercontent.com/mengangs/ipadn/main/docs/images/en/02-detail.jpg",
-        "https://raw.githubusercontent.com/mengangs/ipadn/main/docs/images/en/03-versions.jpg",
-        "https://raw.githubusercontent.com/mengangs/ipadn/main/docs/images/en/04-prices.jpg",
-        "https://raw.githubusercontent.com/mengangs/ipadn/main/docs/images/en/05-downloads.jpg",
-        "https://raw.githubusercontent.com/mengangs/ipadn/main/docs/images/en/06-purchased.jpg",
-        "https://raw.githubusercontent.com/mengangs/ipadn/main/docs/images/en/07-native-install.jpg"
-      ],
-      "versions": [
-        {
-          "version": "2.5.3-20261222.226",
-          "date": "2026-12-22T04:49:00Z",
-          "downloadURL": "https://github.com/uaococ/iPadn/releases/download/latest/iPadn-2.5.3-20261222.226-unsigned.ipa",
-          "size": 35579181,
-          "minOSVersion": "16.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [
-          "com.apple.security.application-groups"
-        ],
-        "privacy": {
-          "NSLocalNetworkUsageDescription": "Loads signing resources and serves installation packages over this device's loopback address, and finds this device's installation service."
-        }
-      },
-      "version": "2.5.3-20261222.226",
-      "versionDate": "2026-12-22T04:49:00Z",
-      "downloadURL": "https://github.com/uaococ/iPadn/releases/download/latest/iPadn-2.5.3-20261222.226-unsigned.ipa",
-      "size": 35579181,
-      "minOSVersion": "16.0"
-    },
-    {
-      "name": "iReloc",
-      "bundleIdentifier": "com.ireloc.ios",
-      "developerName": "copymuse",
-      "localizedDescription": "虚拟定位工具",
-      "iconURL": "https://raw.githubusercontent.com/copymuse/iReloc/main/docs/icon.png",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "1.1.0",
-          "date": "2026-12-10T12:20:10Z",
-          "downloadURL": "https://github.com/copymuse/iReloc/releases/download/1.1.0/iReloc-v1.1.0.ipa",
-          "size": 6845016,
-          "buildVersion": "10",
-          "minOSVersion": "16.0"
-        }
-      ],
-      "version": "1.1.0",
-      "versionDate": "2026-12-10T12:20:10Z",
-      "downloadURL": "https://github.com/copymuse/iReloc/releases/download/1.1.0/iReloc-v1.1.0.ipa",
-      "size": 6845016,
-      "minOSVersion": "16.0"
-    },
-    {
-      "name": "LiveContainer",
-      "bundleIdentifier": "com.kdt.livecontainer",
-      "developerName": "LiveContainer Team",
-      "localizedDescription": "容器运行其他应用",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/master/apps/LiveContainer+SideStore/icon.webp",
-      "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/master/apps/LiveContainer+SideStore/images/apps.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/master/apps/LiveContainer+SideStore/images/sources.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/master/apps/LiveContainer+SideStore/images/settings.webp"
-      ],
-      "tintColor": "#0784FC",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "3.8.16",
-          "date": "2026-12-18T16:08:57Z",
-          "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer.ipa",
-          "size": 3073366,
-          "minOSVersion": "15.0"
-        }
-      ],
-      "version": "3.8.16",
-      "versionDate": "2026-12-18T16:08:57Z",
-      "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer.ipa",
-      "size": 3073366,
-      "minOSVersion": "15.0",
-      "appPermissions": {
-        "entitlements": [
-          "com.apple.security.application-groups"
-        ]
-      }
-    },
-    {
-      "name": "PureLive",
-      "bundleIdentifier": "com.mystyle.purelive.liu",
-      "developerName": "liuchuancong",
-      "localizedDescription": "直播聚合观看",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PureLive/icon.webp",
-      "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PureLive/images/list.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PureLive/images/area.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PureLive/images/auth.webp"
-      ],
-      "tintColor": "#50B0F0",
-      "category": "entertainment",
-      "versions": [
-        {
-          "version": "3.1.19",
-          "date": "2026-10-10T04:32:55Z",
-          "downloadURL": "https://github.com/liuchuancong/pure_live/releases/download/v3.1.19/PureLive-3.1.19-4108-ios-arm64-trollstore.ipa",
-          "size": 66858114,
-          "minOSVersion": "15.6"
-        }
-      ],
-      "version": "3.1.19",
-      "versionDate": "2026-10-10T04:32:55Z",
-      "downloadURL": "https://github.com/liuchuancong/pure_live/releases/download/v3.1.19/PureLive-3.1.19-4108-ios-arm64-trollstore.ipa",
-      "size": 66858114,
-      "minOSVersion": "15.6"
-    },
-    {
-      "name": "SideInstaller",
-      "bundleIdentifier": "com.frizzlem.sideinstaller",
-      "developerName": "FrizzleM",
-      "localizedDescription": "本机安装SideStore",
-      "versions": [
-        {
-          "version": "2.6.0",
-          "date": "2026-12-20T18:52:22Z",
-          "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.6.0/SideInstaller.ipa",
-          "size": 13030842,
-          "minOSVersion": "17.4",
-          "buildVersion": "1"
-        },
-        {
-          "version": "2.4.1",
-          "date": "2026-12-04T08:36:13Z",
-          "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.4.1/SideInstaller.ipa",
-          "size": 11996821,
-          "minOSVersion": "17.4",
-          "buildVersion": "1"
-        },
-        {
-          "version": "2.4.0",
-          "date": "2026-11-30",
-          "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.4.0/SideInstaller.ipa",
-          "size": 11989802,
-          "buildVersion": "1",
-          "minOSVersion": "17.4"
-        }
-      ],
-      "version": "2.6.0",
-      "versionDate": "2026-12-20T18:52:22Z",
-      "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.6.0/SideInstaller.ipa",
-      "size": 13030842,
-      "iconURL": "https://raw.githubusercontent.com/FrizzleM/SideInstaller/main/app-icon.png",
-      "minOSVersion": "17.4"
-    },
-    {
-      "name": "SideKite",
-      "bundleIdentifier": "com.zhosix.sidekite",
-      "developerName": "zhosix",
-      "localizedDescription": "iOS签名工具",
-      "versions": [
-        {
-          "version": "2.3.0",
-          "date": "2026-12-23T00:54:06Z",
-          "downloadURL": "https://github.com/zhosix/sidekite/releases/download/v2.3.0/SideKite_2.3.0.ipa",
-          "size": 64168709,
-          "minOSVersion": "17.0",
-          "buildVersion": "20261219"
-        },
-        {
-          "version": "2.2.2",
-          "date": "2026-11-21",
-          "downloadURL": "https://github.com/zhosix/sidekite/releases/download/v2.2.2/SideKite_2.2.2.ipa",
-          "size": 41101914,
-          "buildVersion": "20261121",
-          "minOSVersion": "17.0"
-        }
-      ],
-      "version": "2.3.0",
-      "versionDate": "2026-12-23T00:54:06Z",
-      "downloadURL": "https://github.com/zhosix/sidekite/releases/download/v2.3.0/SideKite_2.3.0.ipa",
-      "size": 64168709,
-      "iconURL": "https://sidekite.zhosix.com/apple-touch-icon.png",
-      "minOSVersion": "17.0"
-    },
-    {
-      "name": "SideStore",
-      "bundleIdentifier": "com.SideStore",
-      "developerName": "SideStore",
-      "localizedDescription": "侧载安装工具",
-      "iconURL": "https://raw.githubusercontent.com/uaococ/source/main/icons/SideStore.png",
-      "tintColor": "A405FA",
-      "versions": [
-        {
-          "version": "0.7.0-20261218.6+da3afa4",
-          "date": "2026-12-18T06:54:05Z",
-          "size": 18572280,
-          "downloadURL": "https://github.com/uaococ/SideStore/releases/download/latest/SideStore.ipa",
-          "minOSVersion": "15.0"
-        }
-      ],
-      "version": "0.7.0-20261218.6+da3afa4",
-      "versionDate": "2026-12-18T06:54:05Z",
-      "size": 18572280,
-      "downloadURL": "https://github.com/uaococ/SideStore/releases/download/latest/SideStore.ipa",
-      "appPermissions": {
-        "entitlements": [
-          "com.apple.security.application-groups"
-        ]
-      }
-    },
-    {
-      "name": "Simple Live",
-      "bundleIdentifier": "com.xycz.simple-live",
-      "developerName": "June6699",
-      "localizedDescription": "简洁直播聚合",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/SimpleLive/icon.webp",
-      "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/SimpleLive/images/home.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/SimpleLive/images/category.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/SimpleLive/images/settings.webp"
-      ],
-      "tintColor": "#24A7EB",
-      "category": "entertainment",
-      "versions": [
-        {
-          "version": "1.13.5",
-          "date": "2026-12-21T07:04:05Z",
-          "downloadURL": "https://github.com/June6699/dart_simple_live/releases/download/v1.13.5/SimpleLive-iOS-v1.13.5-unsigned.ipa",
-          "size": 35420463,
-          "minOSVersion": "13.0"
-        }
-      ],
-      "version": "1.13.5",
-      "versionDate": "2026-12-21T07:04:05Z",
-      "downloadURL": "https://github.com/June6699/dart_simple_live/releases/download/v1.13.5/SimpleLive-iOS-v1.13.5-unsigned.ipa",
-      "size": 35420463,
-      "minOSVersion": "13.0"
-    },
-    {
-      "name": "StikDebug",
-      "bundleIdentifier": "com.stik.stikdebug",
-      "developerName": "StikDebug",
-      "localizedDescription": "本机调试与JIT启用",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/StikDebug/icon.webp",
-      "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/StikDebug/images/home.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/StikDebug/images/scripts.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/StikDebug/images/settings.webp"
-      ],
-      "tintColor": "#3B86F7",
-      "category": "developer",
-      "versions": [
-        {
-          "version": "3.4.0",
-          "date": "2026-12-16T06:07:23Z",
-          "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.4.0/StikDebug-3.4.0.ipa",
-          "size": 17399661,
-          "minOSVersion": "17.4"
-        }
-      ],
-      "version": "3.4.0",
-      "versionDate": "2026-12-16T06:07:23Z",
-      "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.4.0/StikDebug-3.4.0.ipa",
-      "size": 17399661,
-      "minOSVersion": "17.4"
-    },
-    {
-      "name": "WQ Files",
-      "bundleIdentifier": "cz.kolbi.wqfiles",
-      "developerName": "kolbicz",
-      "localizedDescription": "文件浏览与缓存清理",
-      "iconURL": "https://raw.githubusercontent.com/kolbicz/WQFiles/main/icons/AppIcon1024.png",
-      "tintColor": "#1E8FC7",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "0.9.90",
-          "date": "2026-12-22T12:24:13Z",
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.90/WQFiles.ipa",
-          "size": 4304521,
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "0.9.40",
-          "date": "2026-12-04T19:39:34Z",
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.40/WQFiles.ipa",
-          "size": 2411848,
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "0.9.32",
-          "date": "2026-11-30T11:23:15Z",
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.32/WQFiles.ipa",
-          "size": 2368670,
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "0.9.32",
-          "buildVersion": "117",
-          "date": "2026-11-30",
-          "size": 2368670,
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.32/WQFiles.ipa",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "0.9.31",
-          "buildVersion": "116",
-          "date": "2026-11-28",
-          "size": 2291693,
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.31/WQFiles.ipa",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "0.9.30",
-          "buildVersion": "115",
-          "date": "2026-11-26",
-          "size": 2268148,
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.30/WQFiles.ipa",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "0.9.20",
-          "buildVersion": "114",
-          "date": "2026-11-21",
-          "size": 2199929,
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.20/WQFiles.ipa",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "0.9.19",
-          "buildVersion": "113",
-          "date": "2026-11-20",
-          "size": 2182170,
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.19/WQFiles.ipa",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "0.9.18",
-          "buildVersion": "106",
-          "date": "2026-11-17",
-          "size": 2171189,
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.18/WQFiles.ipa",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "0.9.17",
-          "buildVersion": "105",
-          "date": "2026-11-17",
-          "size": 2089006,
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.17/WQFiles.ipa",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "0.9.16",
-          "buildVersion": "101",
-          "date": "2026-11-16",
-          "size": 2078252,
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.16/WQFiles.ipa",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "0.9.15",
-          "buildVersion": "100",
-          "date": "2026-11-16",
-          "size": 2076710,
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.15/WQFiles.ipa",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "0.9.14",
-          "buildVersion": "99",
-          "date": "2026-11-16",
-          "size": 2071017,
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.14/WQFiles.ipa",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "0.9.13",
-          "buildVersion": "96",
-          "date": "2026-11-16",
-          "size": 2053060,
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.13/WQFiles.ipa",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "0.9.12",
-          "buildVersion": "94",
-          "date": "2026-11-16",
-          "size": 2053202,
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.12/WQFiles.ipa",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "0.9.11",
-          "buildVersion": "92",
-          "date": "2026-11-15",
-          "size": 1969224,
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.11/WQFiles.ipa",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "0.9.10",
-          "buildVersion": "90",
-          "date": "2026-11-15",
-          "size": 1918805,
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.10/WQFiles.ipa",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "0.9.9",
-          "buildVersion": "89",
-          "date": "2026-11-15",
-          "size": 1918433,
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.9/WQFiles.ipa",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "0.9.8",
-          "buildVersion": "88",
-          "date": "2026-11-14",
-          "size": 817121,
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.8/WQFiles.ipa",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "0.9.7",
-          "buildVersion": "87",
-          "date": "2026-11-14",
-          "size": 814659,
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.7/WQFiles.ipa",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "0.9.6",
-          "buildVersion": "81",
-          "date": "2026-11-13",
-          "size": 780279,
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.6/WQFiles.ipa",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "0.9.5",
-          "buildVersion": "73",
-          "date": "2026-11-12",
-          "size": 715465,
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.5/WQFiles.ipa",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "0.9.4",
-          "buildVersion": "69",
-          "date": "2026-11-12",
-          "size": 647595,
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.4/WQFiles.ipa",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "0.9.3",
-          "buildVersion": "59",
-          "date": "2026-11-11",
-          "size": 559984,
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.3/WQFiles.ipa",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "0.9.2",
-          "buildVersion": "52",
-          "date": "2026-11-11",
-          "size": 535984,
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.2/WQFiles.ipa",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "0.9.1",
-          "buildVersion": "50",
-          "date": "2026-11-11",
-          "size": 493734,
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.1/WQFiles.ipa",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "0.9",
-          "buildVersion": "38",
-          "date": "2026-11-11",
-          "size": 359440,
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9/WQFiles.ipa",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "0.8",
-          "buildVersion": "34",
-          "date": "2026-11-10",
-          "size": 320067,
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.8/WQFiles.ipa",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "0.7",
-          "buildVersion": "26",
-          "date": "2026-11-10",
-          "size": 295895,
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.7/WQFiles.ipa",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "0.6",
-          "buildVersion": "6",
-          "date": "2026-11-09",
-          "size": 274646,
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.6/WQFiles.ipa",
-          "minOSVersion": "27.0"
-        },
-        {
-          "version": "0.5",
-          "buildVersion": "5",
-          "date": "2026-11-09",
-          "size": 220846,
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.5/WQFiles.ipa",
-          "minOSVersion": "27.0"
-        },
-        {
-          "version": "0.4",
-          "buildVersion": "4",
-          "date": "2026-11-09",
-          "size": 208625,
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.4/WQFiles.ipa",
-          "minOSVersion": "27.0"
-        },
-        {
-          "version": "0.3",
-          "buildVersion": "3",
-          "date": "2026-11-09",
-          "size": 178674,
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.3/WQFiles.ipa",
-          "minOSVersion": "27.0"
-        },
-        {
-          "version": "0.2",
-          "buildVersion": "2",
-          "date": "2026-11-09",
-          "size": 173725,
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.2/WQFiles.ipa",
-          "minOSVersion": "27.0"
-        },
-        {
-          "version": "0.1",
-          "buildVersion": "1",
-          "date": "2026-11-09",
-          "size": 173183,
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.1/WQFiles.ipa",
-          "minOSVersion": "27.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [
-          "com.apple.security.application-groups"
-        ],
-        "privacy": {}
-      },
-      "version": "0.9.90",
-      "versionDate": "2026-12-22T12:24:13Z",
-      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.90/WQFiles.ipa",
-      "size": 4304521,
-      "minOSVersion": "26.0"
-    },
-    {
-      "name": "WQManager",
-      "bundleIdentifier": "mumu.pduola.WQManager",
-      "developerName": "hseons",
-      "localizedDescription": "文件与备份管理",
-      "versions": [
-        {
-          "version": "0.7.1-20261223.198",
-          "date": "2026-12-23T02:26:29Z",
-          "downloadURL": "https://github.com/uaococ/WQManager/releases/download/latest/WQManager-v0.7.1-20261223.198-unsigned.ipa",
-          "size": 917206,
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "0.6.2",
-          "date": "2026-12-01T15:15:00Z",
-          "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.6.2/WQManager-0.6.2.ipa",
-          "size": 1137838,
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "0.6.2",
-          "date": "2026-12-01",
-          "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.6.2/WQManager-0.6.2.ipa",
-          "size": 1137838,
-          "buildVersion": "8",
-          "minOSVersion": "26.0"
-        }
-      ],
-      "version": "0.7.1-20261223.198",
-      "versionDate": "2026-12-23T02:26:29Z",
-      "downloadURL": "https://github.com/uaococ/WQManager/releases/download/latest/WQManager-v0.7.1-20261223.198-unsigned.ipa",
-      "size": 917206,
-      "iconURL": "https://raw.githubusercontent.com/hseons/WQManager/main/docs/images/icon.png",
-      "minOSVersion": "26.0",
-      "appPermissions": {
-        "entitlements": [
-          "com.apple.security.application-groups"
-        ]
-      }
+     "version": "1.1",
+     "buildVersion": "16",
+     "date": "2026-11-23",
+     "downloadURL": "https://github.com/imxieyi/Kernarium/releases/download/andarium-1.1/Andarium-1.1-16.ipa",
+     "size": 1248669708,
+     "minOSVersion": "26.0"
     }
-  ]
+   ],
+   "version": "1.3",
+   "versionDate": "2026-12-15T00:13:32Z",
+   "downloadURL": "https://github.com/imxieyi/Kernarium/releases/download/andarium-1.3/Andarium-1.3-20.ipa",
+   "size": 1274099672,
+   "minOSVersion": "26.0"
+  },
+  {
+   "name": "BattLab",
+   "bundleIdentifier": "com.huami.battlab",
+   "developerName": "huami1314",
+   "localizedDescription": "电池底层数据查看",
+   "iconURL": "https://raw.githubusercontent.com/huami1314/BattLab/main/Sources/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+   "category": "utilities",
+   "versions": [
+    {
+     "version": "0.1.2",
+     "date": "2026-12-16T08:41:41Z",
+     "downloadURL": "https://github.com/huami1314/BattLab/releases/download/v0.1.2/BattLab_0.1.2.ipa",
+     "size": 269082,
+     "buildVersion": "3",
+     "minOSVersion": "16.0"
+    }
+   ],
+   "version": "0.1.2",
+   "versionDate": "2026-12-16T08:41:41Z",
+   "downloadURL": "https://github.com/huami1314/BattLab/releases/download/v0.1.2/BattLab_0.1.2.ipa",
+   "size": 269082,
+   "minOSVersion": "16.0"
+  },
+  {
+   "name": "Camlo",
+   "bundleIdentifier": "com.kianuni.Camlo",
+   "developerName": "Kianuni",
+   "localizedDescription": "动态锁屏壁纸制作",
+   "iconURL": "https://raw.githubusercontent.com/Kianuni/Camlo/main/PreviewIcon.png",
+   "tintColor": "#6B4EFF",
+   "category": "utilities",
+   "screenshots": [],
+   "versions": [
+    {
+     "version": "1.3.5",
+     "date": "2026-12-12T13:40:42Z",
+     "downloadURL": "https://github.com/Kianuni/Camlo/releases/download/v1.3.5/Camlo_v1.3.5_Bilingual.ipa",
+     "size": 9566762,
+     "minOSVersion": "26.0"
+    },
+    {
+     "version": "1.3.3",
+     "buildVersion": "26",
+     "date": "2026-11-19T00:45:24Z",
+     "downloadURL": "https://github.com/Kianuni/Camlo/releases/download/v1.3.3/Camlo_v1.3.3_Bilingual.ipa",
+     "size": 9541240,
+     "sha256": "654f86282601b28d2883149bb419ccfc46c51d408045c7d92c94ec6874cdf9b5",
+     "minOSVersion": "26.0"
+    },
+    {
+     "version": "1.3.2",
+     "buildVersion": "25",
+     "date": "2026-11-17T23:46:39Z",
+     "downloadURL": "https://github.com/Kianuni/Camlo/releases/download/v1.3.2/Camlo_v1.3.2_Bilingual.ipa",
+     "size": 9540236,
+     "sha256": "5be9239af9f228957cff3d0f6dbeacd62948e12ae68bf3c2901fb3dfc2dfe595",
+     "minOSVersion": "26.0"
+    },
+    {
+     "version": "1.3.1",
+     "buildVersion": "24",
+     "date": "2026-11-17T15:05:46Z",
+     "downloadURL": "https://github.com/Kianuni/Camlo/releases/download/v1.3.1/Camlo_v1.3.1_Bilingual.ipa",
+     "size": 9534904,
+     "sha256": "c71a392d9d13f69337e810345f3aec3af55c84ab8cbf28a6a3231ca3eb03c037",
+     "minOSVersion": "26.0"
+    },
+    {
+     "version": "1.3.0",
+     "buildVersion": "23",
+     "date": "2026-11-16T02:20:27Z",
+     "downloadURL": "https://github.com/Kianuni/Camlo/releases/download/v1.3.0/Camlo_v1.3.0_Bilingual.ipa",
+     "size": 9528701,
+     "sha256": "ec9e5855ecfdc9e846e615ce2ae33b5a10aae22af9a08cba6e40bed8d022cfbc",
+     "minOSVersion": "26.0"
+    }
+   ],
+   "appPermissions": {
+    "entitlements": [
+     "com.apple.security.application-groups"
+    ],
+    "privacy": {
+     "NSPhotoLibraryUsageDescription": "用于选择锁屏变身图片、视频或实况照片制作动态壁纸。"
+    }
+   },
+   "version": "1.3.5",
+   "buildVersion": "27",
+   "versionDate": "2026-12-12T13:40:42Z",
+   "downloadURL": "https://github.com/Kianuni/Camlo/releases/download/v1.3.5/Camlo_v1.3.5_Bilingual.ipa",
+   "size": 9566762,
+   "minOSVersion": "26.0"
+  },
+  {
+   "name": "cilicili",
+   "bundleIdentifier": "com.rayc.cilicili",
+   "developerName": "Rone89",
+   "localizedDescription": "哔哩哔哩第三方客户端",
+   "versions": [
+    {
+     "version": "2.2.4",
+     "date": "2026-12-22T12:01:28Z",
+     "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.2.4/bili-release-unsigned.ipa",
+     "size": 26321235,
+     "minOSVersion": "26.1",
+     "buildVersion": "334"
+    },
+    {
+     "version": "2.0.2",
+     "date": "2026-12-06T13:50:03Z",
+     "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.0.2/bili-release-unsigned.ipa",
+     "size": 27564242,
+     "minOSVersion": "26.1",
+     "buildVersion": "334"
+    },
+    {
+     "version": "2.0.1",
+     "date": "2026-12-03",
+     "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.0.1/bili-release-unsigned.ipa",
+     "size": 27768231,
+     "buildVersion": "334",
+     "minOSVersion": "26.1"
+    },
+    {
+     "version": "2.0.0",
+     "date": "2026-11-30T18:44:55Z",
+     "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.0.0/bili-release-unsigned.ipa",
+     "size": 27322877,
+     "minOSVersion": "26.1"
+    }
+   ],
+   "version": "2.2.4",
+   "versionDate": "2026-12-22T12:01:28Z",
+   "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.2.4/bili-release-unsigned.ipa",
+   "size": 26321235,
+   "iconURL": "https://raw.githubusercontent.com/uaococ/source/main/icons/cilicili.png",
+   "minOSVersion": "26.1"
+  },
+  {
+   "name": "Facet",
+   "bundleIdentifier": "com.mgsp.facet",
+   "developerName": "huami1314",
+   "localizedDescription": "",
+   "iconURL": "https://raw.githubusercontent.com/uaococ/Facet/main/Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+   "category": "utilities",
+   "versions": [
+    {
+     "version": "0.2.6-20261223.3",
+     "date": "2026-12-23T05:59:58Z",
+     "downloadURL": "https://github.com/uaococ/Facet/releases/download/v0.2.6-20261223.3/Facet_0.2.6-20261223.3.ipa",
+     "size": 1402181,
+     "buildVersion": "202612233",
+     "minOSVersion": "26.0"
+    }
+   ],
+   "appPermissions": {
+    "entitlements": [
+     "com.apple.security.application-groups"
+    ]
+   },
+   "version": "0.2.6-20261223.3",
+   "buildVersion": "202612233",
+   "versionDate": "2026-12-23T05:59:58Z",
+   "downloadURL": "https://github.com/uaococ/Facet/releases/download/v0.2.6-20261223.3/Facet_0.2.6-20261223.3.ipa",
+   "size": 1402181,
+   "minOSVersion": "26.0",
+   "date": "2026-12-23T05:59:58Z"
+  },
+  {
+   "name": "iPadn",
+   "bundleIdentifier": "app.local.iPadn",
+   "developerName": "mengangs",
+   "localizedDescription": "应用下载与安装",
+   "iconURL": "https://raw.githubusercontent.com/uaococ/source/main/icons/iPadn.png",
+   "tintColor": "#111111",
+   "category": "utilities",
+   "screenshots": [
+    "https://raw.githubusercontent.com/mengangs/ipadn/main/docs/images/en/01-search.jpg",
+    "https://raw.githubusercontent.com/mengangs/ipadn/main/docs/images/en/02-detail.jpg",
+    "https://raw.githubusercontent.com/mengangs/ipadn/main/docs/images/en/03-versions.jpg",
+    "https://raw.githubusercontent.com/mengangs/ipadn/main/docs/images/en/04-prices.jpg",
+    "https://raw.githubusercontent.com/mengangs/ipadn/main/docs/images/en/05-downloads.jpg",
+    "https://raw.githubusercontent.com/mengangs/ipadn/main/docs/images/en/06-purchased.jpg",
+    "https://raw.githubusercontent.com/mengangs/ipadn/main/docs/images/en/07-native-install.jpg"
+   ],
+   "versions": [
+    {
+     "version": "2.5.4-20261223.228",
+     "date": "2026-12-23T06:24:11Z",
+     "downloadURL": "https://github.com/uaococ/iPadn/releases/download/latest/iPadn-2.5.4-20261223.228-unsigned.ipa",
+     "size": 35617313,
+     "minOSVersion": "16.0"
+    }
+   ],
+   "appPermissions": {
+    "entitlements": [
+     "com.apple.security.application-groups"
+    ],
+    "privacy": {
+     "NSLocalNetworkUsageDescription": "Loads signing resources and serves installation packages over this device's loopback address, and finds this device's installation service."
+    }
+   },
+   "version": "2.5.4-20261223.228",
+   "versionDate": "2026-12-23T06:24:11Z",
+   "downloadURL": "https://github.com/uaococ/iPadn/releases/download/latest/iPadn-2.5.4-20261223.228-unsigned.ipa",
+   "size": 35617313,
+   "minOSVersion": "16.0"
+  },
+  {
+   "name": "iReloc",
+   "bundleIdentifier": "com.ireloc.ios",
+   "developerName": "copymuse",
+   "localizedDescription": "虚拟定位工具",
+   "iconURL": "https://raw.githubusercontent.com/copymuse/iReloc/main/docs/icon.png",
+   "category": "utilities",
+   "versions": [
+    {
+     "version": "1.1.0",
+     "date": "2026-12-10T12:20:10Z",
+     "downloadURL": "https://github.com/copymuse/iReloc/releases/download/1.1.0/iReloc-v1.1.0.ipa",
+     "size": 6845016,
+     "buildVersion": "10",
+     "minOSVersion": "16.0"
+    }
+   ],
+   "version": "1.1.0",
+   "versionDate": "2026-12-10T12:20:10Z",
+   "downloadURL": "https://github.com/copymuse/iReloc/releases/download/1.1.0/iReloc-v1.1.0.ipa",
+   "size": 6845016,
+   "minOSVersion": "16.0"
+  },
+  {
+   "name": "LiveContainer",
+   "bundleIdentifier": "com.kdt.livecontainer",
+   "developerName": "LiveContainer Team",
+   "localizedDescription": "容器运行其他应用",
+   "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/master/apps/LiveContainer+SideStore/icon.webp",
+   "screenshots": [
+    "https://raw.githubusercontent.com/bebound/AltGallery/master/apps/LiveContainer+SideStore/images/apps.webp",
+    "https://raw.githubusercontent.com/bebound/AltGallery/master/apps/LiveContainer+SideStore/images/sources.webp",
+    "https://raw.githubusercontent.com/bebound/AltGallery/master/apps/LiveContainer+SideStore/images/settings.webp"
+   ],
+   "tintColor": "#0784FC",
+   "category": "utilities",
+   "versions": [
+    {
+     "version": "3.8.16",
+     "date": "2026-12-18T16:08:57Z",
+     "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer.ipa",
+     "size": 3073366,
+     "minOSVersion": "15.0"
+    }
+   ],
+   "version": "3.8.16",
+   "versionDate": "2026-12-18T16:08:57Z",
+   "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer.ipa",
+   "size": 3073366,
+   "minOSVersion": "15.0",
+   "appPermissions": {
+    "entitlements": [
+     "com.apple.security.application-groups"
+    ]
+   }
+  },
+  {
+   "name": "PureLive",
+   "bundleIdentifier": "com.mystyle.purelive.liu",
+   "developerName": "liuchuancong",
+   "localizedDescription": "直播聚合观看",
+   "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PureLive/icon.webp",
+   "screenshots": [
+    "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PureLive/images/list.webp",
+    "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PureLive/images/area.webp",
+    "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PureLive/images/auth.webp"
+   ],
+   "tintColor": "#50B0F0",
+   "category": "entertainment",
+   "versions": [
+    {
+     "version": "3.1.19",
+     "date": "2026-10-10T04:32:55Z",
+     "downloadURL": "https://github.com/liuchuancong/pure_live/releases/download/v3.1.19/PureLive-3.1.19-4108-ios-arm64-trollstore.ipa",
+     "size": 66858114,
+     "minOSVersion": "15.6"
+    }
+   ],
+   "version": "3.1.19",
+   "versionDate": "2026-10-10T04:32:55Z",
+   "downloadURL": "https://github.com/liuchuancong/pure_live/releases/download/v3.1.19/PureLive-3.1.19-4108-ios-arm64-trollstore.ipa",
+   "size": 66858114,
+   "minOSVersion": "15.6"
+  },
+  {
+   "name": "SideInstaller",
+   "bundleIdentifier": "com.frizzlem.sideinstaller",
+   "developerName": "FrizzleM",
+   "localizedDescription": "本机安装SideStore",
+   "versions": [
+    {
+     "version": "2.6.0",
+     "date": "2026-12-20T18:52:22Z",
+     "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.6.0/SideInstaller.ipa",
+     "size": 13030842,
+     "minOSVersion": "17.4",
+     "buildVersion": "1"
+    },
+    {
+     "version": "2.4.1",
+     "date": "2026-12-04T08:36:13Z",
+     "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.4.1/SideInstaller.ipa",
+     "size": 11996821,
+     "minOSVersion": "17.4",
+     "buildVersion": "1"
+    },
+    {
+     "version": "2.4.0",
+     "date": "2026-11-30",
+     "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.4.0/SideInstaller.ipa",
+     "size": 11989802,
+     "buildVersion": "1",
+     "minOSVersion": "17.4"
+    }
+   ],
+   "version": "2.6.0",
+   "versionDate": "2026-12-20T18:52:22Z",
+   "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.6.0/SideInstaller.ipa",
+   "size": 13030842,
+   "iconURL": "https://raw.githubusercontent.com/FrizzleM/SideInstaller/main/app-icon.png",
+   "minOSVersion": "17.4"
+  },
+  {
+   "name": "SideKite",
+   "bundleIdentifier": "com.zhosix.sidekite",
+   "developerName": "zhosix",
+   "localizedDescription": "iOS签名工具",
+   "versions": [
+    {
+     "version": "2.3.0",
+     "date": "2026-12-23T00:54:06Z",
+     "downloadURL": "https://github.com/zhosix/sidekite/releases/download/v2.3.0/SideKite_2.3.0.ipa",
+     "size": 64168709,
+     "minOSVersion": "17.0",
+     "buildVersion": "20261219"
+    },
+    {
+     "version": "2.2.2",
+     "date": "2026-11-21",
+     "downloadURL": "https://github.com/zhosix/sidekite/releases/download/v2.2.2/SideKite_2.2.2.ipa",
+     "size": 41101914,
+     "buildVersion": "20261121",
+     "minOSVersion": "17.0"
+    }
+   ],
+   "version": "2.3.0",
+   "versionDate": "2026-12-23T00:54:06Z",
+   "downloadURL": "https://github.com/zhosix/sidekite/releases/download/v2.3.0/SideKite_2.3.0.ipa",
+   "size": 64168709,
+   "iconURL": "https://sidekite.zhosix.com/apple-touch-icon.png",
+   "minOSVersion": "17.0"
+  },
+  {
+   "name": "SideStore",
+   "bundleIdentifier": "com.SideStore",
+   "developerName": "SideStore",
+   "localizedDescription": "侧载安装工具",
+   "iconURL": "https://raw.githubusercontent.com/uaococ/source/main/icons/SideStore.png",
+   "tintColor": "A405FA",
+   "versions": [
+    {
+     "version": "0.7.0-20261218.6+da3afa4",
+     "date": "2026-12-18T06:54:05Z",
+     "size": 18572280,
+     "downloadURL": "https://github.com/uaococ/SideStore/releases/download/latest/SideStore.ipa",
+     "minOSVersion": "15.0"
+    }
+   ],
+   "version": "0.7.0-20261218.6+da3afa4",
+   "versionDate": "2026-12-18T06:54:05Z",
+   "size": 18572280,
+   "downloadURL": "https://github.com/uaococ/SideStore/releases/download/latest/SideStore.ipa",
+   "appPermissions": {
+    "entitlements": [
+     "com.apple.security.application-groups"
+    ]
+   }
+  },
+  {
+   "name": "Simple Live",
+   "bundleIdentifier": "com.xycz.simple-live",
+   "developerName": "June6699",
+   "localizedDescription": "简洁直播聚合",
+   "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/SimpleLive/icon.webp",
+   "screenshots": [
+    "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/SimpleLive/images/home.webp",
+    "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/SimpleLive/images/category.webp",
+    "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/SimpleLive/images/settings.webp"
+   ],
+   "tintColor": "#24A7EB",
+   "category": "entertainment",
+   "versions": [
+    {
+     "version": "1.13.5",
+     "date": "2026-12-21T07:04:05Z",
+     "downloadURL": "https://github.com/June6699/dart_simple_live/releases/download/v1.13.5/SimpleLive-iOS-v1.13.5-unsigned.ipa",
+     "size": 35420463,
+     "minOSVersion": "13.0"
+    }
+   ],
+   "version": "1.13.5",
+   "versionDate": "2026-12-21T07:04:05Z",
+   "downloadURL": "https://github.com/June6699/dart_simple_live/releases/download/v1.13.5/SimpleLive-iOS-v1.13.5-unsigned.ipa",
+   "size": 35420463,
+   "minOSVersion": "13.0"
+  },
+  {
+   "name": "StikDebug",
+   "bundleIdentifier": "com.stik.stikdebug",
+   "developerName": "StikDebug",
+   "localizedDescription": "本机调试与JIT启用",
+   "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/StikDebug/icon.webp",
+   "screenshots": [
+    "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/StikDebug/images/home.webp",
+    "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/StikDebug/images/scripts.webp",
+    "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/StikDebug/images/settings.webp"
+   ],
+   "tintColor": "#3B86F7",
+   "category": "developer",
+   "versions": [
+    {
+     "version": "3.4.0",
+     "date": "2026-12-16T06:07:23Z",
+     "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.4.0/StikDebug-3.4.0.ipa",
+     "size": 17399661,
+     "minOSVersion": "17.4"
+    }
+   ],
+   "version": "3.4.0",
+   "versionDate": "2026-12-16T06:07:23Z",
+   "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.4.0/StikDebug-3.4.0.ipa",
+   "size": 17399661,
+   "minOSVersion": "17.4"
+  },
+  {
+   "name": "WQ Files",
+   "bundleIdentifier": "cz.kolbi.wqfiles",
+   "developerName": "kolbicz",
+   "localizedDescription": "文件浏览与缓存清理",
+   "iconURL": "https://raw.githubusercontent.com/kolbicz/WQFiles/main/icons/AppIcon1024.png",
+   "tintColor": "#1E8FC7",
+   "category": "utilities",
+   "versions": [
+    {
+     "version": "0.9.90",
+     "date": "2026-12-22T12:24:13Z",
+     "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.90/WQFiles.ipa",
+     "size": 4304521,
+     "minOSVersion": "26.0"
+    },
+    {
+     "version": "0.9.40",
+     "date": "2026-12-04T19:39:34Z",
+     "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.40/WQFiles.ipa",
+     "size": 2411848,
+     "minOSVersion": "26.0"
+    },
+    {
+     "version": "0.9.32",
+     "date": "2026-11-30T11:23:15Z",
+     "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.32/WQFiles.ipa",
+     "size": 2368670,
+     "minOSVersion": "26.0"
+    },
+    {
+     "version": "0.9.32",
+     "buildVersion": "117",
+     "date": "2026-11-30",
+     "size": 2368670,
+     "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.32/WQFiles.ipa",
+     "minOSVersion": "26.0"
+    },
+    {
+     "version": "0.9.31",
+     "buildVersion": "116",
+     "date": "2026-11-28",
+     "size": 2291693,
+     "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.31/WQFiles.ipa",
+     "minOSVersion": "26.0"
+    },
+    {
+     "version": "0.9.30",
+     "buildVersion": "115",
+     "date": "2026-11-26",
+     "size": 2268148,
+     "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.30/WQFiles.ipa",
+     "minOSVersion": "26.0"
+    },
+    {
+     "version": "0.9.20",
+     "buildVersion": "114",
+     "date": "2026-11-21",
+     "size": 2199929,
+     "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.20/WQFiles.ipa",
+     "minOSVersion": "26.0"
+    },
+    {
+     "version": "0.9.19",
+     "buildVersion": "113",
+     "date": "2026-11-20",
+     "size": 2182170,
+     "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.19/WQFiles.ipa",
+     "minOSVersion": "26.0"
+    },
+    {
+     "version": "0.9.18",
+     "buildVersion": "106",
+     "date": "2026-11-17",
+     "size": 2171189,
+     "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.18/WQFiles.ipa",
+     "minOSVersion": "26.0"
+    },
+    {
+     "version": "0.9.17",
+     "buildVersion": "105",
+     "date": "2026-11-17",
+     "size": 2089006,
+     "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.17/WQFiles.ipa",
+     "minOSVersion": "26.0"
+    },
+    {
+     "version": "0.9.16",
+     "buildVersion": "101",
+     "date": "2026-11-16",
+     "size": 2078252,
+     "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.16/WQFiles.ipa",
+     "minOSVersion": "26.0"
+    },
+    {
+     "version": "0.9.15",
+     "buildVersion": "100",
+     "date": "2026-11-16",
+     "size": 2076710,
+     "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.15/WQFiles.ipa",
+     "minOSVersion": "26.0"
+    },
+    {
+     "version": "0.9.14",
+     "buildVersion": "99",
+     "date": "2026-11-16",
+     "size": 2071017,
+     "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.14/WQFiles.ipa",
+     "minOSVersion": "26.0"
+    },
+    {
+     "version": "0.9.13",
+     "buildVersion": "96",
+     "date": "2026-11-16",
+     "size": 2053060,
+     "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.13/WQFiles.ipa",
+     "minOSVersion": "26.0"
+    },
+    {
+     "version": "0.9.12",
+     "buildVersion": "94",
+     "date": "2026-11-16",
+     "size": 2053202,
+     "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.12/WQFiles.ipa",
+     "minOSVersion": "26.0"
+    },
+    {
+     "version": "0.9.11",
+     "buildVersion": "92",
+     "date": "2026-11-15",
+     "size": 1969224,
+     "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.11/WQFiles.ipa",
+     "minOSVersion": "26.0"
+    },
+    {
+     "version": "0.9.10",
+     "buildVersion": "90",
+     "date": "2026-11-15",
+     "size": 1918805,
+     "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.10/WQFiles.ipa",
+     "minOSVersion": "26.0"
+    },
+    {
+     "version": "0.9.9",
+     "buildVersion": "89",
+     "date": "2026-11-15",
+     "size": 1918433,
+     "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.9/WQFiles.ipa",
+     "minOSVersion": "26.0"
+    },
+    {
+     "version": "0.9.8",
+     "buildVersion": "88",
+     "date": "2026-11-14",
+     "size": 817121,
+     "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.8/WQFiles.ipa",
+     "minOSVersion": "26.0"
+    },
+    {
+     "version": "0.9.7",
+     "buildVersion": "87",
+     "date": "2026-11-14",
+     "size": 814659,
+     "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.7/WQFiles.ipa",
+     "minOSVersion": "26.0"
+    },
+    {
+     "version": "0.9.6",
+     "buildVersion": "81",
+     "date": "2026-11-13",
+     "size": 780279,
+     "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.6/WQFiles.ipa",
+     "minOSVersion": "26.0"
+    },
+    {
+     "version": "0.9.5",
+     "buildVersion": "73",
+     "date": "2026-11-12",
+     "size": 715465,
+     "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.5/WQFiles.ipa",
+     "minOSVersion": "26.0"
+    },
+    {
+     "version": "0.9.4",
+     "buildVersion": "69",
+     "date": "2026-11-12",
+     "size": 647595,
+     "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.4/WQFiles.ipa",
+     "minOSVersion": "26.0"
+    },
+    {
+     "version": "0.9.3",
+     "buildVersion": "59",
+     "date": "2026-11-11",
+     "size": 559984,
+     "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.3/WQFiles.ipa",
+     "minOSVersion": "26.0"
+    },
+    {
+     "version": "0.9.2",
+     "buildVersion": "52",
+     "date": "2026-11-11",
+     "size": 535984,
+     "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.2/WQFiles.ipa",
+     "minOSVersion": "26.0"
+    },
+    {
+     "version": "0.9.1",
+     "buildVersion": "50",
+     "date": "2026-11-11",
+     "size": 493734,
+     "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.1/WQFiles.ipa",
+     "minOSVersion": "26.0"
+    },
+    {
+     "version": "0.9",
+     "buildVersion": "38",
+     "date": "2026-11-11",
+     "size": 359440,
+     "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9/WQFiles.ipa",
+     "minOSVersion": "26.0"
+    },
+    {
+     "version": "0.8",
+     "buildVersion": "34",
+     "date": "2026-11-10",
+     "size": 320067,
+     "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.8/WQFiles.ipa",
+     "minOSVersion": "26.0"
+    },
+    {
+     "version": "0.7",
+     "buildVersion": "26",
+     "date": "2026-11-10",
+     "size": 295895,
+     "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.7/WQFiles.ipa",
+     "minOSVersion": "26.0"
+    },
+    {
+     "version": "0.6",
+     "buildVersion": "6",
+     "date": "2026-11-09",
+     "size": 274646,
+     "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.6/WQFiles.ipa",
+     "minOSVersion": "27.0"
+    },
+    {
+     "version": "0.5",
+     "buildVersion": "5",
+     "date": "2026-11-09",
+     "size": 220846,
+     "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.5/WQFiles.ipa",
+     "minOSVersion": "27.0"
+    },
+    {
+     "version": "0.4",
+     "buildVersion": "4",
+     "date": "2026-11-09",
+     "size": 208625,
+     "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.4/WQFiles.ipa",
+     "minOSVersion": "27.0"
+    },
+    {
+     "version": "0.3",
+     "buildVersion": "3",
+     "date": "2026-11-09",
+     "size": 178674,
+     "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.3/WQFiles.ipa",
+     "minOSVersion": "27.0"
+    },
+    {
+     "version": "0.2",
+     "buildVersion": "2",
+     "date": "2026-11-09",
+     "size": 173725,
+     "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.2/WQFiles.ipa",
+     "minOSVersion": "27.0"
+    },
+    {
+     "version": "0.1",
+     "buildVersion": "1",
+     "date": "2026-11-09",
+     "size": 173183,
+     "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.1/WQFiles.ipa",
+     "minOSVersion": "27.0"
+    }
+   ],
+   "appPermissions": {
+    "entitlements": [
+     "com.apple.security.application-groups"
+    ],
+    "privacy": {}
+   },
+   "version": "0.9.90",
+   "versionDate": "2026-12-22T12:24:13Z",
+   "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.90/WQFiles.ipa",
+   "size": 4304521,
+   "minOSVersion": "26.0"
+  },
+  {
+   "name": "WQManager",
+   "bundleIdentifier": "mumu.pduola.WQManager",
+   "developerName": "hseons",
+   "localizedDescription": "文件与备份管理",
+   "versions": [
+    {
+     "version": "0.7.1-20261223.198",
+     "date": "2026-12-23T02:26:29Z",
+     "downloadURL": "https://github.com/uaococ/WQManager/releases/download/latest/WQManager-v0.7.1-20261223.198-unsigned.ipa",
+     "size": 917206,
+     "minOSVersion": "26.0"
+    },
+    {
+     "version": "0.6.2",
+     "date": "2026-12-01T15:15:00Z",
+     "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.6.2/WQManager-0.6.2.ipa",
+     "size": 1137838,
+     "minOSVersion": "26.0"
+    },
+    {
+     "version": "0.6.2",
+     "date": "2026-12-01",
+     "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.6.2/WQManager-0.6.2.ipa",
+     "size": 1137838,
+     "buildVersion": "8",
+     "minOSVersion": "26.0"
+    }
+   ],
+   "version": "0.7.1-20261223.198",
+   "versionDate": "2026-12-23T02:26:29Z",
+   "downloadURL": "https://github.com/uaococ/WQManager/releases/download/latest/WQManager-v0.7.1-20261223.198-unsigned.ipa",
+   "size": 917206,
+   "iconURL": "https://raw.githubusercontent.com/hseons/WQManager/main/docs/images/icon.png",
+   "minOSVersion": "26.0",
+   "appPermissions": {
+    "entitlements": [
+     "com.apple.security.application-groups"
+    ]
+   }
+  }
+ ]
 }
