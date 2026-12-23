@@ -133,10 +133,10 @@
       "localizedDescription": "哔哩哔哩第三方客户端",
       "versions": [
         {
-          "version": "2.2.3",
-          "date": "2026-12-18T13:23:52Z",
-          "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.2.3/bili-release-unsigned.ipa",
-          "size": 25320689,
+          "version": "2.2.4",
+          "date": "2026-12-22T12:01:28Z",
+          "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.2.4/bili-release-unsigned.ipa",
+          "size": 26321235,
           "minOSVersion": "26.1",
           "buildVersion": "334"
         },
@@ -164,10 +164,10 @@
           "minOSVersion": "26.1"
         }
       ],
-      "version": "2.2.3",
-      "versionDate": "2026-12-18T13:23:52Z",
-      "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.2.3/bili-release-unsigned.ipa",
-      "size": 25320689,
+      "version": "2.2.4",
+      "versionDate": "2026-12-22T12:01:28Z",
+      "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.2.4/bili-release-unsigned.ipa",
+      "size": 26321235,
       "iconURL": "https://raw.githubusercontent.com/uaococ/source/main/icons/cilicili.png",
       "minOSVersion": "26.1"
     },
@@ -175,7 +175,7 @@
       "name": "Facet",
       "bundleIdentifier": "com.mgsp.facet",
       "developerName": "huami1314",
-      "localizedDescription": "钱包卡面与系统美化",
+      "localizedDescription": "",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Facet/main/Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
       "category": "utilities",
       "versions": [
@@ -369,10 +369,10 @@
       "localizedDescription": "iOS签名工具",
       "versions": [
         {
-          "version": "2.2.8",
-          "date": "2026-12-18T22:51:27Z",
-          "downloadURL": "https://github.com/zhosix/sidekite/releases/download/v2.2.8/SideKite_2.2.8.ipa",
-          "size": 61747465,
+          "version": "2.3.0",
+          "date": "2026-12-23T00:54:06Z",
+          "downloadURL": "https://github.com/zhosix/sidekite/releases/download/v2.3.0/SideKite_2.3.0.ipa",
+          "size": 64168709,
           "minOSVersion": "17.0",
           "buildVersion": "20261219"
         },
@@ -385,10 +385,10 @@
           "minOSVersion": "17.0"
         }
       ],
-      "version": "2.2.8",
-      "versionDate": "2026-12-18T22:51:27Z",
-      "downloadURL": "https://github.com/zhosix/sidekite/releases/download/v2.2.8/SideKite_2.2.8.ipa",
-      "size": 61747465,
+      "version": "2.3.0",
+      "versionDate": "2026-12-23T00:54:06Z",
+      "downloadURL": "https://github.com/zhosix/sidekite/releases/download/v2.3.0/SideKite_2.3.0.ipa",
+      "size": 64168709,
       "iconURL": "https://sidekite.zhosix.com/apple-touch-icon.png",
       "minOSVersion": "17.0"
     },
@@ -484,10 +484,10 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "0.9.80",
-          "date": "2026-12-20T15:32:46Z",
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.80/WQFiles.ipa",
-          "size": 4250537,
+          "version": "0.9.90",
+          "date": "2026-12-22T12:24:13Z",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.90/WQFiles.ipa",
+          "size": 4304521,
           "minOSVersion": "26.0"
         },
         {
@@ -767,10 +767,10 @@
         ],
         "privacy": {}
       },
-      "version": "0.9.80",
-      "versionDate": "2026-12-20T15:32:46Z",
-      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.80/WQFiles.ipa",
-      "size": 4250537,
+      "version": "0.9.90",
+      "versionDate": "2026-12-22T12:24:13Z",
+      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.90/WQFiles.ipa",
+      "size": 4304521,
       "minOSVersion": "26.0"
     },
     {
@@ -781,7 +781,7 @@
       "versions": [
         {
           "version": "0.7.1-20261223.196",
-          "date": "2026-12-23T05:55:13+08:00",
+          "date": "2026-12-22T21:54:03Z",
           "downloadURL": "https://github.com/uaococ/WQManager/releases/download/latest/WQManager-v0.7.1-20261223.196-unsigned.ipa",
           "size": 917221,
           "minOSVersion": "26.0"
@@ -803,7 +803,7 @@
         }
       ],
       "version": "0.7.1-20261223.196",
-      "versionDate": "2026-12-22T21:55:13Z",
+      "versionDate": "2026-12-22T21:54:03Z",
       "downloadURL": "https://github.com/uaococ/WQManager/releases/download/latest/WQManager-v0.7.1-20261223.196-unsigned.ipa",
       "size": 917221,
       "iconURL": "https://raw.githubusercontent.com/hseons/WQManager/main/docs/images/icon.png",
