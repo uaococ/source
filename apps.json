@@ -180,11 +180,11 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "0.2.6-20261223.2",
-          "date": "2026-12-23T04:03:11Z",
-          "downloadURL": "https://github.com/uaococ/Facet/releases/download/v0.2.6-20261223.2/Facet_0.2.6-20261223.2.ipa",
-          "size": 1396481,
-          "buildVersion": "202612232",
+          "version": "0.2.6-20261223.3",
+          "date": "2026-12-23T05:59:58Z",
+          "downloadURL": "https://github.com/uaococ/Facet/releases/download/v0.2.6-20261223.3/Facet_0.2.6-20261223.3.ipa",
+          "size": 1402181,
+          "buildVersion": "202612233",
           "minOSVersion": "26.0"
         }
       ],
@@ -193,12 +193,13 @@
           "com.apple.security.application-groups"
         ]
       },
-      "version": "0.2.6-20261223.2",
-      "buildVersion": "202612232",
-      "versionDate": "2026-12-23T04:03:11Z",
-      "downloadURL": "https://github.com/uaococ/Facet/releases/download/v0.2.6-20261223.2/Facet_0.2.6-20261223.2.ipa",
-      "size": 1396481,
-      "minOSVersion": "26.0"
+      "version": "0.2.6-20261223.3",
+      "buildVersion": "202612233",
+      "versionDate": "2026-12-23T05:59:58Z",
+      "downloadURL": "https://github.com/uaococ/Facet/releases/download/v0.2.6-20261223.3/Facet_0.2.6-20261223.3.ipa",
+      "size": 1402181,
+      "minOSVersion": "26.0",
+      "date": "2026-12-23T05:59:58Z"
     },
     {
       "name": "iPadn",
