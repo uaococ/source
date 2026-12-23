@@ -180,11 +180,11 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "0.2.6-20261222.1",
-          "date": "2026-12-22T19:03:58Z",
-          "downloadURL": "https://github.com/uaococ/Facet/releases/download/v0.2.6-20261222.1/Facet_0.2.6-20261222.1.ipa",
-          "size": 1422141,
-          "buildVersion": "202612221",
+          "version": "0.2.6-20261223.2",
+          "date": "2026-12-23T04:03:11Z",
+          "downloadURL": "https://github.com/uaococ/Facet/releases/download/v0.2.6-20261223.2/Facet_0.2.6-20261223.2.ipa",
+          "size": 1396481,
+          "buildVersion": "202612232",
           "minOSVersion": "26.0"
         }
       ],
@@ -193,11 +193,11 @@
           "com.apple.security.application-groups"
         ]
       },
-      "version": "0.2.6-20261222.1",
-      "buildVersion": "202612221",
-      "versionDate": "2026-12-22T19:03:58Z",
-      "downloadURL": "https://github.com/uaococ/Facet/releases/download/v0.2.6-20261222.1/Facet_0.2.6-20261222.1.ipa",
-      "size": 1422141,
+      "version": "0.2.6-20261223.2",
+      "buildVersion": "202612232",
+      "versionDate": "2026-12-23T04:03:11Z",
+      "downloadURL": "https://github.com/uaococ/Facet/releases/download/v0.2.6-20261223.2/Facet_0.2.6-20261223.2.ipa",
+      "size": 1396481,
       "minOSVersion": "26.0"
     },
     {
