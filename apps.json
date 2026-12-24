@@ -371,10 +371,10 @@
       "localizedDescription": "iOS签名工具",
       "versions": [
         {
-          "version": "2.3.0",
-          "date": "2026-12-23T00:54:06Z",
-          "downloadURL": "https://github.com/zhosix/sidekite/releases/download/v2.3.0/SideKite_2.3.0.ipa",
-          "size": 64168709,
+          "version": "2.3.1",
+          "date": "2026-12-23T09:08:20Z",
+          "downloadURL": "https://github.com/zhosix/sidekite/releases/download/v2.3.1/SideKite_2.3.1.ipa",
+          "size": 64217163,
           "minOSVersion": "17.0",
           "buildVersion": "20261219"
         },
@@ -387,10 +387,10 @@
           "minOSVersion": "17.0"
         }
       ],
-      "version": "2.3.0",
-      "versionDate": "2026-12-23T00:54:06Z",
-      "downloadURL": "https://github.com/zhosix/sidekite/releases/download/v2.3.0/SideKite_2.3.0.ipa",
-      "size": 64168709,
+      "version": "2.3.1",
+      "versionDate": "2026-12-23T09:08:20Z",
+      "downloadURL": "https://github.com/zhosix/sidekite/releases/download/v2.3.1/SideKite_2.3.1.ipa",
+      "size": 64217163,
       "iconURL": "https://sidekite.zhosix.com/apple-touch-icon.png",
       "minOSVersion": "17.0"
     },
@@ -486,10 +486,10 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "0.9.90",
-          "date": "2026-12-22T12:24:13Z",
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.90/WQFiles.ipa",
-          "size": 4304521,
+          "version": "0.9.91",
+          "date": "2026-12-23T14:59:39Z",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.91/WQFiles.ipa",
+          "size": 4370774,
           "minOSVersion": "26.0"
         },
         {
@@ -769,10 +769,10 @@
         ],
         "privacy": {}
       },
-      "version": "0.9.90",
-      "versionDate": "2026-12-22T12:24:13Z",
-      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.90/WQFiles.ipa",
-      "size": 4304521,
+      "version": "0.9.91",
+      "versionDate": "2026-12-23T14:59:39Z",
+      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.91/WQFiles.ipa",
+      "size": 4370774,
       "minOSVersion": "26.0"
     },
     {
