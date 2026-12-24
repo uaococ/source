@@ -10,6 +10,11 @@
       "developerName": "imxieyi",
       "localizedDescription": "在iPhone上运行安卓",
       "iconURL": "https://raw.githubusercontent.com/imxieyi/Kernarium/main/sideload/andarium.png",
+      "screenshotURLs": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/master/apps/Andarium/images/1.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/master/apps/Andarium/images/2.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/master/apps/Andarium/images/3.webp"
+      ],
       "versions": [
         {
           "version": "1.3",
@@ -169,6 +174,13 @@
       "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.2.4/bili-release-unsigned.ipa",
       "size": 26321235,
       "iconURL": "https://raw.githubusercontent.com/uaococ/source/main/icons/cilicili.png",
+      "screenshotURLs": [
+        "https://raw.githubusercontent.com/Rone89/cilicili/main/assets/screenshots/home.png",
+        "https://raw.githubusercontent.com/Rone89/cilicili/main/assets/screenshots/dynamic.png",
+        "https://raw.githubusercontent.com/Rone89/cilicili/main/assets/screenshots/search.png",
+        "https://raw.githubusercontent.com/Rone89/cilicili/main/assets/screenshots/mine.png",
+        "https://raw.githubusercontent.com/Rone89/cilicili/main/assets/screenshots/home-duo-cover.png"
+      ],
       "minOSVersion": "26.1"
     },
     {
@@ -177,6 +189,12 @@
       "developerName": "huami1314",
       "localizedDescription": "",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Facet/main/Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "screenshotURLs": [
+        "https://raw.githubusercontent.com/huami1314/Facet/main/docs/facet-tools.png",
+        "https://raw.githubusercontent.com/huami1314/Facet/main/docs/app-card-list.png",
+        "https://raw.githubusercontent.com/huami1314/Facet/main/docs/statusbar-page.png",
+        "https://raw.githubusercontent.com/huami1314/Facet/main/docs/facet-about.png"
+      ],
       "category": "utilities",
       "versions": [
         {
@@ -248,6 +266,9 @@
       "developerName": "copymuse",
       "localizedDescription": "虚拟定位工具",
       "iconURL": "https://raw.githubusercontent.com/copymuse/iReloc/main/docs/icon.png",
+      "screenshotURLs": [
+        "https://raw.githubusercontent.com/copymuse/iReloc/main/docs/home.jpg"
+      ],
       "category": "utilities",
       "versions": [
         {
@@ -392,6 +413,9 @@
       "downloadURL": "https://github.com/zhosix/sidekite/releases/download/v2.3.1/SideKite_2.3.1.ipa",
       "size": 64217163,
       "iconURL": "https://sidekite.zhosix.com/apple-touch-icon.png",
+      "screenshotURLs": [
+        "https://sidekite.zhosix.com/_astro/apps.CuMI_l9R_1PK8AX.webp"
+      ],
       "minOSVersion": "17.0"
     },
     {
@@ -400,6 +424,10 @@
       "developerName": "SideStore",
       "localizedDescription": "侧载安装工具",
       "iconURL": "https://raw.githubusercontent.com/uaococ/source/main/icons/SideStore.png",
+      "screenshotURLs": [
+        "https://apps.sidestore.io/apps/sidestore/v0.1.1/apps-dark.png",
+        "https://apps.sidestore.io/apps/sidestore/v0.1.1/apps-light.png"
+      ],
       "tintColor": "A405FA",
       "versions": [
         {
@@ -482,6 +510,10 @@
       "developerName": "kolbicz",
       "localizedDescription": "文件浏览与缓存清理",
       "iconURL": "https://raw.githubusercontent.com/kolbicz/WQFiles/main/icons/AppIcon1024.png",
+      "screenshotURLs": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WQFiles/images/home.webp",
+        "https://raw.githubusercontent.com/kolbicz/WQFiles/main/screenshots/ipad-home.webp"
+      ],
       "tintColor": "#1E8FC7",
       "category": "utilities",
       "versions": [
@@ -809,6 +841,12 @@
       "downloadURL": "https://github.com/uaococ/WQManager/releases/download/latest/WQManager-v0.7.1-20261223.198-unsigned.ipa",
       "size": 917206,
       "iconURL": "https://raw.githubusercontent.com/hseons/WQManager/main/docs/images/icon.png",
+      "screenshotURLs": [
+        "https://raw.githubusercontent.com/hseons/WQManager/main/docs/images/screenshots/zh-Hans/home-light.png",
+        "https://raw.githubusercontent.com/hseons/WQManager/main/docs/images/screenshots/zh-Hans/tools-light.png",
+        "https://raw.githubusercontent.com/hseons/WQManager/main/docs/images/screenshots/zh-Hans/space-changes-light.png",
+        "https://raw.githubusercontent.com/hseons/WQManager/main/docs/images/screenshots/zh-Hans/large-files-light.png"
+      ],
       "minOSVersion": "26.0",
       "appPermissions": {
         "entitlements": [
