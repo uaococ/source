@@ -168,8 +168,10 @@ def pick_asset(assets, current_file):
     return None, "multiple IPAs, no clear match"
 
 
+# Dotted version, optionally four-part (2.5.6.287: base + build number,
+# iPadn from 2026-12-25), optionally the old -YYYYMMDD.build suffix.
 MOVING_VERSION_RE = (
-    r"(\d+\.\d+(?:\.\d+)?(?:-\d{8}\.\d+(?:\+[0-9a-f]+)?)?)")
+    r"(\d+\.\d+(?:\.\d+){0,2}(?:-\d{8}\.\d+(?:\+[0-9a-f]+)?)?)")
 
 
 def version_from(tag, asset_name, current_version, release_name=""):
@@ -208,11 +210,21 @@ def numeric_version(v):
 
 
 def full_version_key(v):
-    """Comparable key including -YYYYMMDD.build suffix, so a same-base
-    older build (e.g. 2.5.6-20261224.237) never overwrites a newer one
-    (2.5.6-20261225.284)."""
-    nums = [int(n) for n in re.findall(r"\d+", v or "")]
-    return tuple(nums) if nums else None
+    """Comparable key across version formats, so a same-base older
+    build never overwrites a newer one. The old -YYYYMMDD.build
+    suffix (2.5.6-20261225.284) and the short base.build form
+    (2.5.6.287) both key as (2, 5, 6, build): the date segment is
+    dropped, otherwise its eight digits would outrank every short
+    build number and freeze the entry on the old format."""
+    m = re.match(r"^(\d+(?:\.\d+)*?)(?:-(\d{8})\.(\d+))?(?:\+[0-9A-Za-z.-]+)?$",
+                 (v or "").strip())
+    if not m:
+        nums = [int(n) for n in re.findall(r"\d+", v or "")]
+        return tuple(nums) if nums else None
+    nums = [int(n) for n in m.group(1).split(".")]
+    if m.group(3) is not None:
+        nums.append(int(m.group(3)))
+    return tuple(nums)
 
 
 def main():
@@ -315,3 +327,4 @@ def main():
 
 if __name__ == "__main__":
     sys.exit(main())
+
