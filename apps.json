@@ -239,10 +239,10 @@
       ],
       "versions": [
         {
-          "version": "2.5.6-20261224.237",
-          "date": "2026-12-24T14:09:30Z",
-          "downloadURL": "https://github.com/uaococ/iPadn/releases/download/latest/iPadn-2.5.6-20261224.237-unsigned.ipa",
-          "size": 35739313,
+          "version": "2.5.6-20261225.284",
+          "date": "2026-12-25T02:45:16Z",
+          "downloadURL": "https://github.com/uaococ/iPadn/releases/download/latest/iPadn-2.5.6-20261225.284-unsigned.ipa",
+          "size": 35780383,
           "minOSVersion": "16.0"
         }
       ],
@@ -255,7 +255,7 @@
         }
       },
       "version": "2.5.6-20261225.284",
-      "versionDate": "2026-12-25T02:00:00Z",
+      "versionDate": "2026-12-25T02:45:16Z",
       "downloadURL": "https://github.com/uaococ/iPadn/releases/download/latest/iPadn-2.5.6-20261225.284-unsigned.ipa",
       "size": 35780383,
       "minOSVersion": "16.0"

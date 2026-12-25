@@ -207,6 +207,14 @@ def numeric_version(v):
     return tuple(int(x) for x in m.group(1).split(".")) if m else None
 
 
+def full_version_key(v):
+    """Comparable key including -YYYYMMDD.build suffix, so a same-base
+    older build (e.g. 2.5.6-20261224.237) never overwrites a newer one
+    (2.5.6-20261225.284)."""
+    nums = [int(n) for n in re.findall(r"\d+", v or "")]
+    return tuple(nums) if nums else None
+
+
 def main():
     path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "apps.json")
     with open(path, encoding="utf-8") as f:
@@ -249,14 +257,17 @@ def main():
                                app["version"], release.get("name") or "")
         if asset["browser_download_url"] == app["downloadURL"]:
             version = app["version"]  # same file: keep the curated version string
-        new_num, cur_num = numeric_version(version), numeric_version(app["version"])
-        if new_num and cur_num and new_num < cur_num:
-            skipped.append((name, f"latest tag version {version} is older than {app['version']}"))
+        cur = app["versions"][0]
+        known = max((full_version_key(app["version"]),
+                     full_version_key(cur["version"])),
+                    key=lambda k: k or ())
+        new_key = full_version_key(version)
+        if new_key and known and new_key < known:
+            skipped.append((name, f"latest asset version {version} is older than current entry"))
             continue
         date = release.get("published_at") or app["versionDate"]
         url = asset["browser_download_url"]
         size = asset["size"]
-        cur = app["versions"][0]
         if (version == app["version"] and url == app["downloadURL"]
                 and size == app["size"]
                 and version == cur["version"] and url == cur["downloadURL"]
