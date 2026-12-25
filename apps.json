@@ -819,21 +819,6 @@
           "downloadURL": "https://github.com/uaococ/WQManager/releases/download/latest/WQManager-v0.7.3.1-unsigned.ipa",
           "size": 934074,
           "minOSVersion": "26.0"
-        },
-        {
-          "version": "0.6.2",
-          "date": "2026-12-01T15:15:00Z",
-          "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.6.2/WQManager-0.6.2.ipa",
-          "size": 1137838,
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "0.6.2",
-          "date": "2026-12-01",
-          "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.6.2/WQManager-0.6.2.ipa",
-          "size": 1137838,
-          "buildVersion": "8",
-          "minOSVersion": "26.0"
         }
       ],
       "version": "0.7.3.1",
