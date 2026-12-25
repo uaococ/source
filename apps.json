@@ -254,10 +254,10 @@
           "NSLocalNetworkUsageDescription": "Loads signing resources and serves installation packages over this device's loopback address, and finds this device's installation service."
         }
       },
-      "version": "2.5.6-20261224.237",
-      "versionDate": "2026-12-24T14:09:30Z",
-      "downloadURL": "https://github.com/uaococ/iPadn/releases/download/latest/iPadn-2.5.6-20261224.237-unsigned.ipa",
-      "size": 35739313,
+      "version": "2.5.6-20261225.284",
+      "versionDate": "2026-12-25T02:00:00Z",
+      "downloadURL": "https://github.com/uaococ/iPadn/releases/download/latest/iPadn-2.5.6-20261225.284-unsigned.ipa",
+      "size": 35780383,
       "minOSVersion": "16.0"
     },
     {
