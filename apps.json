@@ -518,10 +518,10 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "0.9.91",
-          "date": "2026-12-23T14:59:39Z",
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.91/WQFiles.ipa",
-          "size": 4370774,
+          "version": "0.9.92",
+          "date": "2026-12-24T13:22:11Z",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.92/WQFiles.ipa",
+          "size": 4390961,
           "minOSVersion": "26.0"
         },
         {
@@ -801,10 +801,10 @@
         ],
         "privacy": {}
       },
-      "version": "0.9.91",
-      "versionDate": "2026-12-23T14:59:39Z",
-      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.91/WQFiles.ipa",
-      "size": 4370774,
+      "version": "0.9.92",
+      "versionDate": "2026-12-24T13:22:11Z",
+      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.92/WQFiles.ipa",
+      "size": 4390961,
       "minOSVersion": "26.0"
     },
     {
