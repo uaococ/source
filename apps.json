@@ -239,10 +239,10 @@
       ],
       "versions": [
         {
-          "version": "2.5.6.345",
-          "date": "2026-12-26T05:40:45Z",
-          "downloadURL": "https://github.com/uaococ/iPadn/releases/download/latest/iPadn-2.5.6.345-unsigned.ipa",
-          "size": 35268429,
+          "version": "2.5.6.354",
+          "date": "2026-12-26T08:19:03Z",
+          "downloadURL": "https://github.com/uaococ/iPadn/releases/download/latest/iPadn-2.5.6.354-unsigned.ipa",
+          "size": 35220219,
           "minOSVersion": "16.0"
         }
       ],
@@ -254,10 +254,10 @@
           "NSLocalNetworkUsageDescription": "Loads signing resources and serves installation packages over this device's loopback address, and finds this device's installation service."
         }
       },
-      "version": "2.5.6.345",
-      "versionDate": "2026-12-26T05:40:45Z",
-      "downloadURL": "https://github.com/uaococ/iPadn/releases/download/latest/iPadn-2.5.6.345-unsigned.ipa",
-      "size": 35268429,
+      "version": "2.5.6.354",
+      "versionDate": "2026-12-26T08:19:03Z",
+      "downloadURL": "https://github.com/uaococ/iPadn/releases/download/latest/iPadn-2.5.6.354-unsigned.ipa",
+      "size": 35220219,
       "minOSVersion": "16.0"
     },
     {
