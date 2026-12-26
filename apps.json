@@ -815,14 +815,14 @@
       "versions": [
         {
           "version": "0.7.3.2",
-          "date": "2026-12-26T07:57:56Z",
+          "date": "2026-12-26T07:57:58Z",
           "downloadURL": "https://github.com/uaococ/WQManager/releases/download/latest/WQManager-v0.7.3.2-unsigned.ipa",
           "size": 934067,
           "minOSVersion": "26.0"
         }
       ],
       "version": "0.7.3.2",
-      "versionDate": "2026-12-26T07:57:56Z",
+      "versionDate": "2026-12-26T07:57:58Z",
       "downloadURL": "https://github.com/uaococ/WQManager/releases/download/latest/WQManager-v0.7.3.2-unsigned.ipa",
       "size": 934067,
       "iconURL": "https://raw.githubusercontent.com/hseons/WQManager/main/docs/images/icon.png",
