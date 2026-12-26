@@ -348,6 +348,28 @@
       "minOSVersion": "15.6"
     },
     {
+      "name": "Ruby",
+      "bundleIdentifier": "com.example.RubyReel",
+      "developerName": "mengangs",
+      "localizedDescription": "短剧观看",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/source/main/icons/Ruby.png",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.3.0",
+          "date": "2026-11-28T06:46:29Z",
+          "downloadURL": "https://github.com/mengangs/RubyReel/releases/download/v1.3.0/RubyReel-v1.3.0-unsigned.ipa",
+          "size": 18250626,
+          "minOSVersion": "26.0"
+        }
+      ],
+      "version": "1.3.0",
+      "versionDate": "2026-11-28T06:46:29Z",
+      "downloadURL": "https://github.com/mengangs/RubyReel/releases/download/v1.3.0/RubyReel-v1.3.0-unsigned.ipa",
+      "size": 18250626,
+      "minOSVersion": "26.0"
+    },
+    {
       "name": "SideInstaller",
       "bundleIdentifier": "com.frizzlem.sideinstaller",
       "developerName": "FrizzleM",

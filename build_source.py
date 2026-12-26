@@ -87,6 +87,7 @@ SHORT_DESCRIPTIONS = {
     "com.ireloc.ios": "虚拟定位工具",
     "com.kdt.livecontainer": "容器运行其他应用",
     "com.mystyle.purelive.liu": "直播聚合观看",
+    "com.example.RubyReel": "短剧观看",
     "com.frizzlem.sideinstaller": "本机安装SideStore",
     "com.zhosix.sidekite": "iOS签名工具",
     "com.SideStore": "侧载安装工具",
