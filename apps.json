@@ -243,7 +243,7 @@
           "date": "2026-12-27T06:07:05Z",
           "downloadURL": "https://github.com/uaococ/iPadn/releases/download/latest/iPadn-2.5.6.422-unsigned.ipa",
           "size": 34889331,
-          "minOSVersion": "16.0"
+          "minOSVersion": "27.0"
         }
       ],
       "appPermissions": {
@@ -258,7 +258,7 @@
       "versionDate": "2026-12-27T06:07:05Z",
       "downloadURL": "https://github.com/uaococ/iPadn/releases/download/latest/iPadn-2.5.6.422-unsigned.ipa",
       "size": 34889331,
-      "minOSVersion": "16.0"
+      "minOSVersion": "27.0"
     },
     {
       "name": "iReloc",
