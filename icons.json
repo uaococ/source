@@ -2647,6 +2647,12 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/source/main/icons/Kanju.png"
     },
     {
+      "name": "红果短剧",
+      "bundleIdentifier": "com.phoenix.video",
+      "matchPrefix": "com.phoenix.video.",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/source/main/icons/HongguoDuanju.png"
+    },
+    {
       "name": "红果独立版",
       "bundleIdentifier": "com.ooiua.hongguo.ios",
       "matchPrefix": "com.ooiua.hongguo.ios.",
