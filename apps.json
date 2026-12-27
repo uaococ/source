@@ -138,10 +138,10 @@
       "localizedDescription": "哔哩哔哩第三方客户端",
       "versions": [
         {
-          "version": "2.3",
-          "date": "2026-12-27T04:52:11Z",
-          "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.3/bili-release-unsigned.ipa",
-          "size": 26951462,
+          "version": "2.3.1",
+          "date": "2026-12-27T19:19:03Z",
+          "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.3.1/bili-release-unsigned.ipa",
+          "size": 27333358,
           "minOSVersion": "26.1",
           "buildVersion": "334"
         },
@@ -169,10 +169,10 @@
           "minOSVersion": "26.1"
         }
       ],
-      "version": "2.3",
-      "versionDate": "2026-12-27T04:52:11Z",
-      "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.3/bili-release-unsigned.ipa",
-      "size": 26951462,
+      "version": "2.3.1",
+      "versionDate": "2026-12-27T19:19:03Z",
+      "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.3.1/bili-release-unsigned.ipa",
+      "size": 27333358,
       "iconURL": "https://raw.githubusercontent.com/uaococ/source/main/icons/cilicili.png",
       "screenshotURLs": [
         "https://raw.githubusercontent.com/Rone89/cilicili/main/assets/screenshots/home.png",
@@ -295,17 +295,17 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "1.0.30",
-          "date": "2026-12-27T18:17:51Z",
-          "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v1.0.30/lara-f2.ipa",
-          "size": 11984616,
+          "version": "1.0.31",
+          "date": "2026-12-27T19:07:23Z",
+          "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v1.0.31/lara-f2.ipa",
+          "size": 11966175,
           "minOSVersion": "16.0"
         }
       ],
-      "version": "1.0.30",
-      "versionDate": "2026-12-27T18:17:51Z",
-      "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v1.0.30/lara-f2.ipa",
-      "size": 11984616,
+      "version": "1.0.31",
+      "versionDate": "2026-12-27T19:07:23Z",
+      "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v1.0.31/lara-f2.ipa",
+      "size": 11966175,
       "minOSVersion": "16.0"
     },
     {
