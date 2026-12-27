@@ -86,6 +86,7 @@ SHORT_DESCRIPTIONS = {
     "app.local.iPadn": "应用下载与安装",
     "com.ireloc.ios": "虚拟定位工具",
     "com.kdt.livecontainer": "容器运行其他应用",
+    "com.example.calk1.lara": "系统定制工具箱",
     "com.mystyle.purelive.liu": "直播聚合观看",
     "com.example.RubyReel": "短剧观看",
     "com.frizzlem.sideinstaller": "本机安装SideStore",
