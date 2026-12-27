@@ -319,16 +319,16 @@
       "versions": [
         {
           "version": "3.8.18",
-          "date": "2026-12-27T12:37:09Z",
+          "date": "2026-12-27T13:27:13Z",
           "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer.ipa",
-          "size": 3087542,
+          "size": 3088770,
           "minOSVersion": "15.0"
         }
       ],
       "version": "3.8.18",
-      "versionDate": "2026-12-27T12:37:09Z",
+      "versionDate": "2026-12-27T13:27:13Z",
       "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer.ipa",
-      "size": 3087542,
+      "size": 3088770,
       "minOSVersion": "15.0",
       "appPermissions": {
         "entitlements": [
