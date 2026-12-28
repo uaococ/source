@@ -393,10 +393,10 @@
       "localizedDescription": "本机安装SideStore",
       "versions": [
         {
-          "version": "2.7.2",
-          "date": "2026-12-27T01:17:13Z",
-          "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.2/SideInstaller.ipa",
-          "size": 14057392,
+          "version": "2.7.3",
+          "date": "2026-12-28T11:36:44Z",
+          "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.3/SideInstaller.ipa",
+          "size": 14065473,
           "minOSVersion": "17.4",
           "buildVersion": "1"
         },
@@ -417,10 +417,10 @@
           "minOSVersion": "17.4"
         }
       ],
-      "version": "2.7.2",
-      "versionDate": "2026-12-27T01:17:13Z",
-      "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.2/SideInstaller.ipa",
-      "size": 14057392,
+      "version": "2.7.3",
+      "versionDate": "2026-12-28T11:36:44Z",
+      "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.3/SideInstaller.ipa",
+      "size": 14065473,
       "iconURL": "https://raw.githubusercontent.com/FrizzleM/SideInstaller/main/app-icon.png",
       "minOSVersion": "17.4"
     },
