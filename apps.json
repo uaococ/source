@@ -221,6 +221,38 @@
       "date": "2026-12-24T07:04:08Z"
     },
     {
+      "name": "Gestalt",
+      "bundleIdentifier": "com.wq.gestalt",
+      "developerName": "uaococ",
+      "localizedDescription": "单页面 MobileGestalt 修改，只走 worse_query。",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Gestalt/main/Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "screenshotURLs": [],
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-28T04:10:43Z",
+          "downloadURL": "https://github.com/uaococ/Gestalt/releases/download/v1.0.0/Gestalt_1.0.0.ipa",
+          "size": 2314672,
+          "buildVersion": "3",
+          "minOSVersion": "26.0",
+          "versionDate": "2026-12-28T04:10:43Z"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.security.application-groups"
+        ]
+      },
+      "version": "1.0.0",
+      "buildVersion": "3",
+      "versionDate": "2026-12-28T04:10:43Z",
+      "downloadURL": "https://github.com/uaococ/Gestalt/releases/download/v1.0.0/Gestalt_1.0.0.ipa",
+      "size": 2314672,
+      "minOSVersion": "26.0",
+      "date": "2026-12-28T04:10:43Z"
+    },
+    {
       "name": "iPadn",
       "bundleIdentifier": "app.local.iPadn",
       "developerName": "mengangs",
