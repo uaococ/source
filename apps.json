@@ -224,7 +224,7 @@
       "name": "Gestalt",
       "bundleIdentifier": "com.wq.gestalt",
       "developerName": "uaococ",
-      "localizedDescription": "单页面 MobileGestalt 修改，只走 worse_query。",
+      "localizedDescription": "",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Gestalt/main/Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
       "screenshotURLs": [],
       "category": "utilities",
