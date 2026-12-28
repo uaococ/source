@@ -100,10 +100,10 @@ SHORT_DESCRIPTIONS = {
 
 # Apps pinned to a fixed version at ucoooa's request: the hourly updater
 # skips these entirely instead of following the latest release.
-# lara-f2 pinned to 1.0.30 on 2026-12-28; delete the entry to resume
+# lara-f2 pinned to 1.0.29 on 2026-12-28; delete the entry to resume
 # automatic updates for that app.
 PINNED = {
-    "com.example.calk1.lara": "1.0.30",
+    "com.example.calk1.lara": "1.0.29",
 }
 
 
