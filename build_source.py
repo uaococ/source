@@ -98,6 +98,14 @@ SHORT_DESCRIPTIONS = {
     "mumu.pduola.WQManager": "文件与备份管理",
 }
 
+# Apps pinned to a fixed version at ucoooa's request: the hourly updater
+# skips these entirely instead of following the latest release.
+# lara-f2 pinned to 1.0.30 on 2026-12-28; delete the entry to resume
+# automatic updates for that app.
+PINNED = {
+    "com.example.calk1.lara": "1.0.30",
+}
+
 
 def apply_short_descriptions(source):
     """Restore each app's required top-level localizedDescription as a
@@ -245,6 +253,10 @@ def main():
     updated, unchanged, skipped = [], [], []
     for app in source["apps"]:
         name = app["name"]
+        pinned = PINNED.get(app.get("bundleIdentifier"))
+        if pinned:
+            skipped.append((name, f"pinned to {pinned} at ucoooa's request"))
+            continue
         m = URL_RE.match(app.get("downloadURL", ""))
         if not m:
             skipped.append((name, "downloadURL is not a GitHub release URL"))
