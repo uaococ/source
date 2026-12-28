@@ -198,13 +198,13 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "0.2.6-20261224.2",
-          "date": "2026-12-24T07:04:08Z",
-          "downloadURL": "https://github.com/uaococ/Facet/releases/download/v0.2.6-20261224.2/Facet_0.2.6-20261224.2.ipa",
-          "size": 1411090,
-          "buildVersion": "202612242",
+          "version": "0.2.6.2",
+          "date": "2026-12-28T21:09:03Z",
+          "downloadURL": "https://github.com/uaococ/Facet/releases/download/v0.2.6.2/Facet_0.2.6.2.ipa",
+          "size": 1411202,
+          "buildVersion": "202612282",
           "minOSVersion": "26.0",
-          "versionDate": "2026-12-24T07:04:08Z"
+          "versionDate": "2026-12-28T21:09:03Z"
         }
       ],
       "appPermissions": {
@@ -212,13 +212,13 @@
           "com.apple.security.application-groups"
         ]
       },
-      "version": "0.2.6-20261224.2",
-      "buildVersion": "202612242",
-      "versionDate": "2026-12-24T07:04:08Z",
-      "downloadURL": "https://github.com/uaococ/Facet/releases/download/v0.2.6-20261224.2/Facet_0.2.6-20261224.2.ipa",
-      "size": 1411090,
+      "version": "0.2.6.2",
+      "buildVersion": "202612282",
+      "versionDate": "2026-12-28T21:09:03Z",
+      "downloadURL": "https://github.com/uaococ/Facet/releases/download/v0.2.6.2/Facet_0.2.6.2.ipa",
+      "size": 1411202,
       "minOSVersion": "26.0",
-      "date": "2026-12-24T07:04:08Z"
+      "date": "2026-12-28T21:09:03Z"
     },
     {
       "name": "Gestalt",
