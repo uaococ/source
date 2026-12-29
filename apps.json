@@ -918,17 +918,17 @@
       "localizedDescription": "文件与备份管理",
       "versions": [
         {
-          "date": "2026-12-29T12:13:29Z",
-          "downloadURL": "https://github.com/uaococ/WQManager/releases/download/latest/WQManager-v0.7.3.24-unsigned.ipa",
+          "date": "2026-12-29T20:21:43Z",
+          "downloadURL": "https://github.com/uaococ/WQManager/releases/download/latest/WQManager-v0.7.3.30-unsigned.ipa",
           "minOSVersion": "26.0",
-          "size": 937317,
-          "version": "0.7.3.24"
+          "size": 937528,
+          "version": "0.7.3.30"
         }
       ],
-      "version": "0.7.3.24",
-      "versionDate": "2026-12-29T12:13:29Z",
-      "downloadURL": "https://github.com/uaococ/WQManager/releases/download/latest/WQManager-v0.7.3.24-unsigned.ipa",
-      "size": 937317,
+      "version": "0.7.3.30",
+      "versionDate": "2026-12-29T20:21:43Z",
+      "downloadURL": "https://github.com/uaococ/WQManager/releases/download/latest/WQManager-v0.7.3.30-unsigned.ipa",
+      "size": 937528,
       "iconURL": "https://raw.githubusercontent.com/hseons/WQManager/main/docs/images/icon.png",
       "screenshotURLs": [
         "https://raw.githubusercontent.com/hseons/WQManager/main/docs/images/screenshots/zh-Hans/home-light.png",
