@@ -219,6 +219,41 @@
       "date": "2026-12-28T21:09:03Z"
     },
     {
+      "name": "Facet",
+      "bundleIdentifier": "com.huami.facet",
+      "developerName": "huami1314",
+      "localizedDescription": "官方版，基于 Terminus 内核读写与 hotd0g 进行系统设置修改",
+      "iconURL": "https://raw.githubusercontent.com/huami1314/Facet/main/Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "screenshotURLs": [
+        "https://raw.githubusercontent.com/huami1314/Facet/main/docs/facet-tools.png",
+        "https://raw.githubusercontent.com/huami1314/Facet/main/docs/app-card-list.png",
+        "https://raw.githubusercontent.com/huami1314/Facet/main/docs/statusbar-page.png",
+        "https://raw.githubusercontent.com/huami1314/Facet/main/docs/facet-about.png"
+      ],
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.4.1",
+          "date": "2026-12-29T08:39:36Z",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.1/Facet_0.4.1.ipa",
+          "size": 3954234,
+          "minOSVersion": "26.0",
+          "versionDate": "2026-12-29T08:39:36Z"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.security.application-groups"
+        ]
+      },
+      "version": "0.4.1",
+      "versionDate": "2026-12-29T08:39:36Z",
+      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.1/Facet_0.4.1.ipa",
+      "size": 3954234,
+      "minOSVersion": "26.0",
+      "date": "2026-12-29T08:39:36Z"
+    },
+    {
       "name": "Gestalt",
       "bundleIdentifier": "com.wq.gestalt",
       "developerName": "uaococ",
