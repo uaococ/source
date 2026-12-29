@@ -198,12 +198,12 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "0.4.1",
-          "date": "2026-12-29T08:39:36Z",
-          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.1/Facet_0.4.1.ipa",
-          "size": 3954234,
+          "version": "0.2.6.2",
+          "date": "2026-12-28T21:09:03Z",
+          "downloadURL": "https://github.com/uaococ/Facet/releases/download/v0.2.6.2/Facet_0.2.6.2.ipa",
+          "size": 1411202,
           "minOSVersion": "26.0",
-          "versionDate": "2026-12-29T05:34:22Z"
+          "versionDate": "2026-12-28T21:09:03Z"
         }
       ],
       "appPermissions": {
@@ -211,12 +211,12 @@
           "com.apple.security.application-groups"
         ]
       },
-      "version": "0.4.1",
-      "versionDate": "2026-12-29T08:39:36Z",
-      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.1/Facet_0.4.1.ipa",
-      "size": 3954234,
+      "version": "0.2.6.2",
+      "versionDate": "2026-12-28T21:09:03Z",
+      "downloadURL": "https://github.com/uaococ/Facet/releases/download/v0.2.6.2/Facet_0.2.6.2.ipa",
+      "size": 1411202,
       "minOSVersion": "26.0",
-      "date": "2026-12-29T05:34:22Z"
+      "date": "2026-12-28T21:09:03Z"
     },
     {
       "name": "Gestalt",
