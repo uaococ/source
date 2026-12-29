@@ -233,10 +233,10 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "0.4.4",
-          "date": "2026-12-29T13:35:18Z",
-          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.4/Facet_0.4.4.ipa",
-          "size": 4107636,
+          "version": "0.4.5",
+          "date": "2026-12-29T18:09:42Z",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.5/Facet_0.4.5.ipa",
+          "size": 4176267,
           "minOSVersion": "26.0",
           "versionDate": "2026-12-29T10:08:10Z"
         }
@@ -246,10 +246,10 @@
           "com.apple.security.application-groups"
         ]
       },
-      "version": "0.4.4",
-      "versionDate": "2026-12-29T13:35:18Z",
-      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.4/Facet_0.4.4.ipa",
-      "size": 4107636,
+      "version": "0.4.5",
+      "versionDate": "2026-12-29T18:09:42Z",
+      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.5/Facet_0.4.5.ipa",
+      "size": 4176267,
       "minOSVersion": "26.0",
       "date": "2026-12-29T08:39:36Z"
     },
@@ -458,10 +458,10 @@
       "localizedDescription": "本机安装SideStore",
       "versions": [
         {
-          "version": "2.7.3",
-          "date": "2026-12-28T11:36:44Z",
-          "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.3/SideInstaller.ipa",
-          "size": 14065473,
+          "version": "2.7.4",
+          "date": "2026-12-29T17:56:23Z",
+          "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.4/SideInstaller.ipa",
+          "size": 14075619,
           "minOSVersion": "17.4",
           "buildVersion": "1"
         },
@@ -482,10 +482,10 @@
           "minOSVersion": "17.4"
         }
       ],
-      "version": "2.7.3",
-      "versionDate": "2026-12-28T11:36:44Z",
-      "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.3/SideInstaller.ipa",
-      "size": 14065473,
+      "version": "2.7.4",
+      "versionDate": "2026-12-29T17:56:23Z",
+      "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.4/SideInstaller.ipa",
+      "size": 14075619,
       "iconURL": "https://raw.githubusercontent.com/FrizzleM/SideInstaller/main/app-icon.png",
       "minOSVersion": "17.4"
     },
@@ -918,7 +918,7 @@
       "localizedDescription": "文件与备份管理",
       "versions": [
         {
-          "date": "2026-12-29T17:36:33Z",
+          "date": "2026-12-29T12:13:29Z",
           "downloadURL": "https://github.com/uaococ/WQManager/releases/download/latest/WQManager-v0.7.3.24-unsigned.ipa",
           "minOSVersion": "26.0",
           "size": 937317,
@@ -926,7 +926,7 @@
         }
       ],
       "version": "0.7.3.24",
-      "versionDate": "2026-12-29T17:36:33Z",
+      "versionDate": "2026-12-29T12:13:29Z",
       "downloadURL": "https://github.com/uaococ/WQManager/releases/download/latest/WQManager-v0.7.3.24-unsigned.ipa",
       "size": 937317,
       "iconURL": "https://raw.githubusercontent.com/hseons/WQManager/main/docs/images/icon.png",
