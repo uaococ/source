@@ -1,6 +1,6 @@
 {
   "name": "uaococ 图标",
-  "description": "匹配规则：先按 bundleIdentifier 精确匹配，再按 matchName 显示名匹配（不分大小写），最后按 matchPrefix 前缀匹配（带尾点，只匹配签名后缀，如 ai.manus.agents. 匹配 ai.manus.agents.XXXX，不匹配 ai.manus.agents2）。条目写了 matchPrefix 才走前缀匹配。",
+  "description": "匹配规则：先按 bundleIdentifier 精确匹配，再按 matchName 显示名匹配（不分大小写），最后按 matchPrefix 前缀匹配（带尾点，只匹配签名后缀，如 ai.manus.agents. 匹配 ai.manus.agents.XXXX，不匹配 ai.manus.agents2）。条目写了 matchPrefix 才走前缀匹配。\n格式：顶层 name 源名、description 本说明、apps 条目数组。每条必填 name 显示名、bundleIdentifier、iconURL 图标直链；可选 matchPrefix 前缀（一般写 bundleIdentifier 加尾点）、matchName 按名匹配的名字。示例：{\"name\":\"Cue\",\"bundleIdentifier\":\"ai.manus.agents\",\"matchPrefix\":\"ai.manus.agents.\",\"iconURL\":\"https://raw.githubusercontent.com/uaococ/source/main/icons/Cue.png\"}",
   "apps": [
     {
       "name": "AAUIViewService",
