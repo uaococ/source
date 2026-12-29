@@ -674,6 +674,12 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/source/main/icons/CTNotifyUIService.png"
     },
     {
+      "name": "Cue",
+      "bundleIdentifier": "ai.manus.agents",
+      "matchPrefix": "ai.manus.agents.",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/source/main/icons/Cue.png"
+    },
+    {
       "name": "D2R Mobile",
       "bundleIdentifier": "org.d2rmobile.app",
       "matchPrefix": "org.d2rmobile.app.",
@@ -1559,6 +1565,12 @@
       "bundleIdentifier": "com.apple.MTLReplayer",
       "matchPrefix": "com.apple.MTLReplayer.",
       "iconURL": "https://raw.githubusercontent.com/uaococ/source/main/icons/MTLReplayer.png"
+    },
+    {
+      "name": "Muse",
+      "bundleIdentifier": "com.facebook.hatch",
+      "matchPrefix": "com.facebook.hatch.",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/source/main/icons/Muse.png"
     },
     {
       "name": "Muse",
