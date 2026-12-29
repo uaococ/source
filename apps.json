@@ -187,7 +187,7 @@
       "name": "Facet",
       "bundleIdentifier": "com.mgsp.facet",
       "developerName": "huami1314",
-      "localizedDescription": "",
+      "localizedDescription": "基于 hotd0g 进行系统设置修改",
       "iconURL": "https://raw.githubusercontent.com/huami1314/Facet/main/Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
       "screenshotURLs": [
         "https://raw.githubusercontent.com/huami1314/Facet/main/docs/facet-tools.png",
@@ -222,7 +222,7 @@
       "name": "Gestalt",
       "bundleIdentifier": "com.wq.gestalt",
       "developerName": "uaococ",
-      "localizedDescription": "",
+      "localizedDescription": "基于 worse_query 进行系统设置修改",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Gestalt/main/Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
       "screenshotURLs": [],
       "category": "utilities",
