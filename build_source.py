@@ -84,6 +84,7 @@ SHORT_DESCRIPTIONS = {
     "com.rayc.cilicili": "哔哩哔哩第三方客户端",
     "com.wq.hotd0g": "钱包卡面与系统美化",
     "com.mgsp.facet": "基于 hotd0g 进行系统设置修改",
+    "com.huami.facet": "官方版，基于 Terminus 内核读写与 hotd0g 进行系统设置修改",
     "com.wq.gestalt": "基于 worse_query 进行系统设置修改",
     "app.local.iPadn": "应用下载与安装",
     "com.ireloc.ios": "虚拟定位工具",
