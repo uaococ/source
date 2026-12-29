@@ -184,7 +184,7 @@
       "minOSVersion": "26.1"
     },
     {
-      "name": "Facet",
+      "name": "Facet+",
       "bundleIdentifier": "com.mgsp.facet",
       "developerName": "huami1314",
       "localizedDescription": "基于 hotd0g 进行系统设置修改",
@@ -198,12 +198,12 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "0.2.6.2",
-          "date": "2026-12-28T21:09:03Z",
-          "downloadURL": "https://github.com/uaococ/Facet/releases/download/v0.2.6.2/Facet_0.2.6.2.ipa",
-          "size": 1411202,
+          "version": "0.2.6.3",
+          "date": "2026-12-29T12:44:21Z",
+          "downloadURL": "https://github.com/uaococ/Facet/releases/download/v0.2.6.3/Facet_0.2.6.3.ipa",
+          "size": 1400597,
           "minOSVersion": "26.0",
-          "versionDate": "2026-12-28T21:09:03Z"
+          "versionDate": "2026-12-29T12:44:21Z"
         }
       ],
       "appPermissions": {
@@ -211,12 +211,12 @@
           "com.apple.security.application-groups"
         ]
       },
-      "version": "0.2.6.2",
-      "versionDate": "2026-12-28T21:09:03Z",
-      "downloadURL": "https://github.com/uaococ/Facet/releases/download/v0.2.6.2/Facet_0.2.6.2.ipa",
-      "size": 1411202,
+      "version": "0.2.6.3",
+      "versionDate": "2026-12-29T12:44:21Z",
+      "downloadURL": "https://github.com/uaococ/Facet/releases/download/v0.2.6.3/Facet_0.2.6.3.ipa",
+      "size": 1400597,
       "minOSVersion": "26.0",
-      "date": "2026-12-28T21:09:03Z"
+      "date": "2026-12-29T12:44:21Z"
     },
     {
       "name": "Facet",
