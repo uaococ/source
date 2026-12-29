@@ -199,7 +199,7 @@
       "versions": [
         {
           "version": "0.2.6.5",
-          "date": "2026-12-30T06:10:21+08:00",
+          "date": "2026-12-29T22:10:21Z",
           "downloadURL": "https://github.com/uaococ/FacetPlus/releases/download/v0.2.6.5/Facet_0.2.6.5.ipa",
           "size": 1341904,
           "minOSVersion": "26.0",
@@ -212,7 +212,7 @@
         ]
       },
       "version": "0.2.6.5",
-      "versionDate": "2026-12-30T06:10:21+08:00",
+      "versionDate": "2026-12-29T22:10:21Z",
       "downloadURL": "https://github.com/uaococ/FacetPlus/releases/download/v0.2.6.5/Facet_0.2.6.5.ipa",
       "size": 1341904,
       "minOSVersion": "26.0",
@@ -918,7 +918,7 @@
       "localizedDescription": "文件与备份管理",
       "versions": [
         {
-          "date": "2026-12-29T20:21:43Z",
+          "date": "2026-12-29T12:13:29Z",
           "downloadURL": "https://github.com/uaococ/WQManager/releases/download/latest/WQManager-v0.7.3.30-unsigned.ipa",
           "minOSVersion": "26.0",
           "size": 937528,
@@ -926,7 +926,7 @@
         }
       ],
       "version": "0.7.3.30",
-      "versionDate": "2026-12-29T20:21:43Z",
+      "versionDate": "2026-12-29T12:13:29Z",
       "downloadURL": "https://github.com/uaococ/WQManager/releases/download/latest/WQManager-v0.7.3.30-unsigned.ipa",
       "size": 937528,
       "iconURL": "https://raw.githubusercontent.com/hseons/WQManager/main/docs/images/icon.png",
