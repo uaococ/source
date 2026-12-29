@@ -233,10 +233,10 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "0.4.3",
-          "date": "2026-12-29T10:08:10Z",
-          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.3/Facet_0.4.3.ipa",
-          "size": 4102909,
+          "version": "0.4.4",
+          "date": "2026-12-29T13:35:18Z",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.4/Facet_0.4.4.ipa",
+          "size": 4107636,
           "minOSVersion": "26.0",
           "versionDate": "2026-12-29T10:08:10Z"
         }
@@ -246,10 +246,10 @@
           "com.apple.security.application-groups"
         ]
       },
-      "version": "0.4.3",
-      "versionDate": "2026-12-29T10:08:10Z",
-      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.3/Facet_0.4.3.ipa",
-      "size": 4102909,
+      "version": "0.4.4",
+      "versionDate": "2026-12-29T13:35:18Z",
+      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.4/Facet_0.4.4.ipa",
+      "size": 4107636,
       "minOSVersion": "26.0",
       "date": "2026-12-29T08:39:36Z"
     },
