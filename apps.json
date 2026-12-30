@@ -184,41 +184,6 @@
       "minOSVersion": "26.1"
     },
     {
-      "name": "Facet+",
-      "bundleIdentifier": "com.mgsp.facet",
-      "developerName": "huami1314",
-      "localizedDescription": "基于 hotd0g 进行系统设置修改",
-      "iconURL": "https://raw.githubusercontent.com/huami1314/Facet/main/Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
-      "screenshotURLs": [
-        "https://raw.githubusercontent.com/huami1314/Facet/main/docs/facet-tools.png",
-        "https://raw.githubusercontent.com/huami1314/Facet/main/docs/app-card-list.png",
-        "https://raw.githubusercontent.com/huami1314/Facet/main/docs/statusbar-page.png",
-        "https://raw.githubusercontent.com/huami1314/Facet/main/docs/facet-about.png"
-      ],
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "0.2.6.6",
-          "date": "2026-12-30T05:50:40Z",
-          "downloadURL": "https://github.com/uaococ/FacetPlus/releases/download/v0.2.6.6/Facet_0.2.6.6.ipa",
-          "size": 1337894,
-          "minOSVersion": "26.0",
-          "versionDate": "2026-12-29T18:58:09Z"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [
-          "com.apple.security.application-groups"
-        ]
-      },
-      "version": "0.2.6.6",
-      "versionDate": "2026-12-29T22:10:21Z",
-      "downloadURL": "https://github.com/uaococ/FacetPlus/releases/download/v0.2.6.6/Facet_0.2.6.6.ipa",
-      "size": 1337894,
-      "minOSVersion": "26.0",
-      "date": "2026-12-30T05:50:40Z"
-    },
-    {
       "name": "Facet",
       "bundleIdentifier": "com.huami.facet",
       "developerName": "huami1314",
