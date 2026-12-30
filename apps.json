@@ -325,6 +325,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.0.29.4",
+          "buildVersion": "33",
+          "date": "2026-12-30T09:53:14Z",
+          "downloadURL": "https://github.com/uaococ/Lara/releases/download/v1.0.29.4/lara_v1.0.29.4.ipa",
+          "size": 27744770,
+          "sha256": "0684a2f11679aae5a076ad2171f6fa03857783158a4edf873024bc672d31d4fb",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "1.0.29.3",
           "buildVersion": "32",
           "date": "2026-12-30T09:44:51Z",
@@ -349,11 +358,12 @@
           "minOSVersion": "16.0"
         }
       ],
-      "version": "1.0.29.3",
-      "buildVersion": "32",
-      "versionDate": "2026-12-30T09:44:51Z",
-      "downloadURL": "https://github.com/uaococ/Lara/releases/download/v1.0.29.3/lara_v1.0.29.3.ipa",
-      "size": 27747644,
+      "version": "1.0.29.4",
+      "buildVersion": "33",
+      "versionDate": "2026-12-30T09:53:14Z",
+      "downloadURL": "https://github.com/uaococ/Lara/releases/download/v1.0.29.4/lara_v1.0.29.4.ipa",
+      "size": 27744770,
+      "sha256": "0684a2f11679aae5a076ad2171f6fa03857783158a4edf873024bc672d31d4fb",
       "minOSVersion": "16.0"
     },
     {
