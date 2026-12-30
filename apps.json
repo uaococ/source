@@ -490,36 +490,6 @@
       "minOSVersion": "17.0"
     },
     {
-      "name": "SideStore",
-      "bundleIdentifier": "com.SideStore",
-      "developerName": "SideStore",
-      "localizedDescription": "侧载安装工具",
-      "iconURL": "https://raw.githubusercontent.com/uaococ/source/main/icons/SideStore.png",
-      "screenshotURLs": [
-        "https://apps.sidestore.io/apps/sidestore/v0.1.1/apps-dark.png",
-        "https://apps.sidestore.io/apps/sidestore/v0.1.1/apps-light.png"
-      ],
-      "tintColor": "A405FA",
-      "versions": [
-        {
-          "version": "0.7.0-20261218.6+da3afa4",
-          "date": "2026-12-18T06:54:05Z",
-          "size": 18572280,
-          "downloadURL": "https://github.com/uaococ/SideStore/releases/download/latest/SideStore.ipa",
-          "minOSVersion": "15.0"
-        }
-      ],
-      "version": "0.7.0-20261218.6+da3afa4",
-      "versionDate": "2026-12-18T06:54:05Z",
-      "size": 18572280,
-      "downloadURL": "https://github.com/uaococ/SideStore/releases/download/latest/SideStore.ipa",
-      "appPermissions": {
-        "entitlements": [
-          "com.apple.security.application-groups"
-        ]
-      }
-    },
-    {
       "name": "Simple Live",
       "bundleIdentifier": "com.xycz.simple-live",
       "developerName": "June6699",
