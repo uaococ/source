@@ -94,7 +94,6 @@ SHORT_DESCRIPTIONS = {
     "com.example.RubyReel": "短剧观看",
     "com.frizzlem.sideinstaller": "本机安装SideStore",
     "com.zhosix.sidekite": "iOS签名工具",
-    "com.SideStore": "侧载安装工具",
     "com.xycz.simple-live": "简洁直播聚合",
     "com.stik.stikdebug": "本机调试与JIT启用",
     "cz.kolbi.wqfiles": "文件浏览与缓存清理",
