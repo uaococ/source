@@ -1322,6 +1322,12 @@
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Kumone/icon.webp"
     },
     {
+      "name": "lara",
+      "bundleIdentifier": "com.root.lara",
+      "matchPrefix": "com.root.lara.",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/source/main/icons/Lara.png"
+    },
+    {
       "name": "LaunchShield",
       "bundleIdentifier": "com.sociart.launchshield",
       "matchPrefix": "com.sociart.launchshield.",
