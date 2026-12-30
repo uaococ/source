@@ -320,7 +320,7 @@
       "name": "Lara",
       "bundleIdentifier": "com.root.lara",
       "developerName": "uaococ",
-      "localizedDescription": "基于 Terminus 修改系统配置",
+      "localizedDescription": "",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Lara/main/lara/other/media.xcassets/AppIcon.appiconset/square.png",
       "category": "utilities",
       "versions": [
