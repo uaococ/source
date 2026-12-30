@@ -138,10 +138,10 @@
       "localizedDescription": "哔哩哔哩第三方客户端",
       "versions": [
         {
-          "version": "2.3.1",
-          "date": "2026-12-27T19:19:03Z",
-          "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.3.1/bili-release-unsigned.ipa",
-          "size": 27333358,
+          "version": "2.3.2",
+          "date": "2026-12-30T11:53:42Z",
+          "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.3.2/bili-release-unsigned.ipa",
+          "size": 27950890,
           "minOSVersion": "26.1",
           "buildVersion": "334"
         },
@@ -169,10 +169,10 @@
           "minOSVersion": "26.1"
         }
       ],
-      "version": "2.3.1",
-      "versionDate": "2026-12-27T19:19:03Z",
-      "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.3.1/bili-release-unsigned.ipa",
-      "size": 27333358,
+      "version": "2.3.2",
+      "versionDate": "2026-12-30T11:53:42Z",
+      "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.3.2/bili-release-unsigned.ipa",
+      "size": 27950890,
       "iconURL": "https://raw.githubusercontent.com/uaococ/source/main/icons/cilicili.png",
       "screenshotURLs": [
         "https://raw.githubusercontent.com/Rone89/cilicili/main/assets/screenshots/home.png",
