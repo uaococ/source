@@ -202,7 +202,7 @@
           "buildVersion": "9",
           "date": "2026-12-31T08:31:38Z",
           "downloadURL": "https://github.com/uaococ/Facet/releases/download/v0.4.9.1/Facet_0.4.9.1.ipa",
-          "size": 2521755,
+          "size": 2521756,
           "minOSVersion": "26.0",
           "versionDate": "2026-12-31T08:31:38Z"
         },
@@ -223,7 +223,7 @@
       "version": "0.4.9.1",
       "versionDate": "2026-12-31T08:31:38Z",
       "downloadURL": "https://github.com/uaococ/Facet/releases/download/v0.4.9.1/Facet_0.4.9.1.ipa",
-      "size": 2521755,
+      "size": 2521756,
       "minOSVersion": "26.0",
       "date": "2026-12-31T08:31:38Z"
     },
@@ -336,7 +336,7 @@
         {
           "version": "1.0.29.7",
           "buildVersion": "36",
-          "date": "2026-12-31T08:36:26Z",
+          "date": "2026-12-31T08:36:29Z",
           "downloadURL": "https://github.com/uaococ/Lara/releases/download/v1.0.29.7/lara_v1.0.29.7.ipa",
           "size": 27766144,
           "sha256": "563a861726a4d81fe46b5e3190c1faf97a612632477748e6cbd67f932619d777",
@@ -396,7 +396,7 @@
       ],
       "version": "1.0.29.7",
       "buildVersion": "36",
-      "versionDate": "2026-12-31T08:36:26Z",
+      "versionDate": "2026-12-31T08:36:29Z",
       "downloadURL": "https://github.com/uaococ/Lara/releases/download/v1.0.29.7/lara_v1.0.29.7.ipa",
       "size": 27766144,
       "sha256": "563a861726a4d81fe46b5e3190c1faf97a612632477748e6cbd67f932619d777",
