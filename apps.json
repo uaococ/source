@@ -188,7 +188,7 @@
       "bundleIdentifier": "com.huami.facet",
       "developerName": "huami1314",
       "localizedDescription": "基于 Terminus 进行系统设置修改",
-      "iconURL": "https://raw.githubusercontent.com/huami1314/Facet/main/Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Facet/main/Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
       "screenshotURLs": [
         "https://raw.githubusercontent.com/huami1314/Facet/main/docs/facet-tools.png",
         "https://raw.githubusercontent.com/huami1314/Facet/main/docs/app-card-list.png",
@@ -197,6 +197,15 @@
       ],
       "category": "utilities",
       "versions": [
+        {
+          "version": "0.4.9.1",
+          "buildVersion": "9",
+          "date": "2026-12-31T08:31:38Z",
+          "downloadURL": "https://github.com/uaococ/Facet/releases/download/v0.4.9.1/Facet_0.4.9.1.ipa",
+          "size": 2521755,
+          "minOSVersion": "26.0",
+          "versionDate": "2026-12-31T08:31:38Z"
+        },
         {
           "version": "0.4.9",
           "date": "2026-12-31T03:08:20Z",
@@ -211,12 +220,12 @@
           "com.apple.security.application-groups"
         ]
       },
-      "version": "0.4.9",
-      "versionDate": "2026-12-31T03:08:20Z",
-      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.9/Facet_0.4.9.ipa",
-      "size": 4244297,
+      "version": "0.4.9.1",
+      "versionDate": "2026-12-31T08:31:38Z",
+      "downloadURL": "https://github.com/uaococ/Facet/releases/download/v0.4.9.1/Facet_0.4.9.1.ipa",
+      "size": 2521755,
       "minOSVersion": "26.0",
-      "date": "2026-12-29T08:39:36Z"
+      "date": "2026-12-31T08:31:38Z"
     },
     {
       "name": "Gestalt",
