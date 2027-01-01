@@ -26,18 +26,24 @@ Version comes from the release tag (leading "v" stripped). For moving
 tags ("latest", "nightly") the version is parsed from the asset
 filename (an optional "v" before the version is tolerated, e.g.
 "WQManager-v0.7.1-...-unsigned.ipa"); if the filename carries no
-version (e.g. "SideStore.ipa") it is parsed from the release name
-(e.g. "SideStore 0.7.0-20261218.6+da3afa4"); if that also fails the
-current version string is kept and only the file (URL/size/date) is
-refreshed.
+version (e.g. "LiveContainer.ipa") it is parsed from the release name
+(e.g. "SideStore 0.7.0-20261218.6+da3afa4"); if that also fails (e.g.
+"Nightly Release @ 20261231") the version is read from the IPA's own
+Info.plist (CFBundleShortVersionString) using HTTP Range requests for
+just the zip central directory and that one entry, never the whole
+package. Only if that read fails is the current version string kept
+and only the file (URL/size/date) refreshed.
 """
 import difflib
 import json
 import os
+import plistlib
 import re
+import struct
 import sys
 import urllib.request
 import urllib.error
+import zlib
 from urllib.parse import unquote
 
 SOURCE_NAME = "uaococ"
@@ -205,7 +211,9 @@ def version_from(tag, asset_name, current_version, release_name=""):
         if m:
             return current_version if current_version.startswith(
                 m.group(1)) else m.group(1)
-        return current_version
+        # Neither filename nor release name carries a version: signal
+        # the caller to read the version from inside the IPA.
+        return None
     v = tag[1:] if tag.startswith("v") and len(tag) > 1 and tag[1].isdigit() else tag
     v = re.sub(r"-release$", "", v)
     if not v[:1].isdigit():
@@ -214,6 +222,87 @@ def version_from(tag, asset_name, current_version, release_name=""):
         m = re.search(r"(\d+(?:\.\d+)+(?:[-+][0-9A-Za-z.-]+)?)", v)
         return m.group(1) if m else current_version
     return v
+
+
+def fetch_range(url, start, end):
+    """Fetch bytes [start, end] of a release asset. The asset size is
+    known from the API, so explicit ranges are used (suffix ranges are
+    rejected by the storage backend behind GitHub's redirect)."""
+    req = urllib.request.Request(url)
+    req.add_header("Range", f"bytes={start}-{end}")
+    with urllib.request.urlopen(req, timeout=30) as resp:
+        data = resp.read()
+        if resp.status == 200:  # server ignored Range: slice the body
+            return data[start:end + 1]
+    if len(data) != end - start + 1:
+        raise ValueError(f"range {start}-{end} returned {len(data)} bytes")
+    return data
+
+
+def ipa_version(url, size, bundle_id):
+    """Read CFBundleShortVersionString from the main app's Info.plist
+    inside a remote IPA, downloading only the zip end-of-central-
+    directory record, the central directory, and that one entry."""
+    if not size:
+        raise ValueError("asset size unknown")
+    tail_start = max(0, size - (22 + 65535))
+    tail = fetch_range(url, tail_start, size - 1)
+    eocd = tail.rfind(b"PK\x05\x06")
+    if eocd < 0:
+        raise ValueError("zip end-of-central-directory not found")
+    (_sig, _disk, _cd_disk, _entries_disk, entries,
+     cd_size, cd_offset, _comment_len) = struct.unpack_from(
+        "<IHHHHIIH", tail, eocd)
+    if entries == 0xFFFF or cd_size == 0xFFFFFFFF \
+            or cd_offset == 0xFFFFFFFF:
+        raise ValueError("zip64 IPA not supported")
+    if tail_start <= cd_offset and cd_offset + cd_size <= size:
+        cd = tail[cd_offset - tail_start:cd_offset - tail_start + cd_size]
+    else:
+        cd = fetch_range(url, cd_offset, cd_offset + cd_size - 1)
+
+    candidates = []
+    pos = 0
+    while pos + 46 <= len(cd):
+        fields = struct.unpack_from("<IHHHHHHIIIHHHHHII", cd, pos)
+        if fields[0] != 0x02014B50:
+            break
+        method, comp_size = fields[4], fields[8]
+        name_len, extra_len, comment_len = fields[10], fields[11], fields[12]
+        local_offset = fields[16]
+        name = cd[pos + 46:pos + 46 + name_len].decode(
+            "utf-8" if fields[3] & 0x800 else "cp437")
+        if re.fullmatch(r"Payload/[^/]+\.app/Info\.plist", name):
+            candidates.append((method, comp_size, local_offset))
+        pos += 46 + name_len + extra_len + comment_len
+    if not candidates:
+        raise ValueError("no Payload/*.app/Info.plist in IPA")
+
+    fallback = None
+    for method, comp_size, local_offset in candidates:
+        local = fetch_range(url, local_offset, local_offset + 29)
+        local_fields = struct.unpack_from("<IHHHHHIIIHH", local)
+        if local_fields[0] != 0x04034B50:
+            raise ValueError("bad zip local header")
+        data_start = local_offset + 30 + local_fields[9] + local_fields[10]
+        raw = fetch_range(url, data_start, data_start + comp_size - 1)
+        if method == 0:
+            plist_data = raw
+        elif method == 8:
+            plist_data = zlib.decompress(raw, -15)
+        else:
+            raise ValueError(f"unsupported zip method {method}")
+        info = plistlib.loads(plist_data)
+        version = str(info.get("CFBundleShortVersionString") or "").strip()
+        if not version[:1].isdigit():
+            continue
+        if info.get("CFBundleIdentifier") == bundle_id:
+            return version
+        if fallback is None:
+            fallback = version
+    if fallback is not None:
+        return fallback
+    raise ValueError("Info.plist has no CFBundleShortVersionString")
 
 
 def numeric_version(v):
@@ -283,7 +372,21 @@ def main():
             continue
         version = version_from(release["tag_name"], asset["name"],
                                app["version"], release.get("name") or "")
-        if asset["browser_download_url"] == app["downloadURL"]:
+        from_ipa = False
+        if version is None:
+            # Moving tag whose filename and release name carry no
+            # version (LiveContainer nightly): the download URL never
+            # changes either, so read the version from inside the IPA.
+            try:
+                version = ipa_version(asset["browser_download_url"],
+                                      asset["size"],
+                                      app.get("bundleIdentifier"))
+                from_ipa = True
+                why = f"{why}, version from IPA Info.plist"
+            except Exception as e:
+                print(f"  warning: {name}: IPA version read failed: {e}")
+                version = app["version"]
+        if not from_ipa and asset["browser_download_url"] == app["downloadURL"]:
             version = app["version"]  # same file: keep the curated version string
         cur = app["versions"][0]
         known = max((full_version_key(app["version"]),
@@ -293,6 +396,10 @@ def main():
         if new_key and known and new_key < known:
             skipped.append((name, f"latest asset version {version} is older than current entry"))
             continue
+        if from_ipa:
+            # Nightly channel: history entries would point at the same
+            # ever-changing URL, so keep only the current version.
+            app["versions"] = [cur]
         date = release.get("published_at") or app["versionDate"]
         url = asset["browser_download_url"]
         size = asset["size"]
