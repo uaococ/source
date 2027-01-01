@@ -92,7 +92,6 @@ SHORT_DESCRIPTIONS = {
     "com.mgsp.facet": "基于 hotd0g 进行系统设置修改",
     "com.huami.facet": "基于 Terminus 进行系统设置修改",
     "com.wq.gestalt": "基于 worse_query 进行系统设置修改",
-    "app.local.iPadn": "应用下载与安装",
     "com.ireloc.ios": "虚拟定位工具",
     "com.kdt.livecontainer": "容器运行其他应用",
     "com.example.calk1.lara": "系统定制工具箱",
@@ -187,7 +186,7 @@ def pick_asset(assets, current_file):
 
 
 # Dotted version, optionally four-part (2.5.6.287: base + build number,
-# iPadn from 2026-12-25), optionally the old -YYYYMMDD.build suffix.
+# optionally the old -YYYYMMDD.build suffix.
 MOVING_VERSION_RE = (
     r"(\d+\.\d+(?:\.\d+){0,2}(?:-\d{8}\.\d+(?:\+[0-9a-f]+)?)?)")
 
