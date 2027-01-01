@@ -362,14 +362,14 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "3.8.18",
+          "version": "3.8.19",
           "date": "2026-12-31T17:40:14Z",
           "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer.ipa",
           "size": 3110633,
           "minOSVersion": "15.0"
         }
       ],
-      "version": "3.8.18",
+      "version": "3.8.19",
       "versionDate": "2026-12-31T17:40:14Z",
       "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer.ipa",
       "size": 3110633,
