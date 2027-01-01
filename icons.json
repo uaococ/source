@@ -867,11 +867,6 @@
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Facet/icon.webp"
     },
     {
-      "name": "Facet+",
-      "matchName": "Facet+",
-      "iconURL": "https://raw.githubusercontent.com/uaococ/Facet/main/Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png"
-    },
-    {
       "name": "FaceTime",
       "bundleIdentifier": "com.apple.facetime",
       "matchPrefix": "com.apple.facetime.",
