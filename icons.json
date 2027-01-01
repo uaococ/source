@@ -2687,6 +2687,12 @@
       "name": "WebKit PushBundle (Safari)",
       "matchPrefix": "com.apple.WebKit.PushBundle.",
       "iconURL": "https://raw.githubusercontent.com/uaococ/source/main/icons/Safari.png"
+    },
+    {
+      "name": "Samae",
+      "bundleIdentifier": "com.hitori.samae",
+      "matchPrefix": "com.hitori.samae.",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/source/main/icons/Samae.png"
     }
   ]
 }
