@@ -335,21 +335,21 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "1.0.29.9",
-          "buildVersion": "38",
-          "date": "2027-01-01T06:46:40Z",
-          "downloadURL": "https://github.com/uaococ/Lara/releases/download/v1.0.29.9/lara_v1.0.29.9.ipa",
-          "size": 27763603,
-          "sha256": "77b4051ed41da5de83759f3fa47ef575497ada3587404cf1eb23fa91ad5ef75d",
+          "version": "1.0.29.10",
+          "buildVersion": "39",
+          "date": "2027-01-01T10:43:27Z",
+          "downloadURL": "https://github.com/uaococ/Lara/releases/download/v1.0.29.10/lara_v1.0.29.10.ipa",
+          "size": 27763395,
+          "sha256": "3214e08e3e713d98aa2987c28ca3974d0e4a161fe2812d6ec3d0d50c67cf8313",
           "minOSVersion": "16.0"
         }
       ],
-      "version": "1.0.29.9",
-      "buildVersion": "38",
-      "versionDate": "2027-01-01T06:46:40Z",
-      "downloadURL": "https://github.com/uaococ/Lara/releases/download/v1.0.29.9/lara_v1.0.29.9.ipa",
-      "size": 27763603,
-      "sha256": "77b4051ed41da5de83759f3fa47ef575497ada3587404cf1eb23fa91ad5ef75d",
+      "version": "1.0.29.10",
+      "buildVersion": "39",
+      "versionDate": "2027-01-01T10:43:27Z",
+      "downloadURL": "https://github.com/uaococ/Lara/releases/download/v1.0.29.10/lara_v1.0.29.10.ipa",
+      "size": 27763395,
+      "sha256": "3214e08e3e713d98aa2987c28ca3974d0e4a161fe2812d6ec3d0d50c67cf8313",
       "minOSVersion": "16.0"
     },
     {
@@ -807,7 +807,7 @@
         },
         {
           "version": "0.9",
-          "buildVersion": "38",
+          "buildVersion": "39",
           "date": "2026-11-11",
           "size": 359440,
           "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9/WQFiles.ipa",
