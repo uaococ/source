@@ -185,7 +185,7 @@ def pick_asset(assets, current_file):
     return None, "multiple IPAs, no clear match"
 
 
-# Dotted version, optionally four-part (2.5.6.287: base + build number,
+# Dotted version, optionally four-part (2.5.6.287: base + build number),
 # optionally the old -YYYYMMDD.build suffix.
 MOVING_VERSION_RE = (
     r"(\d+\.\d+(?:\.\d+){0,2}(?:-\d{8}\.\d+(?:\+[0-9a-f]+)?)?)")
