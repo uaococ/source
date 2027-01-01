@@ -261,46 +261,6 @@
       "date": "2026-12-28T04:10:43Z"
     },
     {
-      "name": "iPadn",
-      "bundleIdentifier": "app.local.iPadn",
-      "developerName": "mengangs",
-      "localizedDescription": "应用下载与安装",
-      "iconURL": "https://raw.githubusercontent.com/uaococ/source/main/icons/iPadn.png",
-      "tintColor": "#111111",
-      "category": "utilities",
-      "screenshots": [
-        "https://raw.githubusercontent.com/mengangs/ipadn/main/docs/images/en/01-search.jpg",
-        "https://raw.githubusercontent.com/mengangs/ipadn/main/docs/images/en/02-detail.jpg",
-        "https://raw.githubusercontent.com/mengangs/ipadn/main/docs/images/en/03-versions.jpg",
-        "https://raw.githubusercontent.com/mengangs/ipadn/main/docs/images/en/04-prices.jpg",
-        "https://raw.githubusercontent.com/mengangs/ipadn/main/docs/images/en/05-downloads.jpg",
-        "https://raw.githubusercontent.com/mengangs/ipadn/main/docs/images/en/06-purchased.jpg",
-        "https://raw.githubusercontent.com/mengangs/ipadn/main/docs/images/en/07-native-install.jpg"
-      ],
-      "versions": [
-        {
-          "version": "2.6.7",
-          "date": "2026-12-28T18:01:34Z",
-          "downloadURL": "https://github.com/uaococ/iPadn/releases/download/latest/iPadn-2.6.7-unsigned.ipa",
-          "size": 34887124,
-          "minOSVersion": "27.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [
-          "com.apple.security.application-groups"
-        ],
-        "privacy": {
-          "NSLocalNetworkUsageDescription": "Loads signing resources and serves installation packages over this device's loopback address, and finds this device's installation service."
-        }
-      },
-      "version": "2.6.7",
-      "versionDate": "2026-12-28T18:01:34Z",
-      "downloadURL": "https://github.com/uaococ/iPadn/releases/download/latest/iPadn-2.6.7-unsigned.ipa",
-      "size": 34887124,
-      "minOSVersion": "27.0"
-    },
-    {
       "name": "iReloc",
       "bundleIdentifier": "com.ireloc.ios",
       "developerName": "copymuse",
