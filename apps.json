@@ -428,7 +428,7 @@
         {
           "version": "3.9.3.17",
           "buildVersion": "56",
-          "date": "2027-01-02T08:39:30Z",
+          "date": "2027-01-02T08:38:19Z",
           "downloadURL": "https://github.com/uaococ/Samae/releases/download/3.9.3.17/Samae_3.9.3.17.ipa",
           "size": 21335619,
           "sha256": "06012b1861a09a3c66535d8c4780733fa4eb49256f501d3213bb8204025f66db",
@@ -438,7 +438,7 @@
       ],
       "version": "3.9.3.17",
       "buildVersion": "56",
-      "versionDate": "2027-01-02T08:39:30Z",
+      "versionDate": "2027-01-02T08:38:19Z",
       "downloadURL": "https://github.com/uaococ/Samae/releases/download/3.9.3.17/Samae_3.9.3.17.ipa",
       "size": 21335619,
       "sha256": "06012b1861a09a3c66535d8c4780733fa4eb49256f501d3213bb8204025f66db",
@@ -531,17 +531,17 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "1.13.5",
-          "date": "2026-12-21T07:04:05Z",
-          "downloadURL": "https://github.com/June6699/dart_simple_live/releases/download/v1.13.5/SimpleLive-iOS-v1.13.5-unsigned.ipa",
-          "size": 35420463,
+          "version": "1.13.6",
+          "date": "2027-01-02T08:57:34Z",
+          "downloadURL": "https://github.com/June6699/dart_simple_live/releases/download/1.13.6/SimpleLive-iOS-v1.13.6-unsigned.ipa",
+          "size": 35454666,
           "minOSVersion": "13.0"
         }
       ],
-      "version": "1.13.5",
-      "versionDate": "2026-12-21T07:04:05Z",
-      "downloadURL": "https://github.com/June6699/dart_simple_live/releases/download/v1.13.5/SimpleLive-iOS-v1.13.5-unsigned.ipa",
-      "size": 35420463,
+      "version": "1.13.6",
+      "versionDate": "2027-01-02T08:57:34Z",
+      "downloadURL": "https://github.com/June6699/dart_simple_live/releases/download/1.13.6/SimpleLive-iOS-v1.13.6-unsigned.ipa",
+      "size": 35454666,
       "minOSVersion": "13.0"
     },
     {
