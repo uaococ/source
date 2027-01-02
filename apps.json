@@ -426,22 +426,22 @@
       "screenshotURLs": [],
       "versions": [
         {
-          "version": "3.9.3.17",
-          "buildVersion": "56",
+          "version": "3.9.3.18",
+          "buildVersion": "57",
           "date": "2027-01-02T08:38:19Z",
-          "downloadURL": "https://github.com/uaococ/Samae/releases/download/3.9.3.17/Samae_3.9.3.17.ipa",
-          "size": 21335619,
-          "sha256": "06012b1861a09a3c66535d8c4780733fa4eb49256f501d3213bb8204025f66db",
+          "downloadURL": "https://github.com/uaococ/Samae/releases/download/3.9.3.18/Samae_3.9.3.18.ipa",
+          "size": 20832401,
+          "sha256": "bb8e4c1300061aa0ff05ec4b20ca9ae61bf9647d3bd345b875f661905e2003e3",
           "minOSVersion": "26.0",
           "maxOSVersion": "27.9"
         }
       ],
-      "version": "3.9.3.17",
-      "buildVersion": "56",
+      "version": "3.9.3.18",
+      "buildVersion": "57",
       "versionDate": "2027-01-02T08:38:19Z",
-      "downloadURL": "https://github.com/uaococ/Samae/releases/download/3.9.3.17/Samae_3.9.3.17.ipa",
-      "size": 21335619,
-      "sha256": "06012b1861a09a3c66535d8c4780733fa4eb49256f501d3213bb8204025f66db",
+      "downloadURL": "https://github.com/uaococ/Samae/releases/download/3.9.3.18/Samae_3.9.3.18.ipa",
+      "size": 20832401,
+      "sha256": "bb8e4c1300061aa0ff05ec4b20ca9ae61bf9647d3bd345b875f661905e2003e3",
       "minOSVersion": "26.0",
       "maxOSVersion": "27.9"
     },
