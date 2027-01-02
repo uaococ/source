@@ -96,7 +96,6 @@ SHORT_DESCRIPTIONS = {
     "com.34306.jinsb": "免越狱注入插件",
     "com.kdt.livecontainer": "容器运行其他应用",
     "com.example.calk1.lara": "系统定制工具箱",
-    "com.roooot.lara": "系统定制工具箱",
     "com.mystyle.purelive.liu": "直播聚合观看",
     "com.example.RubyReel": "短剧观看",
     "com.frizzlem.sideinstaller": "本机安装SideStore",
