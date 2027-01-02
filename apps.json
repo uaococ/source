@@ -287,6 +287,31 @@
       "minOSVersion": "16.0"
     },
     {
+      "name": "jinsb",
+      "bundleIdentifier": "com.34306.jinsb",
+      "developerName": "34306",
+      "localizedDescription": "免越狱注入插件",
+      "iconURL": "https://raw.githubusercontent.com/34306/jinsb/main/jinsb/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "category": "utilities",
+      "screenshotURLs": [],
+      "versions": [
+        {
+          "version": "2.6.0",
+          "buildVersion": "1",
+          "date": "2027-01-01T09:00:08Z",
+          "downloadURL": "https://github.com/34306/jinsb/releases/download/2.6.0/jinsb.ipa",
+          "size": 4102203,
+          "minOSVersion": "26.5"
+        }
+      ],
+      "version": "2.6.0",
+      "buildVersion": "1",
+      "versionDate": "2027-01-01T09:00:08Z",
+      "downloadURL": "https://github.com/34306/jinsb/releases/download/2.6.0/jinsb.ipa",
+      "size": 4102203,
+      "minOSVersion": "26.5"
+    },
+    {
       "name": "Lara",
       "bundleIdentifier": "com.root.lara",
       "developerName": "uaococ",
