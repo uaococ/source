@@ -296,19 +296,19 @@
       "screenshotURLs": [],
       "versions": [
         {
-          "version": "2.6.0",
+          "version": "2.7.0",
           "buildVersion": "1",
-          "date": "2027-01-01T09:00:08Z",
-          "downloadURL": "https://github.com/34306/jinsb/releases/download/2.6.0/jinsb.ipa",
-          "size": 4102203,
+          "date": "2027-01-02T10:24:28Z",
+          "downloadURL": "https://github.com/34306/jinsb/releases/download/2.7.0/jinsb.ipa",
+          "size": 6046494,
           "minOSVersion": "26.5"
         }
       ],
-      "version": "2.6.0",
+      "version": "2.7.0",
       "buildVersion": "1",
-      "versionDate": "2027-01-01T09:00:08Z",
-      "downloadURL": "https://github.com/34306/jinsb/releases/download/2.6.0/jinsb.ipa",
-      "size": 4102203,
+      "versionDate": "2027-01-02T10:24:28Z",
+      "downloadURL": "https://github.com/34306/jinsb/releases/download/2.7.0/jinsb.ipa",
+      "size": 6046494,
       "minOSVersion": "26.5"
     },
     {
