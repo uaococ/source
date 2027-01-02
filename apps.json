@@ -882,6 +882,15 @@
       "localizedDescription": "文件与备份管理",
       "versions": [
         {
+          "version": "0.7.3.38",
+          "buildVersion": "38",
+          "date": "2027-01-02T07:08:36Z",
+          "downloadURL": "https://github.com/uaococ/WQManager/releases/download/latest/WQManager-v0.7.3.38-unsigned.ipa",
+          "size": 937195,
+          "sha256": "140dfc3632cd530b5cdcd339bda13cc3bb4f1f70a64cea29ef3f59dd37415b3a",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "0.7.3.34",
           "buildVersion": "34",
           "date": "2027-01-01T19:13:22Z",
@@ -898,11 +907,11 @@
           "minOSVersion": "26.0"
         }
       ],
-      "version": "0.7.3.34",
-      "buildVersion": "34",
-      "versionDate": "2027-01-01T19:13:22Z",
-      "downloadURL": "https://github.com/uaococ/WQManager/releases/download/latest/WQManager-v0.7.3.34-unsigned.ipa",
-      "size": 932253,
+      "version": "0.7.3.38",
+      "buildVersion": "38",
+      "versionDate": "2027-01-02T07:08:36Z",
+      "downloadURL": "https://github.com/uaococ/WQManager/releases/download/latest/WQManager-v0.7.3.38-unsigned.ipa",
+      "size": 937195,
       "iconURL": "https://raw.githubusercontent.com/hseons/WQManager/main/docs/images/icon.png",
       "screenshotURLs": [
         "https://raw.githubusercontent.com/hseons/WQManager/main/docs/images/screenshots/zh-Hans/home-light.png",
